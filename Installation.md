@@ -1,7 +1,7 @@
 # Installation on Flamingo, the GR's computing cluster
 
 ## Installation of pipeline
-No installation of pipeline is required. Everything is downloaded, unzip and installed for you.
+No installation of pipeline is required. Everything is downloaded, unzipped and installed for you.
 
 ## Installation of working environment
 You need a working environment with:

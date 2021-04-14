@@ -1,9 +1,9 @@
 # Installation on Flamingo, the GR's computing cluster
 
-## Installation of pipeline
-No installation of pipeline is required. Everything is downloaded, unzipped and installed for you.
+## Installation of the pipeline
+No installation of the pipeline is required. Everything is downloaded, unzipped and installed for you.
 
-## Installation of working environment
+## Installation of the working environment
 You need a working environment with:
 - python (version 3.8.5)
 - snakemake (version 5.32.2)
@@ -15,7 +15,7 @@ conda env create -f /mnt/beegfs/pipelines/single-cell/envs/conda/single-cell_use
 ```
 NB: singularity is not in this conda environment because of a namespace issue for slurm, but singularity is available by `module load`.
 
-To activate complete environnement:
+To activate the complete environnement:
 ```
 source /mnt/beegfs/software/conda/etc/profile.d/conda.sh
 conda activate <path/MyNameEnvir>
@@ -23,7 +23,7 @@ module load singularity
 ```
 # Manual installation on your local machine
 
-## Installation of pipeline
+## Installation of the pipeline
 To download this workflow you can use 2 methods:
 1. install git (see: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 2. `git clone https://github.com/gustaveroussy/single-cell.git`
@@ -57,7 +57,7 @@ Or:
         singularity build single_cell_oldcerebro.simg single_cell_oldcerebro.def
 ```
 
-## Installation of working environment
+## Installation of the working environment
 You need a working environment with:
 - python (version 3.8.5)
 - snakemake (version 5.32.2)
@@ -67,7 +67,7 @@ It is possible to create this environment with conda:
 1. install conda (see: https://conda.io/projects/conda/en/latest/user-guide/install/index.html)
 2. install the environment by: `conda env create -f /mnt/beegfs/pipelines/single-cell/envs/conda/single-cell_user_local.yaml -n <MyNameEnvir>`
 
-To activate complete environnement:
+To activate the complete environnement:
 ```
 conda activate <MyNameEnvir>
 ```

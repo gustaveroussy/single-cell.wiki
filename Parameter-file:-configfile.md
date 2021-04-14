@@ -1,13 +1,12 @@
-# Parameters files
+# Parameters file: the snakemake configfile
 
-## Main parameters file: configfile
-It is the main parameters file that contains non-optionnal settings to run the pipeline.
+It is the parameters file that contains optional and non-optional settings to run the pipeline.
 
 Be careful: in a yaml file, the indentation is important.
 
 This file is organized in 2 parts:
 
-### 1. steps: choose the steps to run
+## 1. steps: choose the steps to run
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -15,9 +14,9 @@ This file is organized in 2 parts:
 
 Note: to have more details on steps, see Pipeline details page of the wiki.
 
-### 2. parameters for each step
+## 2. parameters for each step
 
-* Alignment_countTable_GE:
+### Alignment_countTable_GE:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -30,7 +29,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `reference.txt` | text for the aligment of genes expression in Materials and Methods | "Ensembl reference transcriptome v99 corresponding to the homo sapiens GRCH38 build" | "<insert_you_reference_here>" | NA |
 | `fastqscreen_index` | absolute path to the configuration file of references for fastq-screen alignment | "/mnt/beegfs/database/bioinfo/single-cell/INDEX/FASTQ_SCREEN/0.14.0/fastq_screen.conf" | "/mnt/beegfs/database/bioinfo/single-cell/INDEX/FASTQ_SCREEN/0.14.0/fastq_screen.conf" | NA |
 
-* Droplets_QC_GE:
+### Droplets_QC_GE:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -56,7 +55,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `str.genes.file` | RDS file with list of mecanic stress genes | "/mnt/beegfs/pipelines/single-cell/resources/GENELISTS/homo_sapiens_stress_symbols_20200224.rds" | determined from `species` parameter of `Droplets_QC_GE` | NA |
 | `translation.file` | file of translation between ENSG into Gene Symbol | "/mnt/beegfs/pipelines/single-cell/resources/GENE_CONVERT/EnsemblToGeneSymbol_Homo_sapiens.GRCh38.txt" | determined from `species` parameter of `Droplets_QC_GE` | NA |
 
-* Filtering_GE:
+### Filtering_GE:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -76,7 +75,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `cc.seurat.file` | RDS file with list of cell cycle genes for seurat | "/mnt/beegfs/pipelines/single-cell/resources/GENELISTS/homo_sapiens_cyclone_pairs_symbols_20191001.rds" | determined from `species` into seurat object | NA |
 | `cc.cyclone.file` | RDS file with list of cell cycle genes for cyclone | "/mnt/beegfs/pipelines/single-cell/resources/GENELISTS/homo_sapiens_cyclone_pairs_symbols_20191001.rds" | determined from `species` into seurat object | NA |
 
-* Norm_DimRed_Eval_GE:
+### Norm_DimRed_Eval_GE:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -98,7 +97,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `res.min` | number min of resolution to compute for evaluation | 0.1 | 0.1 | NA |
 | `res.steps` | steps for resolution to compute for evaluation | 0.2 | 0.1 | NA |
 
-* Clust_Markers_Annot_GE:
+### Clust_Markers_Annot_GE:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -113,7 +112,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `cfr.minscore` | minimum correlation score for clustifyr to consider | 0.40 | 0.35 | NA |
 | `sr.minscore` | minimum correlation score for SingleR to consider | 0.20 | 0.25 | NA |
 
-* Cerebro:
+### Cerebro:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -131,7 +130,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `remove.custom.DE` | remove results from customized differential expression analysis | FALSE | FALSE | TRUE,FALSE |
 | `gmt.file` | GMT file for cerebro | "/mnt/beegfs/pipelines/single-cell/resources/DATABASE/MSIGDB/7.1/msigdb_v7.1_GMTs/msigdb.v7.1.symbols.gmt" | "/mnt/beegfs/pipelines/single-cell/resources/DATABASE/MSIGDB/7.1/msigdb_v7.1_GMTs/msigdb.v7.1.symbols.gmt" | NA |
 
-* Alignment_countTable_ADT:
+### Alignment_countTable_ADT:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -142,7 +141,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `kindex.adt` | absolute path to index file for aligment | "/mnt/beegfs/userdata/m_aglave/ADT/kallisto_index/project_CITEseq_kallisto_index" | No default value | NA |
 | `tr2g.file.adt` | absolute path to tr2g file for aligment | "/mnt/beegfs/userdata/m_aglave/ADT/kallisto_index/project_CITEseq_tr2gs.txt" | No default value | NA |
 
-* Adding_ADT:
+### Adding_ADT:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -154,7 +153,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `ADT.max.cutoff` | list of quantile max to cutoff protein expression for plot | "q70,q95,q85" | "q95" * number of gene in "gene.names" parameter | NA |
 | `ADT.min.cutoff` | list of quantile min to cutoff protein expression for plot | "q30,q30,q55" | "q30" * number of gene in "gene.names" parameter | NA |
 
-* Alignment_annotations_TCR_BCR:
+### Alignment_annotations_TCR_BCR:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -166,7 +165,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `crindex.tcr_bcr` | CellRanger index for vdj analysis | "/mnt/beegfs/database/bioinfo/single-cell/TCR_REFERENCES/refdata-cellranger-vdj-GRCh38-alts-ensembl-3.1.0" | "/mnt/beegfs/database/bioinfo/single-cell/TCR_REFERENCES/refdata-cellranger-vdj-GRCh38-alts-ensembl-3.1.0" | NA |
 | `fastqscreen_index` | absolute path to the configuration file of references for fastq-screen alignment | "/mnt/beegfs/database/bioinfo/single-cell/INDEX/FASTQ_SCREEN/0.14.0/fastq_screen.conf" | "/mnt/beegfs/database/bioinfo/single-cell/INDEX/FASTQ_SCREEN/0.14.0/fastq_screen.conf" | NA |
 
-* Adding_TCR:
+### Adding_TCR:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -175,7 +174,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
 | `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
 
-* Adding_BCR:
+### Adding_BCR:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -184,8 +183,8 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
 | `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
 
-
-### Notes:
+---
+## Notes:
 
 * If there is not default value, the parameter is obligatory.
 * sctech is a common parameter for GE and ADT
@@ -194,8 +193,24 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 * The index for adt alignment must be specific of antibodies used. It can be made thanks to kb-python tool usable by conda.
 * The list of genes name in `gene.names` parameter, of Alignment_countTable_ADT step, must be in the same ordre than proteins name in the index, to keep the correspondance.
 * The `Droplets_QC_GE`, `Filtering_GE`, `Norm_DimRed_Eval_GE`, `Clust_Markers_Annot_GE`, `Adding_ADT`, `Adding_TCR`, `Adding_BCR` and `Cerebro` steps are proceded in this order. The input/output parameters are automatically detemined thanks to the step before. For exemple, if there is no `Adding_ADT` step, parameters of `Adding_TCR` step will be determined thanks to the `Clust_Markers_Annot_GE` step; if there are no `Adding_ADT`, `Adding_TCR` and `Adding_BCR` steps, parameters of `Cerebro` step will be determined thanks to the `Clust_Markers_Annot_GE` step.
+* You can comment some parameters in your file with '#' if you want to save it but not to use it.
 
-### Example of parameters file:
+## Example of main parameters file:
 
-* Example of minimal parameter file: see /mnt/beegfs/pipelines/single-cell/examples/Param_min.yaml
-* Empty maximal parameter file:  see /mnt/beegfs/pipelines/single-cell/examples/Param_max.yaml
+```
+# Yaml file for single-cell pipeline
+steps: ["Alignment_countTable_GE"]
+
+Alignment_countTable_GE:
+  sample.name.ge : ["0732M_GE"]
+  input.dir.ge : '/mnt/beegfs/userdata/m_aglave/fastq/'
+  output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/'
+  sctech : '10xv2'
+  kindex.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir.kidx'
+  tr2g.file.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir_tr2gs.txt'
+  reference.txt: 'Ensembl reference transcriptome v99 corresponding to the homo sapiens GRCH38 build'
+```
+
+* [Example of minimal parameter file](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_min.yaml)
+* [Empty maximal parameter file](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_max.yaml)
+

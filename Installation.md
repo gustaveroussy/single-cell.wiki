@@ -44,10 +44,14 @@ Or:
 1. download this workflow
 ![clone the pipeline](https://github.com/gustaveroussy/single-cell/blob/master/images/clone_pipeline.png).
 2. unzip the dowloaded file
-3. go in single-cell/resources/WHITELISTS/ and unzip the 3M-february-2018.txt.gz file.
+3. go in single-cell/resources/WHITELISTS/ and unzip the 3M-february-2018.txt.gz file:
+```
+        cd single-cell/resources/WHITELISTS/
+        gunzip 3M-february-2018.txt.gz
+```
 4. build singularity environment (singularity can be installed thanks to the "Installation of working environment" next section):
 ```
-        cd  envs/singularity/
+        cd  ../../envs/singularity/ #from WHITELISTS folder
         singularity build single_cell.simg single_cell.def
         singularity build single_cell_TCR_BCR.simg single_cell_TCR_BCR.def
         singularity build single_cell_oldcerebro.simg single_cell_oldcerebro.def

@@ -4,11 +4,16 @@
 
 # Welcome to the single-cell wiki!
 
-This is the Snakemake workflow for single-cell RNA-Seq analysis.
+---
+### Goal:  
+Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGenomics technology data.
 
-## Available Steps:
+---
+<img src="https://github.com/gustaveroussy/single-cell/blob/master/images/individual_analysis_pipeline.png" width="600" title="individual_analysis_pipeline" align="right" />
+
+### Available Steps:
 * Alignment_countTable_GE,
-* Alignment_countTable_ADT,
+* Alignment_countTable_ADT",
 * Alignment_annotations_TCR_BCR,
 * Droplets_QC_GE,
 * Filtering_GE,
@@ -17,11 +22,15 @@ This is the Snakemake workflow for single-cell RNA-Seq analysis.
 * Adding_ADT,
 * Adding_TCR,
 * Adding_BCR,
-* Cerebro
+* Cerebro.
 
-<p align="center">
-  <img src="https://github.com/mAGLAVE/scRNAseq_10X/blob/master/images/individual_analysis_pipeline.png" width="600" title="individual_analysis_pipeline">
-</p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 
 <p align="center">
   <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_footer.jpg" title="wiki_footer">

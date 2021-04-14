@@ -23,3 +23,5 @@
   * [Additional files](https://github.com/gustaveroussy/single-cell/wiki/Additional-files)
 
 [**Results interpretation**](https://github.com/gustaveroussy/single-cell/wiki/Results-interpretation)
+
+<br>

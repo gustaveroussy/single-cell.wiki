@@ -26,7 +26,7 @@ module load singularity
 ## Installation of pipeline
 To download this workflow you can use 2 methods:
 1. install git (see: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-2. `git clone https://github.com/mAGLAVE/single-cell.git`
+2. `git clone https://github.com/gustaveroussy/single-cell.git`
 3. go in single-cell/resources/WHITELISTS/ and unzip the 3M-february-2018.txt.gz file.
 4. built singularity environment (singularity can be installed thanks to the "Installation of working environment" next section):
 ```
@@ -37,7 +37,7 @@ To download this workflow you can use 2 methods:
 
 Or:
 1. download this workflow
-![clone the pipeline](https://github.com/mAGLAVE/single-cell/blob/master/images/clone_pipeline.png).
+![clone the pipeline](https://github.com/gustaveroussy/single-cell/blob/master/images/clone_pipeline.png).
 2. unzip the dowloaded file
 3. go in single-cell/resources/WHITELISTS/ and unzip the 3M-february-2018.txt.gz file.
 4. built singularity environment (singularity can be installed thanks to the "Installation of working environment" next section):

@@ -61,16 +61,26 @@ Normalize data, reduce dimensions, and make plots to help to choose the number o
   * LogNormalize:  
 The LogNormalize method is used to normalize, scale data and select `features.n` Highly Variable Genes. Bias factors are not regressed with this method. If person residuals are required for dimension reduction method, there are calculated during the dimension reduction step thanks to scale.data() function of Seurat.
   * SCTranform:  
-The SCTransform normalization method (Hafemeister C, Satija R. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biol. 2019;20 10.1186/s13059-019-1874-1.) is used to normalize, scale, select `features.n` Highly Variable Genes and regress out bias factors (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter). Person residuals from this regression is used for dimension reduction by 'pca'.
+The SCTransform normalization method is used to normalize, scale, select `features.n` Highly Variable Genes and regress out bias factors (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter). Person residuals from this regression is used for dimension reduction by 'pca'.
 
 * <u>Dimension Reduction:</u>  
   * pca:  
-
+pca (Principal component analysis) is a common method to reduce the dimensions of data. Here it is applied on person residuals computed of the `features.n` Highly Variable Genes.
   * scbfa:  
-
+scBFA is a Binary Factor Analysis model based on feature detection patterns alone (and ignoring feature quantification measurements). This model allows user to pass into a cell level covariate matrix to regress biases (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter).
+Here scbfa is applied on raw expression (non-normalized) of the `features.n` Highly Variable Genes.
   * bpca:  
-
+bpca (Binary PCA) is a PCA based on feature detection patterns alone. As scbfa, user can pass biases into a cell level covariate matrix to regress them.  
+bpca is applied on raw expression (non-normalized) of the `features.n` Highly Variable Genes.
   * mds:  
+mds (Multidimensional scaling)
+
+* <u>Choose the number of dimension to keep and the resolution:</u>  
+The number of dimensions to keep for further analysis is evaluated by assessing a range of reduced spaces (`dims.min`, `dims.max` and `dims.steps`). For each generated space, Louvain clustering of cells is performed using a range of values for the resolution parameter (`res.min`,`res.max` and `res.steps`).  
+The optimal space is manually evaluated as the one combination of kept dimensions and clustering resolution resolving the best structure (clusters homogeneity and compacity) in a Uniform Manifold Approximation and Projection space (UMAP). Additionaly, we can use the clustree method to assess if the selected optimal space corresponds to a relatively stable position in the clustering results tested for these dimensions/resolution combinations.
+
+
+
 
 ## Clust_Markers_Annot_GE
 ### Goal:

@@ -2,7 +2,7 @@ This is the entire tree structure of an analysis.
 
 Here we are in the output folder.
 
-## Analyse des échantillons individuellement
+## Analysis of individual samples
 
 ```bash
 [sample_name]                                            #1 folder per sample
@@ -92,7 +92,11 @@ Here we are in the output folder.
 
 ```
 
----
+
+## Analysis of integrated/grouped samples
+
+```
+```
 
 ### Note:
 * Some folders may be missing, as they depend on the type of analysis and the type of your initial data.

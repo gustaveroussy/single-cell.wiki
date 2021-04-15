@@ -1,15 +1,106 @@
 This is the entire tree structure of an analysis.
 
-Here we are in the output folder
+Here we are in the output folder.
 
-<details><summary>CLICK ME2</summary>
-<p>
+## Analyse des échantillons individuellement
 
-#### yes, even hidden code blocks!
+```
+[sample_name]                                            #1 folder per sample
+├── KALLISTOBUS
+│   ├── [sample_name].barcodes.txt                       #count matrix
+│   ├── [sample_name].genes.txt                          #count matrix
+│   ├── [sample_name].mtx                                #count matrix
+│   ├── run_info.json                                    #alignment run information
+│   └── Materials_and_Methods.txt
+├── QC_reads
+│   └── [sample_name]_RAW.html
+├── QC_droplets                                          #empty droplets are filtered
+│   ├── [sample_name]_kneeplot.png
+│   ├── [sample_name]_saturation_plot.png                #sequencing saturation
+│   ├── [sample_name]_QChist.png                         #histogramm of cell frequency according to some biases before filtering
+│   └── [sample_name]_QC_NON-NORMALIZED.rda              #seurat R object before filtering
+└── [Filtering_features_counts_biases]                   #ex:"F200_C1000_M0-0.2_R0-1_G5" = Features>200genes, Counts>1000UMI, 0%<%ARNmito<20%, 0%<%ARNribo<100%, Genes>5cells
+    └── [Filtering_Doublets]                                     #ex:"DOUBLETSFILTER_all" = filtred par all methods; "DOUBLETSKEPT" = not filtered
+        ├── [sample_name]_FILTERED_NON-NORMALIZED.rda            #seurat R object after filtering but before normalization and dimension reduction
+        ├── [sample_name]_QChist.png                             #histogramm of cell frequency according to some biases after filtering
+        └── [Normalisation_Method_Corrected_Biases]              #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
+            └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
+                ├── [sample_name]_LogNormalize_scbfa.rda: objet seurat après la normalisation et réduction de dimension.
+                ├── [sample_name]_RNA_scbfa_dims.bias.cor.png: corrélation entre les biais et les dimension; permet d'identifier les biais à corriger.
+                ├── clustree_RNA_scbfa: aide pour choisir le nombre de dimensions et la résolution à choisir.
+                │   ├── dimensions: représentation du nombre de cellules changeants de cluster selon le nombre de dimensions, avec résolution fixe.
+                │   │   ├── [sample_name]_RNA_RNA_scbfa11.png: 
+                │   │   └── ...
+                │   ├── louvain_resolution: représentation du nombre de cellules changeants de cluster selon la résolution, avec le nombre de dimensions fixe.
+                │   │   ├── [sample_name]_RNA_res10.png: 
+                │   │   └── ...
+                │   └── uMAPs
+                │       ├── [sample_name]_RNA_uMAPs_RNA_scbfa11_ALLres.png: graphes groupés 11 dimensions conservés, plusieurs résolutions.
+                │       ├── ...
+                │       ├── [sample_name]_uMAP_RNA_scbfa11_res9.png: graphe individuel 11 dimensions conservés, résolution à 0,9
+                │       └── ...
+                └── Résultats_finaux (exemple: pca_25_0.3: réduction de dimension = pca; dimensions = 25, résolution = 0,3)
+                    ├── cells_annotation: annotation des types cellulaire selon les bases de données à notre disposition.
+                    │   └── Outil_utilisé (exemple: singler, clustifyr)
+                    │       ├── [sample_name]_SCT_uMAP_SR_DatabaseImmuneCellExpressionData_cells.png: annotation cellule par cellule (suffixe "_cell ").
+                    │       ├── [sample_name]_SCT_uMAP_CFR_hema_microarray_matrix_clust.png: annotation par cluster (suffixe "_clust").
+                    │       └── ...
+                    ├── control_genes: représentation UMAP de l'expression des gènes de contrôles.
+                    │   ├── [sample_name]_control.genes_GAPDH_uMAP.png
+                    │   └── ...
+                    ├── found_markers: analyse différentielle par Wilcoxon
+                    │   ├── [sample_name]_findmarkers_top10_cluster1_vln.png: violinplot des 10 meilleurs gènes marqueurs, pour chaque cluster (ici le cluster 1).
+                    │   ├── ...
+                    │   ├── [sample_name]_findmarkers_top10_heatmap.png: heatmap des 10 meilleurs gènes marqueurs par cluster, pour tous les clusters.
+                    │   ├── [sample_name]_findmarkers_upset_all.png: diagramme de venn de tous les gènes marqueurs par cluster, pour tous les clusters.
+                    │   ├── [sample_name]_findmarkers_upset_top10.png: diagramme de venn des 10 meilleurs gènes marqueurs par cluster, pour tous les clusters.
+                    │   └── [sample_name]_SCT_pca.25_res.0.3_findmarkers_all.txt: tableau des gènes marqueurs identifiés.
+                    ├── markers
+                    │   ├── [sample]_markers_SINGLE_ABCC4_uMAP.png: UMAP des gènes marqueurs donnés par le(s) porteur(s) de projet (ici le gène ABCC4).
+                    │   └── ...
+                    ├── [sample_name]_SCT_pca_uMAP3d_dim25_res0.3.png: repésentation UMAP selon 3 dimensions.
+                    ├── [sample_name]_SCT_pca_uMAP_dim25_res0.3.png: représentation UMAP selon 2 dimensions.
+                    ├── [sample_name]_SCTransform_pca_25_0.3.crb: objet cerebro basé sur l'objet seurat final.
+                    ├── [sample_name]_SCTransform_pca_25_0.3.rda: objet seurat final.
+                    ├── technical: représentation des biais potentiels sur la UMAP.
+                    │   ├── [sample_name]_technical_MULTI_ALL_uMAPs.png
+                    │   └── …
+                    ├── TCR_results: résultats TCR.
+                    │   ├── Clusters_analysis : analyse par cluster permettant la comparaison entre clusters.
+                    │   │   ├── aaProperties_[sample_name].png : répertorie les propriétés physico-chimiques des acides aminés composant les récepteurs.
+                    │   │   ├── clust_cldiv[sample_name]png :  mesure la diversité des clonotypes au sein de chaque cluster (4 métriques:  Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE)).
+                    │   │   ├── clust_clhomeo[sample_name].png : proportion de cellules qui présentent les clonotypes selon leur fréquence parmis les colonotypes.
+                    │   │   ├── clust_clOverlap_[sample_name].png : pourcentage de clonotypes commun entre 2 clusters (les cluster n'ayant pas de TCR ne sont pas représentés).
+                    │   │   ├── clust_clprop[sample_name].png : proportion de cellules qui présentent les [x:y] plus fréquents clonotypes (organisé en rang).
+                    │   │   ├── clust_quantContig_[sample_name].png :  nombre de clonotype différent dans l'échantillon.
+                    │   │   ├── Frequency_top_10_clust{clust_num]_umap[sample_name].png : umap localisant les 10 TCR les plus fréquents par cluster.
+                    │   │   ├── overlap_[def_clonotype]_[sample_name].txt : pourcentage de clonotypes commun entre les clusters 2 à 2, avec le nom des clusters comparés, leur nombre de TCR, le nombre de TCR en commun et la liste de ces TCR en commun. 
+                    │   │   └── abundanceContig.png : le nombre de clonotype en fonction du nombre de cellules qui présente de clonotype.
+                    │   └── Global_analysis : analyse globale de l’échantillon, sans tenir compte des clusters.
+                    │         ├── aaProperties.png : répertorie les propriétés physico-chimiques des acides aminés composant les récepteurs.
+                    │         ├── abundanceContig.png : le nombre de clonotype en fonction du nombre de cellules qui présente de clonotype.
+                    │         ├── clhomeo.png : proportion de cellules qui présentent les clonotypes selon leur fréquence parmis les colonotypes.
+                    │         ├── cloneType.png : plusieurs umap avec la localisation de chaque partie du TCR + la taille des TRA et TRB.
+                    │         ├── clprop.png : proportion de cellules qui présentent les [x:y] plus fréquents clonotypes (organisé en rang).
+                    │         ├── Frequency_top_10_umap[sample_name].png : umap localisant les 10 TCR les plus fréquents.
+                    │         ├── Frequency_top11to20_umap[sample_name].png : umap localisant les 11 à 20 TCR les plus fréquents.
+                    │         ├── Frequency_umap[sample_name].png : répartition de la fréquence des clonotype (en gradient en haut et regroupés en classe en bas).
+                    │         ├── lengthContig.png : la longueur des TCR (chaînes combinées ou séparées).
+                    │         ├── QC_quantif.png : QC des récepteurs.
+                    │         ├── quantUniqueContig.png : nombre de clonotype différent dans l'échantillon.
+                    │         └── cldiv.png :  mesure la diversité des clonotypes au sein de l'échantillon (4 métriques:  Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE)).
+                    └── BCR_results:  résultats BCR.
+                        ├── Clusters_analysis : analyse par cluster permettant la comparaison entre clusters.
+                        │   ├──  même types de fichiers que pour le TCR
+                        │   └── ...
+                        └── Global_analysis : analyse globale de l’échantillon, sans tenir compte des clusters.
+                              ├── même types de fichiers que pour le TCR
+                              └── ...
 
-</p>
-</details>
+```
 
-Note:
+---
+
+### Note:
 * Some folders may be missing, as they depend on the type of analysis and the type of your initial data.
 * If the analysis was carried out by a bioinformatician from the Gustave Roussy bioinformatics core facility, this bioinformatician may only give you the relevant part of the sub-files in order to facilitate your exploration of the results.

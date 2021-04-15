@@ -27,10 +27,20 @@ Remove empty droplets and get some statistics on quality droplets.
 Cell barcodes by genes count table is loaded in R using the BUSpaRse package.  
 * <u>Remove empty droplets:</u>  
 To call real cells from empty droplets, we use the emptyDrops() function from the dropletUtils package, which assesses whether the RNA content associated with a cell barcode is significantly distinct from the ambient background RNA present within each sample. Barcodes with p-value < `emptydrops.fdr` parameter (Benjamini–Hochberg-corrected) were considered as legitimate cells for further analysis.  
+Kneeplot and saturation plot are generated during this step.  
 emptyDrops() is applied if the number of droplets is > `droplets.limit` parameter.  
 `emptydrops.retain` parameter is used if emptyDrops() fails, to consider all droplets with a number of UMI above this value as a cell.
 * <u>Translate ENG to Gene Symbol:</u>  
-References provided is under ENG code, so the translation to Gene Symbol is needed.
+The provided references are under ENG code, so the translation to Gene Symbol is required. This translation can be made by the `translation` (set to `TRUE`) and the `translation.file`.
+* <u>Statistics on quality cells:</u>  
+Here is determined several statistic on the cells:
+    * number of UMIs (transcripts),
+    * number of genes (features),
+    * percentages of transcripts: mitochondrial, ribosomal and mecanic stress transcripts.
+The histogramm of cell frequencies is generated during this step.  
+The parameters `pcmito.min`, `pcmito.max`, `pcribo.min`, `pcribo.max`, `min.features`, `min.counts`, `min.cells` allow to ESTIMATE the filtering next step.
+* <u>`species` parameter</u> 
+The `species` parameter is very important because it allows to automatically define the translation files and the gene list files (`mt.genes.file`, `crb.genes.file` and `str.genes.file` for this step, and `cc.seurat.file` and `cc.cyclone.file` for the Filtering next step).
 
 ## Filtering_GE
 ### Goal:

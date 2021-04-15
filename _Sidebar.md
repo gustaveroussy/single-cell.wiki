@@ -8,8 +8,7 @@
 
 [**Theory of single cell RNA seq**](https://github.com/gustaveroussy/single-cell/wiki/Theory-of-single-cell-RNA-seq)
 
-[**Pipeline details**](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-details)
-  * [Steps]()
+[**Pipeline details**]
   * [Alignment_countTable_GE]()
   * [Droplets_QC_GE]()
   * [Filtering_GE]()

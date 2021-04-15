@@ -4,7 +4,7 @@ Here we are in the output folder.
 
 ## Analyse des échantillons individuellement
 
-```
+```bash
 [sample_name]                                            #1 folder per sample
 ├── KALLISTOBUS
 │   ├── [sample_name].barcodes.txt                       #count matrix
@@ -41,7 +41,7 @@ Here we are in the output folder.
                 │       └── ...
                 └── [Clustering]                                                       #ex: dims25_res0.3: kept dimensions = 25, rssolution = 0,3
                     ├── cells_annotation                                               #cell type annotation according to the databases at our disposal
-                    │   └── [Tool_used] #ex: "singler", "clustifyr"
+                    │   └── [Tool_used]                                                #ex: "singler", "clustifyr"
                     │       ├── [sample_name]_[assay]_uMAP_SR_[Database]_cells.png     #cell by cell annotation ("_cell" suffix)
                     │       ├── [sample_name]_[assay]_uMAP_CFR_[Database]_clust.png    #cluster annotation ("_clust" suffix)
                     │       └── ...
@@ -62,37 +62,33 @@ Here we are in the output folder.
                     ├── technical                                                                               #representation of potential biases on the umap
                     │   ├── [sample_name]_technical_MULTI_ALL_uMAPs.png
                     │   └── …
-                    ├── TCR_results: résultats TCR.
-                    │   ├── Clusters_analysis : analyse par cluster permettant la comparaison entre clusters.
-                    │   │   ├── aaProperties_[sample_name].png : répertorie les propriétés physico-chimiques des acides aminés composant les récepteurs.
-                    │   │   ├── clust_cldiv[sample_name]png :  mesure la diversité des clonotypes au sein de chaque cluster (4 métriques:  Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE)).
-                    │   │   ├── clust_clhomeo[sample_name].png : proportion de cellules qui présentent les clonotypes selon leur fréquence parmis les colonotypes.
-                    │   │   ├── clust_clOverlap_[sample_name].png : pourcentage de clonotypes commun entre 2 clusters (les cluster n'ayant pas de TCR ne sont pas représentés).
-                    │   │   ├── clust_clprop[sample_name].png : proportion de cellules qui présentent les [x:y] plus fréquents clonotypes (organisé en rang).
-                    │   │   ├── clust_quantContig_[sample_name].png :  nombre de clonotype différent dans l'échantillon.
-                    │   │   ├── Frequency_top_10_clust{clust_num]_umap[sample_name].png : umap localisant les 10 TCR les plus fréquents par cluster.
-                    │   │   ├── overlap_[def_clonotype]_[sample_name].txt : pourcentage de clonotypes commun entre les clusters 2 à 2, avec le nom des clusters comparés, leur nombre de TCR, le nombre de TCR en commun et la liste de ces TCR en commun. 
-                    │   │   └── abundanceContig.png : le nombre de clonotype en fonction du nombre de cellules qui présente de clonotype.
-                    │   └── Global_analysis : analyse globale de l’échantillon, sans tenir compte des clusters.
-                    │         ├── aaProperties.png : répertorie les propriétés physico-chimiques des acides aminés composant les récepteurs.
-                    │         ├── abundanceContig.png : le nombre de clonotype en fonction du nombre de cellules qui présente de clonotype.
-                    │         ├── clhomeo.png : proportion de cellules qui présentent les clonotypes selon leur fréquence parmis les colonotypes.
-                    │         ├── cloneType.png : plusieurs umap avec la localisation de chaque partie du TCR + la taille des TRA et TRB.
-                    │         ├── clprop.png : proportion de cellules qui présentent les [x:y] plus fréquents clonotypes (organisé en rang).
-                    │         ├── Frequency_top_10_umap[sample_name].png : umap localisant les 10 TCR les plus fréquents.
-                    │         ├── Frequency_top11to20_umap[sample_name].png : umap localisant les 11 à 20 TCR les plus fréquents.
-                    │         ├── Frequency_umap[sample_name].png : répartition de la fréquence des clonotype (en gradient en haut et regroupés en classe en bas).
-                    │         ├── lengthContig.png : la longueur des TCR (chaînes combinées ou séparées).
-                    │         ├── QC_quantif.png : QC des récepteurs.
-                    │         ├── quantUniqueContig.png : nombre de clonotype différent dans l'échantillon.
-                    │         └── cldiv.png :  mesure la diversité des clonotypes au sein de l'échantillon (4 métriques:  Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE)).
-                    └── BCR_results:  résultats BCR.
-                        ├── Clusters_analysis : analyse par cluster permettant la comparaison entre clusters.
-                        │   ├──  même types de fichiers que pour le TCR
-                        │   └── ...
-                        └── Global_analysis : analyse globale de l’échantillon, sans tenir compte des clusters.
-                              ├── même types de fichiers que pour le TCR
-                              └── ...
+                    ├── TCR_results
+                    │   ├── Clusters_analysis                        #per cluster analysis
+                    │   │   ├── aaProperties_[sample_name].png       #lists the physicochemical properties of the amino acids that make up the receptors.
+                    │   │   ├── clust_cldiv[sample_name]png          #measures the diversity of clonotypes within each cluster (4 metrics: Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE))
+                    │   │   ├── clust_clhomeo[sample_name].png       #proportion of cells which present the clonotypes according to their frequency among the clonotypes
+                    │   │   ├── clust_clOverlap_[sample_name].png :  #percentage of common clonotypes between 2 clusters
+                    │   │   ├── clust_clprop[sample_name].png        #proportion of cells with the most frequent [x: y] clonotypes (organized in rank)
+                    │   │   ├── clust_quantContig_[sample_name].png  #number of different clonotype in the sample
+                    │   │   ├── Frequency_top_10_clust{clust_num]_umap[sample_name].png    #umap locating the 10 most frequent TCRs per cluster.
+                    │   │   ├── overlap_[def_clonotype]_[sample_name].txt                  #percentage of common clonotypes between the clusters, with the name of the compared clusters, their number of TCRs, the number of TCRs in common and the list of these TCRs in common.
+                    │   │   └── abundanceContig.png          #the number of clonotype depending on the number of cells that clonotype presents
+                    │   └── Global_analysis                  #overall analysis of the sample, disregarding clusters
+                    │         ├── aaProperties.png           #lists the physicochemical properties of the amino acids that make up the receptors.
+                    │         ├── abundanceContig.png        #number of clonotypes depending on the number of cells that clonotype presents
+                    │         ├── clhomeo.png                #proportion of cells that present clonotypes according to their frequency among the colonotypes
+                    │         ├── cloneType.png              #several umap with the location of each part of the TCR + the size of the TRA and TRB.
+                    │         ├── clprop.png                 #proportion of cells with the most frequent [x: y] clonotypes (organized in rank).
+                    │         ├── Frequency_top_10_umap[sample_name].png       #umap locating the 10 most frequent TCRs
+                    │         ├── Frequency_top11to20_umap[sample_name].png    #umap locating the 11 to 20 most frequent TCRs
+                    │         ├── Frequency_umap[sample_name].png              #distribution of the frequency of clonotypes (in gradient at the top and grouped in class at the bottom).
+                    │         ├── lengthContig.png                             #the length of the TCRs (combined or separate chains).
+                    │         ├── QC_quantif.png                               #QC of receptors
+                    │         ├── quantUniqueContig.png                        #number of different clonotypes in the sample
+                    │         └── cldiv.png                                    #measures the diversity of clonotypes within the sample (4 metrics:  Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE))
+                    └── BCR_results
+                        ├── ... #same as TCR
+                        └── ... #same as TCR
 
 ```
 

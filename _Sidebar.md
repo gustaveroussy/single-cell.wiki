@@ -20,7 +20,20 @@
 
 **Configuration**
   * [Parameter file](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file)
+    * [Steps](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Alignment_countTable_GE](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Droplets_QC_GE](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Filtering_GE](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Alignment_countTable_ADT](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Alignment_annotations_TCR_BCR](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
+    * [Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#1-steps-choose-the-steps-to-run)
   * [Additional files](https://github.com/gustaveroussy/single-cell/wiki/Additional-files)
+    * [Markersfile]()
 
 [**Results interpretation**](https://github.com/gustaveroussy/single-cell/wiki/Results-interpretation)
 

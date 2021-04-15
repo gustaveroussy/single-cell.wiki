@@ -106,7 +106,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `output.dir.ge` | absolute path to output folder | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_GE/F200_C1000_M0-0.2_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/","/mnt/beegfs/userdata/m_aglave/pipeline/output/sample2_GE/F200_C1000_M0-0.2_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/"] | determined from `output.dir.ge` of `Norm_DimRed_Eval_GE` if it exists | NA |
 | `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
 | `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
-| `markfile` | genes to plot on umap | see makfile section of Parameters files | No default value | NA |
+| `markfile` | genes to plot on umap | "/mnt/beegfs/userdata/m_aglave/pipeline/markers1.xslx,/mnt/beegfs/userdata/m_aglave/pipeline/markers2.xslx" | No default value | see Additional files of Configuration in this wiki |
 | `keep.dims` | number of dimension to keep for clustering (from 0 to keep.dims) | 25 | No default value | NA |
 | `keep.res` | resolution value for clustering | 0.5 | No default value | NA |
 | `cfr.minscore` | minimum correlation score for clustifyr to consider | 0.40 | 0.35 | NA |

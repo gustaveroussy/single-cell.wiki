@@ -37,6 +37,6 @@
 
 [**Results interpretation**](https://github.com/gustaveroussy/single-cell/wiki/Results-interpretation)
   * [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results)
-    * [Markersfile]()
-    * [Markersfile]()
+    * [Analysis of individual samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-individual-samples)
+    * [Analysis of integrated/grouped samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-integratedgrouped-samples)
 <br>

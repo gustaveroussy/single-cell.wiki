@@ -61,7 +61,7 @@ Here we are in the output folder.
                     ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.rda    #final seurat R object (here for 25 dimensions and 0.3 of resolution)
                     ├── technical                                                                               #representation of potential biases on the umap
                     │   ├── [sample_name]_technical_MULTI_ALL_uMAPs.png
-                    │   └── …
+                    │   └── ...
                     ├── TCR_results
                     │   ├── Clusters_analysis                                  #per cluster analysis
                     │   │   ├── aaProperties_[sample_name].png                 #lists the physicochemical properties of the amino acids that make up the receptors.
@@ -96,6 +96,18 @@ Here we are in the output folder.
 ## Analysis of integrated/grouped samples
 
 ```
+GROUPED_ANALYSIS 
+├──INTEGRATED                                                          #analysis of integrated samples
+│  └──[Name_Integration_data]
+│         └── [Normalisation_Method_Corrected_Biases]                  #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
+│                 └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
+│                     ├── ... #same as "Analysis of individual samples" section
+│                     └── ... #same as "Analysis of individual samples" section
+└── NO_INTEGRATED                                                      #analysis of grouped samples
+           └── [Normalisation_Method_Corrected_Biases]                 #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
+                   └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
+                       ├── ... #same as "Analysis of individual samples" section
+                       └── ... #same as "Analysis of individual samples" section
 ```
 
 ### Note:

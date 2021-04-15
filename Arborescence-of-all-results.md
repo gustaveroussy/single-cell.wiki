@@ -105,9 +105,9 @@ GROUPED_ANALYSIS 
 │                     └── ...                                          #same as "Analysis of individual samples" section
 └── NO_INTEGRATED                                                      #analysis of grouped samples
            └── [Normalisation_Method_Corrected_Biases]                 #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
-                   └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
-                       ├── ...                                          #same as "Analysis of individual samples" section
-                       └── ...                                          #same as "Analysis of individual samples" section
+                   └── [Dimension_Reduction_Method_Corrected_Biases]   #ex:"scbfa"
+                       ├── ...                                         #same as "Analysis of individual samples" section
+                       └── ...                                         #same as "Analysis of individual samples" section
 ```
 
 ### Note:

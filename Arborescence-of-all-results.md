@@ -26,8 +26,8 @@ Here we are in the output folder.
         └── [Normalisation_Method_Corrected_Biases]              #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
             └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
                 ├── [sample_name]_LogNormalize_scbfa.rda         #seurat R object after normalization and dimension reduction bur before clustering
-                ├── [sample_name]_RNA_scbfa_dims.bias.cor.png    #correlation between biases and dimensions; allows to identify the biases to correct.
-                ├── clustree_RNA_scbfa                           #help to choose the number of dimensions and the resolution for clustering
+                ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_dims.bias.cor.png    #correlation between biases and dimensions; allows to identify the biases to correct.
+                ├── clustree_[assay]_[Dimension_Reduction_Method]                           #help to choose the number of dimensions and the resolution for clustering
                 │   ├── dimensions                               #clustree representation of the number of changing cluster cells according to the number of dimensions, with fixed resolution
                 │   │   ├── [sample_name]_[assay]_[dimension_reduction_method]11.png
                 │   │   └── ...
@@ -35,9 +35,9 @@ Here we are in the output folder.
                 │   │   ├── [sample_name]_[assay]_res10.png
                 │   │   └── ...
                 │   └── uMAPs                                    #umap representation of a range of kept dimensions and resolution
-                │       ├── [sample_name]_[assay]_uMAPs_[assay]_[dimension_reduction_method]11_ALLres.png     #grouped graphs with 11 kept dimensions and all resolutions.
+                │       ├── [sample_name]_[assay]_uMAPs_[assay]_[Dimension_Reduction_Method]11_ALLres.png     #grouped graphs with 11 kept dimensions and all resolutions.
                 │       ├── ...
-                │       ├── [sample_name]_uMAP_[assay]_[dimension_reduction_method]11_res0.9.png              #graph with 11 kept dimensions and 0.9 resolutions
+                │       ├── [sample_name]_uMAP_[assay]_[Dimension_Reduction_Method]11_res0.9.png              #graph with 11 kept dimensions and 0.9 resolutions
                 │       └── ...
                 └── [Clustering]                                                       #ex: dims25_res0.3: kept dimensions = 25, rssolution = 0,3
                     ├── cells_annotation                                               #cell type annotation according to the databases at our disposal
@@ -51,14 +51,14 @@ Here we are in the output folder.
                     │   ├── [sample_name]_findmarkers_top10_heatmap.png                #heatmap of top 10 marker genes by cluster, for all clusters
                     │   ├── [sample_name]_findmarkers_upset_all.png                    #venn diagramm of all marker genes by cluster, for all clusters
                     │   ├── [sample_name]_findmarkers_upset_top10.png                  #venn diagramm of top 10 marker genes by cluster, for all clusters
-                    │   └── [sample_name]_SCT_pca.25_res.0.3_findmarkers_all.txt       #table of all identified marker genes
+                    │   └── [sample_name]_[assay]_[Dimension_Reduction_Method].25_res.0.3_findmarkers_all.txt       #table of all identified marker genes
                     ├── markers
                     │   ├── [sample]_markers_SINGLE_ABCC4_uMAP.png #umap of gene expressions of genes provided by the makefile (here ABCC4 gene)
                     │   └── ...
-                    ├── [sample_name]_[assay]_[dimension_reduction_method]_uMAP3d_dim25_res0.3.png              #umap in 3D
-                    ├── [sample_name]_[assay]_[dimension_reduction_method]_uMAP_dim25_res0.3.png                #umap in 2D
-                    ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.crb                       #cerebro object based on the final seurat R object (here for 25 dimensions and 0.3 of resolution)
-                    ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.rda                       #final seurat R object (here for 25 dimensions and 0.3 of resolution)
+                    ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_uMAP3d_dim25_res0.3.png              #umap in 3D
+                    ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_uMAP_dim25_res0.3.png                #umap in 2D
+                    ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.crb    #cerebro object based on the final seurat R object (here for 25 dimensions and 0.3 of resolution)
+                    ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.rda    #final seurat R object (here for 25 dimensions and 0.3 of resolution)
                     ├── technical                                                                               #representation of potential biases on the umap
                     │   ├── [sample_name]_technical_MULTI_ALL_uMAPs.png
                     │   └── …

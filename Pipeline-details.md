@@ -35,14 +35,22 @@ The provided references are under ENG code, so the translation to Gene Symbol is
 * <u>Statistics on quality cells:</u>  
 Here is determined several statistic on the cells: the number of UMIs (transcripts), the number of genes (features), the percentages of transcripts (mitochondrial, ribosomal and mecanic stress transcripts).  
 The histogramm of cell frequencies is generated during this step.  
-The parameters `pcmito.min`, `pcmito.max`, `pcribo.min`, `pcribo.max`, `min.features`, `min.counts`, `min.cells` allow to ESTIMATE the filtering next step.
+The parameters `pcmito.min`, `pcmito.max`, `pcribo.min`, `pcribo.max`, `min.features`, `min.counts`, `min.cells` allow to ESTIMATE the filtering but the filtering occurs during the Filtering_GE next step.
 * <u>`species` parameter:</u>  
-The `species` parameter is very important because it allows to automatically define the translation files and the gene list files (`mt.genes.file`, `crb.genes.file` and `str.genes.file` for this step, and `cc.seurat.file` and `cc.cyclone.file` for the Filtering next step).
+The `species` parameter is very important because it allows to automatically define the translation files and the gene list files (`mt.genes.file`, `crb.genes.file` and `str.genes.file` for this step, and `cc.seurat.file` and `cc.cyclone.file` for the Filtering_GE next step).
 
 ## Filtering_GE
 ### Goal:
-
+Remove bad quality cells (thanks to the Droplets_QC_GE previous step), compute cell cycle scoring and remove doublets
 ### How:
+* <u>`Filtering:</u>  
+The filtering is carried out thanks to the new setting thresholds.
+* <u>`Cell Cycle:</u>  
+Cell cycle scoring of each cell is performed using two methods : the CellcycleScoring() function from the Seurat package, and the cyclone() function from Scran.
+* <u>`Doublets:</u>   
+Barcodes corresponding to doublet cells are identified using two methods: scDblFinder using default parameters, and scds with its hybrid method using default parameters.  
+Doublets are removed by one method, by the unions of the 2 methods, or not removed according, to the `doublets.filter.method` parameter.
+A quick end of analysis is perform until technical biases graph to manually verified that the cells identified as doublets did not systematically correspond to cells in G2M phase ('LogNormalize', 'pca', '15' dimensions and '0.8' for the resolution).
 
 ## Norm_DimRed_Eval_GE
 ### Goal:

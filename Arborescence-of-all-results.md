@@ -39,27 +39,27 @@ Here we are in the output folder.
                 │       ├── ...
                 │       ├── [sample_name]_uMAP_[assay]_[dimension_reduction_method]11_res0.9.png              #graph with 11 kept dimensions and 0.9 resolutions
                 │       └── ...
-                └── [Clustering]                          #ex: dims25_res0.3: kept dimensions = 25, rssolution = 0,3
-                    ├── cells_annotation                  #cell type annotation according to the databases at our disposal
+                └── [Clustering]                                                       #ex: dims25_res0.3: kept dimensions = 25, rssolution = 0,3
+                    ├── cells_annotation                                               #cell type annotation according to the databases at our disposal
                     │   └── [Tool_used] #ex: "singler", "clustifyr"
                     │       ├── [sample_name]_[assay]_uMAP_SR_[Database]_cells.png     #cell by cell annotation ("_cell" suffix)
                     │       ├── [sample_name]_[assay]_uMAP_CFR_[Database]_clust.png    #cluster annotation ("_clust" suffix)
                     │       └── ...
                     ├── found_markers                                                  #differential gene expression analysis by Wilcoxon
-                    │   ├── [sample_name]_findmarkers_top10_cluster1_vln.png: violinplot des 10 meilleurs gènes marqueurs, pour chaque cluster (ici le cluster 1).
+                    │   ├── [sample_name]_findmarkers_top10_cluster1_vln.png           #violinplot of top 10 marker genes for each cluster (here cluster 1)
                     │   ├── ...
-                    │   ├── [sample_name]_findmarkers_top10_heatmap.png: heatmap des 10 meilleurs gènes marqueurs par cluster, pour tous les clusters.
-                    │   ├── [sample_name]_findmarkers_upset_all.png: diagramme de venn de tous les gènes marqueurs par cluster, pour tous les clusters.
-                    │   ├── [sample_name]_findmarkers_upset_top10.png: diagramme de venn des 10 meilleurs gènes marqueurs par cluster, pour tous les clusters.
-                    │   └── [sample_name]_SCT_pca.25_res.0.3_findmarkers_all.txt: tableau des gènes marqueurs identifiés.
+                    │   ├── [sample_name]_findmarkers_top10_heatmap.png                #heatmap of top 10 marker genes by cluster, for all clusters
+                    │   ├── [sample_name]_findmarkers_upset_all.png                    #venn diagramm of all marker genes by cluster, for all clusters
+                    │   ├── [sample_name]_findmarkers_upset_top10.png                  #venn diagramm of top 10 marker genes by cluster, for all clusters
+                    │   └── [sample_name]_SCT_pca.25_res.0.3_findmarkers_all.txt       #table of all identified marker genes
                     ├── markers
-                    │   ├── [sample]_markers_SINGLE_ABCC4_uMAP.png: UMAP des gènes marqueurs donnés par le(s) porteur(s) de projet (ici le gène ABCC4).
+                    │   ├── [sample]_markers_SINGLE_ABCC4_uMAP.png #umap of gene expressions of genes provided by the makefile (here ABCC4 gene)
                     │   └── ...
-                    ├── [sample_name]_SCT_pca_uMAP3d_dim25_res0.3.png: repésentation UMAP selon 3 dimensions.
-                    ├── [sample_name]_SCT_pca_uMAP_dim25_res0.3.png: représentation UMAP selon 2 dimensions.
-                    ├── [sample_name]_SCTransform_pca_25_0.3.crb: objet cerebro basé sur l'objet seurat final.
-                    ├── [sample_name]_SCTransform_pca_25_0.3.rda: objet seurat final.
-                    ├── technical: représentation des biais potentiels sur la UMAP.
+                    ├── [sample_name]_[assay]_[dimension_reduction_method]_uMAP3d_dim25_res0.3.png              #umap in 3D
+                    ├── [sample_name]_[assay]_[dimension_reduction_method]_uMAP_dim25_res0.3.png                #umap in 2D
+                    ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.crb                       #cerebro object based on the final seurat R object (here for 25 dimensions and 0.3 of resolution)
+                    ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.rda                       #final seurat R object (here for 25 dimensions and 0.3 of resolution)
+                    ├── technical                                                                               #representation of potential biases on the umap
                     │   ├── [sample_name]_technical_MULTI_ALL_uMAPs.png
                     │   └── …
                     ├── TCR_results: résultats TCR.

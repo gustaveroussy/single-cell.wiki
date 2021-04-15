@@ -26,7 +26,7 @@ Remove empty droplets and get some statistics on quality droplets.
 * <u>Count matrix loading:</u>  
 Cell barcodes by genes count table is loaded in R using the BUSpaRse package.  
 * <u>Remove empty droplets:</u>  
-To call real cells from empty droplets, we use the emptyDrops() function from the dropletUtils package, which assesses whether the RNA content associated with a cell barcode is significantly distinct from the ambient background RNA present within each sample. Barcodes with p-value < `emptydrops.fdr` parameter (Benjamini–Hochberg-corrected) were considered as legitimate cells for further analysis.  
+To call real cells from empty droplets, we use the emptyDrops() function from the dropletUtils package, which assesses whether the RNA content associated with a cell barcode is significantly distinct from the ambient background RNA present within each sample. Barcodes with p-value < `emptydrops.fdr` parameter (Benjamini–Hochberg-corrected) are considered as legitimate cells for further analysis.  
 Kneeplot and saturation plot are generated during this step.  
 emptyDrops() is applied if the number of droplets is > `droplets.limit` parameter.  
 `emptydrops.retain` parameter is used if emptyDrops() fails, to consider all droplets with a number of UMI above this value as a cell.
@@ -86,10 +86,10 @@ Make the final clustering, the cell types annotation, the identification of mark
 * <u>Clustering:</u>  
 The clustering is performed by Louvain algorithm with `keep.dims` first dimensions and `keep.res` for the resolution.
 * <u>Cell types annotation:</u>  
-An automatic annotation of cell types was perfom by SingleR (with fine-tuning step) and ClustifyR, using packages built-in references. It labels clusters (or cells) from a dataset based on similarity (Spearman correlation score) to a reference dataset with known labels.  
-The labels with a correlation score greater than `sr.minscore` for SingleR or greater than `cfr.minscore` for ClustifyR were kept.
+An automatic annotation of cell types is perfom by SingleR (with fine-tuning step) and ClustifyR, using packages built-in references. It labels clusters (or cells) from a dataset based on similarity (Spearman correlation score) to a reference dataset with known labels.  
+The labels with a correlation score greater than `sr.minscore` for SingleR or greater than `cfr.minscore` for ClustifyR are kept.
 * <u>Markers genes:</u>  
-Marker genes for Louvain clusters were identified through a « one versus all others » differential analysis using the Wilcoxon test through the FindAllMarkers() function from Seurat, considering only genes with a minimum log fold-change of 0.5 in at least 75 % of cells from one of the groups compared, and FDR-adjusted p-values <0.05 (Benjaminin-Hochberg method).
+Marker genes for Louvain clusters are identified through a « one versus all others » differential analysis using the Wilcoxon test through the FindAllMarkers() function from Seurat, considering only genes with a minimum log fold-change of 0.5 in at least 75 % of cells from one of the groups compared, and FDR-adjusted p-values <0.05 (Benjaminin-Hochberg method).
 * <u>Plots of genes lists provided:</u>  
 All genes provided by files into `markfile` parameter are their expression plotted on the umap.
 
@@ -101,13 +101,20 @@ Cerebro, cell report browser, is an AppShiny which allows users to interactively
 
 ## Alignment_countTable_ADT
 ### Goal:
-
+Make quality control of reads and get the count matrix from fastq files.
 ### How:
+* <u>Reads quality control:</u>  
+Reads quality control is performed using fastqc. The results are grouped by multiqc.  
+* <u>Pseudo-mapping and quantification:</u>  
+Reads are pseudo-mapped to the reference setting (`kindex.adt` and `tr2g.file.adt` paramters) with kallisto using its «bus» subcommand and parameters corresponding to the 10X Chromium scRNA-Seq chemistry set (`sctech` parameter).  
+Barcode correction using whitelist provided by the manufacturer (10X Genomics) and gene-based reads quantification are performed with BUStools.
 
 ## Adding_ADT
 ### Goal:
-
+Merge Gene Expression and ADT expression.
 ### How:
+Count matrix is loaded in R (v3.6.3) using the BUSpaRse package.
+Only cell barcodes of ADT count matrix corresponding to the cell barcodes of gene expression are kept. Counting table is log-normalize (NormalizeData() function from Seurat), and correlation beetween protein levels and gene expression levels is plotted on UMAP.
 
 ## Alignment_annotations_TCR_BCR
 ### Goal:
@@ -122,10 +129,10 @@ Cell Ranger (10X Genomics) is used to generate single-cell V(D)J sequences and a
 ### Goal:
 Merge Gene Expression and TCR annotation.
 ### How:
-The annotation was merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on TCR chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.
+The annotation is merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on TCR chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.
 
 ## Adding_BCR
 ### Goal:
-Merge Gene Expression and BCR annotation.
+Merge Gene Expression and BCR (Ig) annotation.
 ### How:
-The annotation was merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on Ig chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.
+The annotation is merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on Ig chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.

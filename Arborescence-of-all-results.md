@@ -53,7 +53,7 @@ Here we are in the output folder.
                     │   ├── [sample_name]_findmarkers_upset_top10.png                  #venn diagramm of top 10 marker genes by cluster, for all clusters
                     │   └── [sample_name]_[assay]_[Dimension_Reduction_Method].25_res.0.3_findmarkers_all.txt       #table of all identified marker genes
                     ├── markers
-                    │   ├── [sample]_markers_SINGLE_ABCC4_uMAP.png #umap of gene expressions of genes provided by the makefile (here ABCC4 gene)
+                    │   ├── [sample]_markers_SINGLE_ABCC4_uMAP.png             #umap of gene expressions of genes provided by the makefile (here ABCC4 gene)
                     │   └── ...
                     ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_uMAP3d_dim25_res0.3.png       #umap in 3D
                     ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_uMAP_dim25_res0.3.png         #umap in 2D
@@ -69,7 +69,7 @@ Here we are in the output folder.
                     │   │   ├── clust_clhomeo[sample_name].png                 #proportion of cells which present the clonotypes according to their frequency among the clonotypes
                     │   │   ├── clust_clOverlap_[sample_name].png :            #percentage of common clonotypes between 2 clusters
                     │   │   ├── clust_clprop[sample_name].png                  #proportion of cells with the most frequent [x: y] clonotypes (organized in rank)
-                    │   │   ├── clust_quantContig_[sample_name].png  #number of different clonotype in the sample
+                    │   │   ├── clust_quantContig_[sample_name].png            #number of different clonotype in the sample
                     │   │   ├── Frequency_top_10_clust{clust_num]_umap[sample_name].png    #umap locating the 10 most frequent TCRs per cluster.
                     │   │   ├── overlap_[def_clonotype]_[sample_name].txt                  #percentage of common clonotypes between the clusters, with the name of the compared clusters, their number of TCRs, the number of TCRs in common and the list of these TCRs in common.
                     │   │   └── abundanceContig.png          #the number of clonotype depending on the number of cells that clonotype presents

@@ -67,10 +67,10 @@ The SCTransform normalization method is used to normalize, scale, select `featur
   * pca:  
 pca (Principal component analysis) is a common method to reduce the dimensions of data. Here it is applied on person residuals computed of the `features.n` Highly Variable Genes.
   * scbfa:  
-scBFA is a Binary Factor Analysis model based on feature detection patterns alone (and ignoring feature quantification measurements). This model allows user to pass into a cell level covariate matrix to regress biases (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter).
+scBFA is a Binary Factor Analysis model based on feature detection patterns alone (and ignoring feature quantification measurements). This model allows user to pass into a cell level covariate matrix to regress biases (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter). `vtr.scale` parameter allows to center numerical biaises to regress.
 Here scbfa is applied on raw expression (non-normalized) of the `features.n` Highly Variable Genes.
   * bpca:  
-bpca (Binary PCA) is a PCA based on feature detection patterns alone. As scbfa, user can pass biases into a cell level covariate matrix to regress them.  
+bpca (Binary PCA) is a PCA based on feature detection patterns alone. As scbfa, user can pass biases into a cell level covariate matrix to regress them (set in `vtr` parameter). `vtr.scale` parameter allows to center numerical biaises to regress.
 bpca is applied on raw expression (non-normalized) of the `features.n` Highly Variable Genes.
   * mds:  
 mds (Multidimensional scaling)
@@ -79,18 +79,25 @@ mds (Multidimensional scaling)
 The number of dimensions to keep for further analysis is evaluated by assessing a range of reduced spaces (`dims.min`, `dims.max` and `dims.steps`). For each generated space, Louvain clustering of cells is performed using a range of values for the resolution parameter (`res.min`,`res.max` and `res.steps`).  
 The optimal space is manually evaluated as the one combination of kept dimensions and clustering resolution resolving the best structure (clusters homogeneity and compacity) in a Uniform Manifold Approximation and Projection space (UMAP). Additionaly, we can use the clustree method to assess if the selected optimal space corresponds to a relatively stable position in the clustering results tested for these dimensions/resolution combinations.
 
-
-
-
 ## Clust_Markers_Annot_GE
 ### Goal:
-
+Make the final clustering, the cell types annotation, the identification of markers genes, et plot the genes lists provided.
 ### How:
+* <u>Clustering:</u>  
+The clustering is performed by Louvain algorithm with `keep.dims` first dimensions and `keep.res` for the resolution.
+* <u>Cell types annotation:</u>  
+An automatic annotation of cell types was perfom by SingleR (with fine-tuning step) and ClustifyR, using packages built-in references. It labels clusters (or cells) from a dataset based on similarity (Spearman correlation score) to a reference dataset with known labels.  
+The labels with a correlation score greater than `sr.minscore` for SingleR or greater than `cfr.minscore` for ClustifyR were kept.
+* <u>Markers genes:</u>  
+Marker genes for Louvain clusters were identified through a « one versus all others » differential analysis using the Wilcoxon test through the FindAllMarkers() function from Seurat, considering only genes with a minimum log fold-change of 0.5 in at least 75 % of cells from one of the groups compared, and FDR-adjusted p-values <0.05 (Benjaminin-Hochberg method).
+* <u>Plots of genes lists provided:</u>  
+All genes provided by files into `markfile` parameter are their expression plotted on the umap.
 
 ## Cerebro
 ### Goal:
-
+Get a cerebro file to upload in the R Shiny Cerebro app.
 ### How:
+Cerebro, cell report browser, is an AppShiny which allows users to interactively visualize various parts of single cell transcriptomics analysis without requiring bioinformatics expertise. This package is also used to identify most expressed genes, and to compute pathway enrichment on marker genes (based on the Enrichr API) and Gene Set Enrichment Analysis (uses the Gene Set Variation Analysis method in combination with additional statistics as published by Diaz-Mejia et. al.(Diaz-Mejia JJ, Meng EC, Pico AR et al. Evaluation of methods to assign cell type labels to cell clusters from single-cell RNA-sequencing data [version 3; peer review: 2 approved, 1 approved with reservations]. F1000Research 2019, 8(ISCB Comm J):296 (https://doi.org/10.12688/f1000research.18490.3))) from the MSigDB (H collection : hallmark gene sets).
 
 ## Alignment_countTable_ADT
 ### Goal:
@@ -104,16 +111,21 @@ The optimal space is manually evaluated as the one combination of kept dimension
 
 ## Alignment_annotations_TCR_BCR
 ### Goal:
-
+Make quality control of reads and get the list of clonotypes from fastq files.
 ### How:
+* <u>Reads quality control:</u>  
+Reads quality control is performed using fastqc and assignment to the expected genome species evaluated with fastq-screen. The results are grouped by multiqc.  
+* <u>Clonotypes Annotation</u>  
+Cell Ranger (10X Genomics) is used to generate single-cell V(D)J sequences and annotations. 
 
 ## Adding_TCR
 ### Goal:
-
+Merge Gene Expression and TCR annotation.
 ### How:
+The annotation was merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on TCR chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.
 
 ## Adding_BCR
 ### Goal:
-
+Merge Gene Expression and BCR annotation.
 ### How:
-
+The annotation was merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on Ig chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.

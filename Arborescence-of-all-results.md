@@ -55,20 +55,20 @@ Here we are in the output folder.
                     ├── markers
                     │   ├── [sample]_markers_SINGLE_ABCC4_uMAP.png #umap of gene expressions of genes provided by the makefile (here ABCC4 gene)
                     │   └── ...
-                    ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_uMAP3d_dim25_res0.3.png              #umap in 3D
-                    ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_uMAP_dim25_res0.3.png                #umap in 2D
+                    ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_uMAP3d_dim25_res0.3.png       #umap in 3D
+                    ├── [sample_name]_[assay]_[Dimension_Reduction_Method]_uMAP_dim25_res0.3.png         #umap in 2D
                     ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.crb    #cerebro object based on the final seurat R object (here for 25 dimensions and 0.3 of resolution)
                     ├── [sample_name]_[Normalisation_Method_Corrected_Biases]_[Dimension_Reduction_Method_Corrected_Biases]_25_0.3.rda    #final seurat R object (here for 25 dimensions and 0.3 of resolution)
                     ├── technical                                                                               #representation of potential biases on the umap
                     │   ├── [sample_name]_technical_MULTI_ALL_uMAPs.png
                     │   └── …
                     ├── TCR_results
-                    │   ├── Clusters_analysis                        #per cluster analysis
-                    │   │   ├── aaProperties_[sample_name].png       #lists the physicochemical properties of the amino acids that make up the receptors.
-                    │   │   ├── clust_cldiv[sample_name]png          #measures the diversity of clonotypes within each cluster (4 metrics: Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE))
-                    │   │   ├── clust_clhomeo[sample_name].png       #proportion of cells which present the clonotypes according to their frequency among the clonotypes
-                    │   │   ├── clust_clOverlap_[sample_name].png :  #percentage of common clonotypes between 2 clusters
-                    │   │   ├── clust_clprop[sample_name].png        #proportion of cells with the most frequent [x: y] clonotypes (organized in rank)
+                    │   ├── Clusters_analysis                                  #per cluster analysis
+                    │   │   ├── aaProperties_[sample_name].png                 #lists the physicochemical properties of the amino acids that make up the receptors.
+                    │   │   ├── clust_cldiv[sample_name]png                    #measures the diversity of clonotypes within each cluster (4 metrics: Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE))
+                    │   │   ├── clust_clhomeo[sample_name].png                 #proportion of cells which present the clonotypes according to their frequency among the clonotypes
+                    │   │   ├── clust_clOverlap_[sample_name].png :            #percentage of common clonotypes between 2 clusters
+                    │   │   ├── clust_clprop[sample_name].png                  #proportion of cells with the most frequent [x: y] clonotypes (organized in rank)
                     │   │   ├── clust_quantContig_[sample_name].png  #number of different clonotype in the sample
                     │   │   ├── Frequency_top_10_clust{clust_num]_umap[sample_name].png    #umap locating the 10 most frequent TCRs per cluster.
                     │   │   ├── overlap_[def_clonotype]_[sample_name].txt                  #percentage of common clonotypes between the clusters, with the name of the compared clusters, their number of TCRs, the number of TCRs in common and the list of these TCRs in common.
@@ -87,8 +87,8 @@ Here we are in the output folder.
                     │         ├── quantUniqueContig.png                        #number of different clonotypes in the sample
                     │         └── cldiv.png                                    #measures the diversity of clonotypes within the sample (4 metrics:  Shannon, inverse Simpson,  Chao1, and Abundance-based Coverage Estimator (ACE))
                     └── BCR_results
-                        ├── ... #same as TCR
-                        └── ... #same as TCR
+                        ├── ...            #same as TCR
+                        └── ...            #same as TCR
 
 ```
 

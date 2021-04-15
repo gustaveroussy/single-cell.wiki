@@ -56,13 +56,15 @@ A quick end of analysis is perform until technical biases graph to manually veri
 ### Goal:
 Normalize data, reduce dimensions, and make plots to help to choose the number of dimension to keep and the resolution for the Clust_Markers_Annot_GE next step.
 ### How:
-**2 methods are available for Normalization:**
-* <u>LogNormalize:</u>  
 
-* <u>SCTranform:</u>  
+* <u>Normalization:</u>  
+ * LogNormalize:  
+
+ * SCTranform:  
 The SCTransform normalization method (Hafemeister C, Satija R. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biol. 2019;20 10.1186/s13059-019-1874-1.) is used to normalize, scale, select 3000 Highly Variable Genes and regress out bias factors (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts, proportion of mechanical stress response transcripts). Person residuals from this regression is used for dimension reduction by 'pca'.
 
-**2 methods are available for Dimension Reduction:**
+* <u>Dimension Reduction:</u>  
+
 
 ## Clust_Markers_Annot_GE
 ### Goal:

@@ -35,20 +35,17 @@ Here we are in the output folder.
                 │   │   ├── [sample_name]_[assay]_res10.png
                 │   │   └── ...
                 │   └── uMAPs                                    #umap representation of a range of kept dimensions and resolution
-                │       ├── [sample_name]_[assay]_uMAPs_[assay]_[dimension_reduction_method]11_ALLres.png #grouped graphs with 11 kept dimensions and all resolutions.
+                │       ├── [sample_name]_[assay]_uMAPs_[assay]_[dimension_reduction_method]11_ALLres.png     #grouped graphs with 11 kept dimensions and all resolutions.
                 │       ├── ...
-                │       ├── [sample_name]_uMAP_[assay]_[dimension_reduction_method]11_res0.9.png #graph with 11 kept dimensions and 0.9 resolutions
+                │       ├── [sample_name]_uMAP_[assay]_[dimension_reduction_method]11_res0.9.png              #graph with 11 kept dimensions and 0.9 resolutions
                 │       └── ...
-                └── Résultats_finaux (exemple: pca_25_0.3: réduction de dimension = pca; dimensions = 25, résolution = 0,3)
-                    ├── cells_annotation: annotation des types cellulaire selon les bases de données à notre disposition.
-                    │   └── Outil_utilisé (exemple: singler, clustifyr)
-                    │       ├── [sample_name]_SCT_uMAP_SR_DatabaseImmuneCellExpressionData_cells.png: annotation cellule par cellule (suffixe "_cell ").
-                    │       ├── [sample_name]_SCT_uMAP_CFR_hema_microarray_matrix_clust.png: annotation par cluster (suffixe "_clust").
+                └── [Clustering]                          #ex: dims25_res0.3: kept dimensions = 25, rssolution = 0,3
+                    ├── cells_annotation                  #cell type annotation according to the databases at our disposal
+                    │   └── [Tool_used] #ex: "singler", "clustifyr"
+                    │       ├── [sample_name]_[assay]_uMAP_SR_[Database]_cells.png     #cell by cell annotation ("_cell" suffix)
+                    │       ├── [sample_name]_[assay]_uMAP_CFR_[Database]_clust.png    #cluster annotation ("_clust" suffix)
                     │       └── ...
-                    ├── control_genes: représentation UMAP de l'expression des gènes de contrôles.
-                    │   ├── [sample_name]_control.genes_GAPDH_uMAP.png
-                    │   └── ...
-                    ├── found_markers: analyse différentielle par Wilcoxon
+                    ├── found_markers                                                  #differential gene expression analysis by Wilcoxon
                     │   ├── [sample_name]_findmarkers_top10_cluster1_vln.png: violinplot des 10 meilleurs gènes marqueurs, pour chaque cluster (ici le cluster 1).
                     │   ├── ...
                     │   ├── [sample_name]_findmarkers_top10_heatmap.png: heatmap des 10 meilleurs gènes marqueurs par cluster, pour tous les clusters.

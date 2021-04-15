@@ -95,19 +95,19 @@ Here we are in the output folder.
 
 ## Analysis of integrated/grouped samples
 
-```
+```bash
 GROUPED_ANALYSIS 
 ├──INTEGRATED                                                          #analysis of integrated samples
 │  └──[Name_Integration_data]
 │         └── [Normalisation_Method_Corrected_Biases]                  #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
 │                 └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
-│                     ├── ... #same as "Analysis of individual samples" section
-│                     └── ... #same as "Analysis of individual samples" section
+│                     ├── ...                                          #same as "Analysis of individual samples" section
+│                     └── ...                                          #same as "Analysis of individual samples" section
 └── NO_INTEGRATED                                                      #analysis of grouped samples
            └── [Normalisation_Method_Corrected_Biases]                 #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
                    └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
-                       ├── ... #same as "Analysis of individual samples" section
-                       └── ... #same as "Analysis of individual samples" section
+                       ├── ...                                          #same as "Analysis of individual samples" section
+                       └── ...                                          #same as "Analysis of individual samples" section
 ```
 
 ### Note:

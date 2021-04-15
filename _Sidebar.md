@@ -10,11 +10,11 @@
 
 [**Pipeline details**](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-details)
 
-[**Installation**](https://github.com/gustaveroussy/single-cell/wiki/Installation)
+**Installation**
   * [Flamingo](https://github.com/gustaveroussy/single-cell/wiki/Installation#installation-on-flamingo-the-grs-computing-cluster)  
   * [Local](https://github.com/gustaveroussy/single-cell/wiki/Installation#manual-installation-on-your-local-machine)
 
-[**Usage**](https://github.com/gustaveroussy/single-cell/wiki/Usage)
+**Usage**
   * [Flamingo](https://github.com/gustaveroussy/single-cell/wiki/Usage#usage-on-flamingo-the-grs-computing-cluster)
   * [Local](https://github.com/gustaveroussy/single-cell/wiki/Usage#usage-on-your-local-machine)
 
@@ -35,7 +35,7 @@
   * [Additional files](https://github.com/gustaveroussy/single-cell/wiki/Additional-files)
     * [Markersfile]()
 
-[**Results interpretation**](https://github.com/gustaveroussy/single-cell/wiki/Results-interpretation)
+**Results interpretation**
   * [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results)
     * [Analysis of individual samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-individual-samples)
     * [Analysis of integrated/grouped samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-integratedgrouped-samples)

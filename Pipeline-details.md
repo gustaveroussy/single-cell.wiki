@@ -13,18 +13,24 @@ If these tag are already at the end of your sample, they will not be added.
 ### Goal:
 Make quality control of reads and get the count matrix from fastq files.
 ### How:
+* <u>Reads quality control:</u>  
 Reads quality control is performed using fastqc and assignment to the expected genome species evaluated with fastq-screen. The results are grouped by multiqc.  
-Reads are pseudo-mapped to the reference setting (`kindex.ge` and `tr2g.file.ge` paramters) with kallisto using its «bus» subcommand and parameters corresponding to the 10X Chromium scRNA-Seq chemistry set (`sctech` parameter).
+* <u>Pseudo-mapping and quantification:</u>  
+Reads are pseudo-mapped to the reference setting (`kindex.ge` and `tr2g.file.ge` paramters) with kallisto using its «bus» subcommand and parameters corresponding to the 10X Chromium scRNA-Seq chemistry set (`sctech` parameter).  
 Barcode correction using whitelist provided by the manufacturer (10X Genomics) and gene-based reads quantification are performed with BUStools.
 
 ## Droplets_QC_GE
 ### Goal:
 Remove empty droplets and get some statistics on quality droplets.
 ### How:
+* <u>Count matrix loading:</u>  
 Cell barcodes by genes count table is loaded in R using the BUSpaRse package.  
-To call real cells from empty droplets, we use the emptyDrops() function from the dropletUtils package, which assesses whether the RNA content associated with a cell barcode is significantly distinct from the ambient background RNA present within each sample. Barcodes with p-value < `emptydrops.fdr` parameter (Benjamini–Hochberg-corrected) were considered as legitimate cells for further analysis.
-emptyDrops() is applied if the number of droplets is > `droplets.limit` parameter.
-`emptydrops.retain` parameter is used if emptyDrops() fail, to consider all droplets with a number of UMI above this value is considered as a cell
+* <u>Remove empty droplets:</u>  
+To call real cells from empty droplets, we use the emptyDrops() function from the dropletUtils package, which assesses whether the RNA content associated with a cell barcode is significantly distinct from the ambient background RNA present within each sample. Barcodes with p-value < `emptydrops.fdr` parameter (Benjamini–Hochberg-corrected) were considered as legitimate cells for further analysis.  
+emptyDrops() is applied if the number of droplets is > `droplets.limit` parameter.  
+`emptydrops.retain` parameter is used if emptyDrops() fails, to consider all droplets with a number of UMI above this value as a cell.
+* <u>Translate ENG to Gene Symbol:</u>  
+References provided is under ENG code, so the translation to Gene Symbol is needed.
 
 ## Filtering_GE
 ### Goal:

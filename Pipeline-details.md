@@ -33,11 +33,7 @@ emptyDrops() is applied if the number of droplets is > `droplets.limit` paramete
 * <u>Translate ENG to Gene Symbol:</u>  
 The provided references are under ENG code, so the translation to Gene Symbol is required. This translation can be made by the `translation` (set to `TRUE`) and the `translation.file`.
 * <u>Statistics on quality cells:</u>  
-Here is determined several statistic on the cells:
-    * number of UMIs (transcripts),
-    * number of genes (features),
-    * percentages of transcripts: mitochondrial, ribosomal and mecanic stress transcripts.
-
+Here is determined several statistic on the cells: the number of UMIs (transcripts), the number of genes (features), the percentages of transcripts (mitochondrial, ribosomal and mecanic stress transcripts).  
 The histogramm of cell frequencies is generated during this step.  
 The parameters `pcmito.min`, `pcmito.max`, `pcribo.min`, `pcribo.max`, `min.features`, `min.counts`, `min.cells` allow to ESTIMATE the filtering next step.
 * <u>`species` parameter:</u>  

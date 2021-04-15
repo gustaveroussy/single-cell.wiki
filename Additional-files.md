@@ -22,3 +22,5 @@ It is a excel file (.xslx), composed of 2 columns: the first contains the names 
 | FCER1A | DC |
 | CST3 | DC |
 | PPBP | Platelet |
+
+You can put as many genes and have as many files as you want.

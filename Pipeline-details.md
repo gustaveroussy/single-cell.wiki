@@ -58,13 +58,19 @@ Normalize data, reduce dimensions, and make plots to help to choose the number o
 ### How:
 
 * <u>Normalization:</u>  
- * LogNormalize:  
-
- * SCTranform:  
-The SCTransform normalization method (Hafemeister C, Satija R. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biol. 2019;20 10.1186/s13059-019-1874-1.) is used to normalize, scale, select 3000 Highly Variable Genes and regress out bias factors (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts, proportion of mechanical stress response transcripts). Person residuals from this regression is used for dimension reduction by 'pca'.
+  * LogNormalize:  
+The LogNormalize method is used to normalize, scale data and select `features.n` Highly Variable Genes. Bias factors are not regressed with this method. If person residuals are required for dimension reduction method, there are calculated during the dimension reduction step thanks to scale.data() function of Seurat.
+  * SCTranform:  
+The SCTransform normalization method (Hafemeister C, Satija R. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biol. 2019;20 10.1186/s13059-019-1874-1.) is used to normalize, scale, select `features.n` Highly Variable Genes and regress out bias factors (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter). Person residuals from this regression is used for dimension reduction by 'pca'.
 
 * <u>Dimension Reduction:</u>  
+  * pca:  
 
+  * scbfa:  
+
+  * bpca:  
+
+  * mds:  
 
 ## Clust_Markers_Annot_GE
 ### Goal:

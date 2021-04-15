@@ -9,7 +9,18 @@
 [**Theory of single cell RNA seq**](https://github.com/gustaveroussy/single-cell/wiki/Theory-of-single-cell-RNA-seq)
 
 [**Pipeline details**](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-details)
-
+  * [Steps]()
+  * [Alignment_countTable_GE]()
+  * [Droplets_QC_GE]()
+  * [Filtering_GE]()
+  * [Norm_DimRed_Eval_GE]()
+  * [Clust_Markers_Annot_GE]()
+  * [Cerebro]()
+  * [Alignment_countTable_ADT]()
+  * [Adding_ADT]()
+  * [Alignment_annotations_TCR_BCR]()
+  * [Adding_TCR]()
+  * [Adding_BCR]()
 **Installation**
   * [Flamingo](https://github.com/gustaveroussy/single-cell/wiki/Installation#installation-on-flamingo-the-grs-computing-cluster)  
   * [Local](https://github.com/gustaveroussy/single-cell/wiki/Installation#manual-installation-on-your-local-machine)

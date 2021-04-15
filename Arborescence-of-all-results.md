@@ -25,19 +25,19 @@ Here we are in the output folder.
         ├── [sample_name]_QChist.png                             #histogramm of cell frequency according to some biases after filtering
         └── [Normalisation_Method_Corrected_Biases]              #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
             └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
-                ├── [sample_name]_LogNormalize_scbfa.rda: objet seurat après la normalisation et réduction de dimension.
-                ├── [sample_name]_RNA_scbfa_dims.bias.cor.png: corrélation entre les biais et les dimension; permet d'identifier les biais à corriger.
-                ├── clustree_RNA_scbfa: aide pour choisir le nombre de dimensions et la résolution à choisir.
-                │   ├── dimensions: représentation du nombre de cellules changeants de cluster selon le nombre de dimensions, avec résolution fixe.
-                │   │   ├── [sample_name]_RNA_RNA_scbfa11.png: 
+                ├── [sample_name]_LogNormalize_scbfa.rda         #seurat R object after normalization and dimension reduction bur before clustering
+                ├── [sample_name]_RNA_scbfa_dims.bias.cor.png    #correlation between biases and dimensions; allows to identify the biases to correct.
+                ├── clustree_RNA_scbfa                           #help to choose the number of dimensions and the resolution for clustering
+                │   ├── dimensions                               #clustree representation of the number of changing cluster cells according to the number of dimensions, with fixed resolution
+                │   │   ├── [sample_name]_[assay]_[dimension_reduction_method]11.png
                 │   │   └── ...
-                │   ├── louvain_resolution: représentation du nombre de cellules changeants de cluster selon la résolution, avec le nombre de dimensions fixe.
-                │   │   ├── [sample_name]_RNA_res10.png: 
+                │   ├── louvain_resolution                       #clustree representation of the number of cluster changing cells according to the resolution, with the number of dimensions fixed.
+                │   │   ├── [sample_name]_[assay]_res10.png
                 │   │   └── ...
-                │   └── uMAPs
-                │       ├── [sample_name]_RNA_uMAPs_RNA_scbfa11_ALLres.png: graphes groupés 11 dimensions conservés, plusieurs résolutions.
+                │   └── uMAPs                                    #umap representation of a range of kept dimensions and resolution
+                │       ├── [sample_name]_[assay]_uMAPs_[assay]_[dimension_reduction_method]11_ALLres.png #grouped graphs with 11 kept dimensions and all resolutions.
                 │       ├── ...
-                │       ├── [sample_name]_uMAP_RNA_scbfa11_res9.png: graphe individuel 11 dimensions conservés, résolution à 0,9
+                │       ├── [sample_name]_uMAP_[assay]_[dimension_reduction_method]11_res0.9.png #graph with 11 kept dimensions and 0.9 resolutions
                 │       └── ...
                 └── Résultats_finaux (exemple: pca_25_0.3: réduction de dimension = pca; dimensions = 25, résolution = 0,3)
                     ├── cells_annotation: annotation des types cellulaire selon les bases de données à notre disposition.

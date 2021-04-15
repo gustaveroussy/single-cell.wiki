@@ -43,19 +43,26 @@ The `species` parameter is very important because it allows to automatically def
 ### Goal:
 Remove bad quality cells (thanks to the Droplets_QC_GE previous step), compute cell cycle scoring and remove doublets
 ### How:
-* <u>`Filtering:</u>  
+* <u>Filtering:</u>  
 The filtering is carried out thanks to the new setting thresholds.
-* <u>`Cell Cycle:</u>  
+* <u>Cell Cycle:</u>  
 Cell cycle scoring of each cell is performed using two methods : the CellcycleScoring() function from the Seurat package, and the cyclone() function from Scran.
-* <u>`Doublets:</u>   
+* <u>Doublets:</u>   
 Barcodes corresponding to doublet cells are identified using two methods: scDblFinder using default parameters, and scds with its hybrid method using default parameters.  
-Doublets are removed by one method, by the unions of the 2 methods, or not removed according, to the `doublets.filter.method` parameter.
+Doublets are removed by one method, by the unions of the 2 methods, or not removed according, to the `doublets.filter.method` parameter.  
 A quick end of analysis is perform until technical biases graph to manually verified that the cells identified as doublets did not systematically correspond to cells in G2M phase ('LogNormalize', 'pca', '15' dimensions and '0.8' for the resolution).
 
 ## Norm_DimRed_Eval_GE
 ### Goal:
-
+Normalize data, reduce dimensions, and make plots to help to choose the number of dimension to keep and the resolution for the Clust_Markers_Annot_GE next step.
 ### How:
+**2 methods are available for Normalization:**
+* <u>LogNormalize:</u>  
+
+* <u>SCTranform:</u>  
+The SCTransform normalization method (Hafemeister C, Satija R. Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biol. 2019;20 10.1186/s13059-019-1874-1.) is used to normalize, scale, select 3000 Highly Variable Genes and regress out bias factors (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts, proportion of mechanical stress response transcripts). Person residuals from this regression is used for dimension reduction by 'pca'.
+
+**2 methods are available for Dimension Reduction:**
 
 ## Clust_Markers_Annot_GE
 ### Goal:

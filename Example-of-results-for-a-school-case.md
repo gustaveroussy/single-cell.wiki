@@ -1,11 +1,15 @@
 These results were generated on the Flamingo computing cluster of GR.
 
+# The dataset:
+
 For this example, I use the sc5p_v2_hs_PBMC_1k_5 sample from 10XGenomics (found here: https://support.10xgenomics.com/single-cell-vdj/datasets/4.0.0/sc5p_v2_hs_PBMC_1k).
+
 It is Human PBMC sample from a Healthy Donor with:
 * Gene Expression,
 * BCR,
 * TCR,
 * ADT (named Feature Barcoding by 10XGenomics).
+
 This sample contains average 1k cells and it was made by v2 chemistry technology.
 
 # Prepare the analysis:
@@ -229,4 +233,21 @@ conda deactivate
 # Interpretation of results:
 See [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results) for understand the arborecence.
 
+Quality control of reads:
+/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_reads/sc5p_v2_hs_PBMC_1k_5gex_GE_RAW.html
+/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5fb_ADT/QC_reads/sc5p_v2_hs_PBMC_1k_5fb_ADT_RAW.html
+/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_t_TCR/QC_reads/sc5p_v2_hs_PBMC_1k_t_TCR_RAW.html
+/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_b_BCR/QC_reads/sc5p_v2_hs_PBMC_1k_b_BCR_RAW.html
 
+
+Alignment_countTable_GE,
+Droplets_QC_GE
+Filtering_GE
+Norm_DimRed_Eval_GE
+Clust_Markers_Annot_GE
+Cerebro
+Alignment_countTable_ADT
+Adding_ADT
+Alignment_annotations_TCR_BCR
+Adding_TCR
+Adding_BCR

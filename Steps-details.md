@@ -1,4 +1,3 @@
-Here will be explained the different stages of the pipeline
 
 ## Names of samples:
 To help distinguish between different types of data easier, a tag is added as a suffix to the name of the samples:

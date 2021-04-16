@@ -233,21 +233,48 @@ conda deactivate
 # Interpretation of results:
 See [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results) for understand the arborecence.
 
-Quality control of reads:
+## Quality control of reads:  
+```bash
+#provided by the Alignment_countTable_GE step
 /mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_reads/sc5p_v2_hs_PBMC_1k_5gex_GE_RAW.html
+#provided by the Alignment_countTable_ADT step
 /mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5fb_ADT/QC_reads/sc5p_v2_hs_PBMC_1k_5fb_ADT_RAW.html
+#provided by the Alignment_annotations_TCR_BCR step
 /mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_t_TCR/QC_reads/sc5p_v2_hs_PBMC_1k_t_TCR_RAW.html
 /mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_b_BCR/QC_reads/sc5p_v2_hs_PBMC_1k_b_BCR_RAW.html
+```
+It is a classical way to make controle-quality of reads. We can check the number of reads, the reads lentgh (R1 = Barcodes + UMI; R2 = ARN) and other usual metrics. If there are duplicated reads, it's totally normal, it's the role of UMI to correct the PCR duplicates.
+
+## Quality control of droplets:  
+### The saturation plot:
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png</summary>
+
+/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png
+</details>
+
+It's a representation of the number of genes by droplet acording to the number of UMIs by droplet. The droplet with the less of genes and the less of UMI are the empty droplets (containing the ambiant RNA). The red line is the trend curve. If the curve forms a plateau, then all the genes have been discovered.
+### The kneeplot:
+<summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png</summary>
+
+/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png
+</details>
+
+### Histogramms:
+<summary>/mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results2/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
 
 
-Alignment_countTable_GE,
+/exampleResults/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png  
+</details>
+
+
+## 
+
 Droplets_QC_GE
 Filtering_GE
 Norm_DimRed_Eval_GE
 Clust_Markers_Annot_GE
 Cerebro
-Alignment_countTable_ADT
 Adding_ADT
-Alignment_annotations_TCR_BCR
 Adding_TCR
 Adding_BCR

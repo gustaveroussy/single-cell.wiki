@@ -330,9 +330,57 @@ This group of graphs corresponds to the plotting of biases on the umap. We can s
 Here we can see that cells in G2M phase are not just doublets and vice versa. So no problème we can filtering doublets. If there is a correspondance maybe you only need to use one doublet detection method, or not filter them.  
 The other graphs in this folder (technical) are not really usefull, they correspond to the grouped graphs.
 
-Norm_DimRed_Eval_GE
+### Statistics:
+Provided by the Filtering_GE step.
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_stat.txt</summary>
+
+/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_stat.txt
+
+sc5p_v2_hs_PBMC_1k_5gex_GE
+| Droplet_Quality.captured_droplet | 126489 |
+| Droplet_Quality.total_number_UMI | 6396083 |
+| Droplet_Quality.estimated_cells | 999 |
+| Droplet_Quality.estimated_UMI | 5921899 |
+| Droplet_Quality.fraction_read_in_cells | 0,925863376 |
+| Cells_Quality.mito_summary.Median | 0,060727394 |
+| Cells_Quality.ribo_summary.Median | 0,250747384 |
+| Cells_Quality.stress_summary.Median | 0,024495249 |
+| Cells_Quality.filter_cells_genes | 990 |
+| Cells_Quality.filter_cells_counts | 986 |
+| Cells_Quality.genes_per_cell_summary.Median | 1950 |
+| Cells_Quality.UMI_per_cell_summary.Median | 5811 |
+| After_QC_cells_filtering.estim_cells_G1 | 524 |
+| After_QC_cells_filtering.estim_cells_G2M | 75 |
+| After_QC_cells_filtering.estim_cells_S | 309 |
+| After_QC_cells_filtering.Genes_covered | 17509 |
+| After_QC_cells_feature_filtering.estim_doublets | 37 |
+| Final_Cells_Quality.mito_summary.Median | 0,059534467 |
+| Final_Cells_Quality.ribo_summary.Median | 0,269800514 |
+| Final_Cells_Quality.stress_summary.Median | 0,024631315 |
+| Final_Cells_Quality.genes_per_cell_summary.Median | 1964 |
+| Final_Cells_Quality.UMI_per_cell_summary.Median | 5956 |
+| Final_Cells_Quality.nb_genes | 17509 |
+| Final_Cells_Quality.nb_cells | 871 |
+
+</details>
+
+
+
+
+## Normalization, Dimension Reduction and Clustering
+### Histograms:
+Provided by the Norm_DimRed_Eval_GE step.
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
+
+/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/
+
+</details>
+
+
 Clust_Markers_Annot_GE
-Cerebro
 Adding_ADT
 Adding_TCR
 Adding_BCR
+Cerebro

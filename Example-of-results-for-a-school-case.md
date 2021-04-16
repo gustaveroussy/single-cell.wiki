@@ -366,35 +366,36 @@ Provided by the Filtering_GE step.
 </details>
 
 This file summarizes some statistics throughout the filters performed.
-<u>Raw data:</u>
-Droplet_Quality.captured_droplet: the number of total detected droplet.
-Droplet_Quality.total_number_UMI: the number of total UMI (after UMI deduplication).
-<u>After removing empty droplets:</u>
-Droplet_Quality.estimated_cells: the number of cells after removing empty droplets.
-Droplet_Quality.estimated_UMI:  the number of UMI after removing empty droplets.
-Droplet_Quality.fraction_read_in_cells: the number of UMI after removing empty droplets divided by the number of UMI before removing empty droplets.
-Cells_Quality.mito_summary.Median: the median of mitochondrial RNA after removing empty droplets, before other filters.
-Cells_Quality.ribo_summary.Median: the median of ribosomal RNA after removing empty droplets, before other filters.
-Cells_Quality.stress_summary.Median: the median of mecanis stress RNA after removing empty droplets, before other filters.
-Cells_Quality.filter_cells_genes: the number of cells after removing empty droplets, if filtering on genes.
-Cells_Quality.filter_cells_counts: the number of cells after removing empty droplets, if filtering on counts.
-Cells_Quality.genes_per_cell_summary.Median: the median of the number of gene per cell after removing empty droplets, before other filters.
-Cells_Quality.UMI_per_cell_summary.Median: the median of the number of UMI per cell after removing empty droplets, before other filters.
-<u>After removing bad quality cells:</u>
-After_QC_cells_filtering.estim_cells_G1: the number of cells in G1 phase, after filtering.
-After_QC_cells_filtering.estim_cells_G2M: the number of cells in G2M phase, after filtering.
-After_QC_cells_filtering.estim_cells_S: the number of cells in S phase, after filtering.
-After_QC_cells_filtering.Genes_covered: the number of genes, after filtering.
-<u>After removing rare genes:</u>
-After_QC_cells_feature_filtering.estim_doublets: the number of doublets, after filtering genes.
-<u>After all filtering:</u>
-Final_Cells_Quality.mito_summary.Median: the median of mitochondrial RNA after all fitering.
-Final_Cells_Quality.ribo_summary.Median: the median of ribosomal RNA after all fitering.
-Final_Cells_Quality.stress_summary.Median: the median of mecanis stress RNA after all fitering.
-Final_Cells_Quality.genes_per_cell_summary.Median: the median of the number of gene per cell after all fitering.
-Final_Cells_Quality.UMI_per_cell_summary.Median: the median of the number of UMI per cell after all fitering.
-Final_Cells_Quality.nb_genes: the total number of genes.
-Final_Cells_Quality.nb_cells: the total number of cells.
+
+<u>Raw data:</u>  
+Droplet_Quality.captured_droplet: the number of total detected droplet.  
+Droplet_Quality.total_number_UMI: the number of total UMI (after UMI deduplication).  
+<u>After removing empty droplets:</u>  
+Droplet_Quality.estimated_cells: the number of cells after removing empty droplets.  
+Droplet_Quality.estimated_UMI:  the number of UMI after removing empty droplets.  
+Droplet_Quality.fraction_read_in_cells: the number of UMI after removing empty droplets divided by the number of UMI before removing empty droplets.  
+Cells_Quality.mito_summary.Median: the median of mitochondrial RNA after removing empty droplets, before other filters.  
+Cells_Quality.ribo_summary.Median: the median of ribosomal RNA after removing empty droplets, before other filters.  
+Cells_Quality.stress_summary.Median: the median of mecanis stress RNA after removing empty droplets, before other filters.  
+Cells_Quality.filter_cells_genes: the number of cells after removing empty droplets, if filtering on genes.  
+Cells_Quality.filter_cells_counts: the number of cells after removing empty droplets, if filtering on counts.  
+Cells_Quality.genes_per_cell_summary.Median: the median of the number of gene per cell after removing empty droplets, before other filters.  
+Cells_Quality.UMI_per_cell_summary.Median: the median of the number of UMI per cell after removing empty droplets, before other filters.  
+<u>After removing bad quality cells:</u>  
+After_QC_cells_filtering.estim_cells_G1: the number of cells in G1 phase, after filtering.  
+After_QC_cells_filtering.estim_cells_G2M: the number of cells in G2M phase, after filtering.  
+After_QC_cells_filtering.estim_cells_S: the number of cells in S phase, after filtering.  
+After_QC_cells_filtering.Genes_covered: the number of genes, after filtering.  
+<u>After removing rare genes:</u>  
+After_QC_cells_feature_filtering.estim_doublets: the number of doublets, after filtering genes.  
+<u>After all filtering:</u>  
+Final_Cells_Quality.mito_summary.Median: the median of mitochondrial RNA after all filtering.  
+Final_Cells_Quality.ribo_summary.Median: the median of ribosomal RNA after all filtering.  
+Final_Cells_Quality.stress_summary.Median: the median of mecanic stress RNA after all filtering.  
+Final_Cells_Quality.genes_per_cell_summary.Median: the median of the number of gene per cell after all fitering.  
+Final_Cells_Quality.UMI_per_cell_summary.Median: the median of the number of UMI per cell after all fitering.  
+Final_Cells_Quality.nb_genes: the total number of genes.  
+Final_Cells_Quality.nb_cells: the total number of cells.  
 
 ## Normalization, Dimension Reduction and Clustering
 ### Histograms:

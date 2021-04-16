@@ -247,6 +247,7 @@ It is a classical way to make controle-quality of reads. We can check the number
 
 ## Quality control of droplets:  
 ### The saturation plot:
+Provided by the Droplets_QC_GE step.
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png</summary>
 
@@ -256,21 +257,26 @@ It is a classical way to make controle-quality of reads. We can check the number
 It's a representation of the number of genes by droplet acording to the number of UMIs by droplet. The droplet with the less of genes and the less of UMI are the empty droplets (containing the ambiant RNA). The red line is the trend curve. If the curve forms a plateau at the top, then all the genes have been discovered.
 
 ### The kneeplot:
+Provided by the Droplets_QC_GE step.
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png</summary>
 
 /example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png
 </details>
 
-It's a representation of the number of UMIs by droplet rank. The top plateau corresponds to the real cells and the bottom plateau corresponds to the empty droplets. Beetween this 2 plateaus, there are little cells or heterogeneous empty droplets.
-### Histogramms:
+It's a representation of the number of UMIs by droplet rank. The top plateau corresponds to the real cells and the bottom plateau corresponds to the empty droplets. We must to see this 2 plateaus for a good identification of empty droplets. Between this 2 plateaus, there are little cells or heterogeneous empty droplets. The Knee Line and the Inflection Line are the caracteristic lines computed by the emptyDrops() function.
+
+### Histograms:
+Provided by the Droplets_QC_GE step.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results2/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
 
-
-/exampleResults/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png  
+/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png  
 </details>
-
+At this step, the empty droplets are removed.
+It's a representation of the cells frequencies according to the number of genes (nFeatures_RNA), the number of transcripts (nCount_RNA), the percentage of mitochondrial transcripts (%mito) and the percentage of ribosomal transcripts (%ribo). The red lines are the thresholds choosen. In the title of each histogram there is the threshold and the the number of kept cell if the threshold is applied.
+Cells must have less than 20% of mitochondrial RNA for publication, and in general, we use a value within 5% (20%, 15%, 10% or 5%).
+For the percentage of ribosomal RNA
 
 ## 
 

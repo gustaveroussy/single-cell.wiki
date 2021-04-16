@@ -176,7 +176,7 @@ Alignment_annotations_TCR_BCR:
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/markfile.xlsx</summary>
 
-| Genes | Signature |
+| Genes | Signatures |
 | ------------- | ------------- |
 | IL7R | Naive_CD4_T |
 | CCR7 | Naive_CD4_T |
@@ -227,3 +227,6 @@ conda deactivate
 </details>
 
 # Interpretation of results:
+See [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results) for understand the arborecence.
+
+

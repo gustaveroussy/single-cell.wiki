@@ -199,7 +199,7 @@ Alignment_annotations_TCR_BCR:
 | PPBP | Platelet |
 </details>
 
-# Launch the analysis:
+# Launch of the analysis:
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh</summary>
 

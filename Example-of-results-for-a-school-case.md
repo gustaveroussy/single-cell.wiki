@@ -13,7 +13,7 @@ This sample contains average 1k cells and it was made by v2 chemistry technology
 ## Make the ADT reference index:  
 In sc5p_v2_hs_PBMC_1k_feature_ref.csv file (found here too: https://support.10xgenomics.com/single-cell-vdj/datasets/4.0.0/sc5p_v2_hs_PBMC_1k), we have the list of protein names and sequence of the ADT tag.
 <details>
-   <summary>Click to expand</summary>
+   <summary>sc5p_v2_hs_PBMC_1k_feature_ref.csv</summary>
 
 | id | name | read | pattern | sequence | feature_type |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -38,9 +38,9 @@ In sc5p_v2_hs_PBMC_1k_feature_ref.csv file (found here too: https://support.10xg
 | HLA-DR | HLA-DR_TotalC | R2 | ^NNNNNNNNNN(BC)NNNNNNNNN | AATAGCGAGCAAGTA | Antibody Capture |
 </details>
 
-Thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file, we can make the fasta file (here named ADT.fa):
+Thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file, we can make the fasta file:
 <details>
-   <summary>Click to expand</summary>
+   <summary>ADT.fa</summary>
 
 ```
 >CD3
@@ -84,9 +84,9 @@ AATAGCGAGCAAGTA
 ```
 </details>
 
-Thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file, we can make the tr2gs file (here named ADT_tr2gs.txt):
+Thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file, we can make the tr2gs file:
 <details>
-   <summary>Click to expand</summary>
+   <summary>ADT_tr2gs.txt</summary>
 
 ```
 transcript gene gene_name

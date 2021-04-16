@@ -23,7 +23,7 @@ Here we are in the output folder.
     └── [Filtering_Doublets]                                     #ex:"DOUBLETSFILTER_all" = filtred par all methods; "DOUBLETSKEPT" = not filtered
         ├── [sample_name]_FILTERED_NON-NORMALIZED.rda            #seurat R object after filtering but before normalization and dimension reduction
         ├── [sample_name]_QChist.png                             #histogramm of cell frequency according to some biases after filtering
-        ├── [sample_name]_stat.txt                               #statistics about filtering
+        ├── [sample_name]_stat.txt                               #statistics from alignment to before normalization
         └── [Normalisation_Method_Corrected_Biases]              #ex:"SCTransform" = no correction; "SCTransformnFeature_RNA_percent_mt" = correction of nFeature_RNA et percent_mt
             └── [Dimension_Reduction_Method_Corrected_Biases]    #ex:"scbfa"
                 ├── [sample_name]_LogNormalize_scbfa.rda         #seurat R object after normalization and dimension reduction bur before clustering

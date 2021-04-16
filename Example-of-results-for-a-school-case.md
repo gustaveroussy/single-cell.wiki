@@ -365,7 +365,7 @@ Provided by the Filtering_GE step.
 | **Final_Cells_Quality.nb_cells** | **871** |
 </details>
 
-This file summarizes some statistics throughout the filters performed.  
+This file summarizes some statistics throughout the filters performed (the filters are accumulated progressively in the table).
 
 | <u>Raw data</u> ||
 | ----------- | ----------- |
@@ -407,15 +407,15 @@ This file summarizes some statistics throughout the filters performed.
 | Final_Cells_Quality.nb_cells | total number of cells | 
 
 ## Normalization, Dimension Reduction and Clustering
-### Histograms:
+### Correlation graph:
 Provided by the Norm_DimRed_Eval_GE step.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/SCTransform/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/
-
+/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/SCTransform/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png
 </details>
 
+This graph represent the correlation between potential biases and each dimension, after nomalization and dimension reduction.
 
 Clust_Markers_Annot_GE
 Adding_ADT

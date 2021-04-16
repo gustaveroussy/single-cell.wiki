@@ -2,7 +2,7 @@ These results were generated on the Flamingo computing cluster of GR.
 
 For this example, I use the sc5p_v2_hs_PBMC_1k_5 sample from 10XGenomics (found here: https://support.10xgenomics.com/single-cell-vdj/datasets/4.0.0/sc5p_v2_hs_PBMC_1k).
 It is Human PBMC sample from a Healthy Donor with:
-* Géne Expression,
+* Gene Expression,
 * BCR,
 * TCR,
 * ADT (named Feature Barcoding by 10XGenomics).
@@ -118,11 +118,9 @@ cd '/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/'
 kallisto index 'ADT.fa' -i 'ADT.kidx' --kmer-size=15
 ```
 
-
-
 ## Make the Configuration Parameter file:
 <details>
-   <summary>Click to expand</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Params.yaml</summary>
 
 ```yaml
 Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotations_TCR_BCR","Droplets_QC_GE","Filtering_GE","Norm_DimRed_Eval_GE","Clust_Markers_Annot_GE","Adding_ADT","Adding_TCR","Adding_BCR","Cerebro"]
@@ -147,7 +145,7 @@ Norm_DimRed_Eval_GE:
   eval.markers : "GAPDH"
 
 Clust_Markers_Annot_GE:
-  markfile : "/mnt/beegfs/userdata/m_aglave/Nextcloud/markfile1.xlsx"
+  markfile : "/mnt/beegfs/userdata/m_aglave/pipeline/markfile.xlsx"
   keep.dims : 32
   keep.res : 0.9
 
@@ -174,6 +172,58 @@ Alignment_annotations_TCR_BCR:
 ```
 </details>
 
+## Make the Markfile (Additional files):
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/markfile.xlsx</summary>
+
+| Genes | Signature |
+| ------------- | ------------- |
+| IL7R | Naive_CD4_T |
+| CCR7 | Naive_CD4_T |
+| CD14 | CD14_Mono |
+| LYZ | CD14_Mono |
+| IL7R | Memory_CD4 |
+| S100A4 | Memory_CD4 |
+| MS4A1 | B |
+| CD8A | CD8_T |
+| FCGR3A | FCGR3A_Mono |
+| MS4A7 | FCGR3A_Mono |
+| GNLY | NK |
+| NKG7 | NK |
+| FCER1A | DC |
+| CST3 | DC |
+| PPBP | Platelet |
+</details>
+
 # Launch the analysis:
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh</summary>
+
+```
+#!/bin/bash
+
+########################################################################
+## Single-cell script to launch single-cell pipeline
+##
+## using: sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
+########################################################################
+#SBATCH --job-name=pipeline_sc
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=5G
+#SBATCH --partition=mediumq
+
+conda activate /mnt/beegfs/userdata/m_aglave/.environnement_conda/single_cell_user
+module load singularity
+
+path_to_configfile="/mnt/beegfs/userdata/m_aglave/pipeline/Params.yaml"
+path_to_pipeline="/mnt/beegfs/pipelines/single-cell"
+
+snakemake --profile ${path_to_pipeline}/profiles/slurm -s ${path_to_pipeline}/Snakefile --configfile ${path_to_configfile}
+
+conda deactivate
+
+```
+</details>
 
 # Interpretation of results:

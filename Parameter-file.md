@@ -146,6 +146,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | `input.rda.ge` | absolute path to the seurat object (in .rda format) | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_GE/F200_C1000_M0-0.2_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims25_res0.5/sample1_GE_SCTransform_pca_25_0.5.rda","/mnt/beegfs/userdata/m_aglave/pipeline/output/sample2_GE/F200_C1000_M0-0.2_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims25_res0.5/sample2_GE_SCTransform_pca_25_0.5.rda"] | determined from seurat object output of  `Clust_Markers_Annot_GE` | NA |
+| `sample.name.adt` | list of samples names of cell surface proteins | ["sample1_ADT","sample2_ADT"] | determined from `sample.name.adt` of `Alignment_countTable_ADT` | NA |
 | `input.dir.adt` | absolute path to the aligment results folder of cell surface proteins | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_ADT/KALLISTOBUS/","/mnt/beegfs/userdata/m_aglave/pipeline/output/sample2_ADT/KALLISTOBUS/"] | determined from `output.dir.adt` of `Alignment_countTable_ADT` | NA |
 | `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
 | `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |

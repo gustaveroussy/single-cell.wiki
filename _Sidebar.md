@@ -6,7 +6,7 @@
 
 [**Home**](https://github.com/gustaveroussy/single-cell/wiki/Home)
 
-[**Theory of single cell RNA seq**](https://github.com/gustaveroussy/single-cell/wiki/Theory-of-single-cell-RNA-seq)
+[**Resources of the Theory of single cell RNA-seq**](https://github.com/gustaveroussy/single-cell/wiki/Theory-of-single-cell-RNA-seq)
 
 <details>
    <summary><b>Pipeline details</b></summary>

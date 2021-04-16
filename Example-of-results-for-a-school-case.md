@@ -307,12 +307,14 @@ It is the same histogram as before but **after** filtering by the number of gene
 Provided by the Filtering_GE step.
 Cell cycle is compute at this step, followed by the doublets indentification. To be sure that the identified doublets do not only correspond to cells in the G2M phase of the cell cycle, a full data analysis is performed with default settings.  
 
-<summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png</summary>
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png</summary>
 
 /example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png
 </details>
 
-<summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE
 /F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png</summary>
 
 /F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png
@@ -320,7 +322,8 @@ Cell cycle is compute at this step, followed by the doublets indentification. To
 
 These graphs correspond to the 2D and 3D umaps of the data, and there are not really important at this step of the analysis because it is made with default parameters.
 
-<summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE
 /F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
 
 /F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png
@@ -335,10 +338,8 @@ Provided by the Filtering_GE step.
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_stat.txt</summary>
 
-/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_stat.txt
-
-sc5p_v2_hs_PBMC_1k_5gex_GE
 | Droplet_Quality.captured_droplet | 126489 |
+| ----------- | ----------- |
 | Droplet_Quality.total_number_UMI | 6396083 |
 | Droplet_Quality.estimated_cells | 999 |
 | Droplet_Quality.estimated_UMI | 5921899 |

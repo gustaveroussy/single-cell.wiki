@@ -12,7 +12,7 @@ It is Human PBMC sample from a Healthy Donor with:
 
 This sample contains average 1k cells and it was made by v2 chemistry technology.
 
-# Prepare the analysis:
+# Preparation for analysis:
 
 ## Make the ADT reference index:  
 In sc5p_v2_hs_PBMC_1k_feature_ref.csv file (found here too: https://support.10xgenomics.com/single-cell-vdj/datasets/4.0.0/sc5p_v2_hs_PBMC_1k), we have the list of protein names and sequence of the ADT tag.

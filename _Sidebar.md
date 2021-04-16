@@ -61,12 +61,20 @@
 
 
 <details>
-   <summary><b>Results interpretation</b></summary>
+   <summary><b>Results help</b></summary>
 
   * [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results)
     * [Analysis of individual samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-individual-samples)
     * [Analysis of integrated/grouped samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-integratedgrouped-samples)
-  * [Example of results for a school case](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case)
+</details>
+
+<details>
+   <summary><b>Complete Example of a school case</b></summary>
+
+  * [The dataset](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#the-dataset)
+  * [Preparation of the analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#preparation-of-the-analysis)
+  * [Launch of the analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#launch-of-the-analysis)
+  * [Interpretation of results](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#interpretation-of-results)
 </details>
 
 <br>

@@ -244,7 +244,8 @@ The .rda files are snapshots of data at key points in the analysis.
 /mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_t_TCR/QC_reads/sc5p_v2_hs_PBMC_1k_t_TCR_RAW.html
 /mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_b_BCR/QC_reads/sc5p_v2_hs_PBMC_1k_b_BCR_RAW.html
 ```
-It is a classical way to make controle-quality of reads. We can check the number of reads, the reads lentgh (R1 = Barcodes + UMI; R2 = ARN) and other usual metrics. If there are duplicated reads, it's totally normal, it's the role of UMI to correct the PCR duplicates.
+It is a classical way to make controle-quality of reads. We can check the number of reads, the reads lentgh (R1 = Barcodes + UMI; R2 = ARN) and other usual metrics.  
+If there are duplicated reads, it's totally normal, it's the role of UMI to correct the PCR duplicates.
 
 ## Quality control of droplets:  
 ### The saturation plot:
@@ -255,7 +256,8 @@ Provided by the Droplets_QC_GE step.
 /example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png
 </details>
 
-It's a representation of the number of genes by droplet acording to the number of UMIs by droplet. The droplet with the less of genes and the less of UMI are the empty droplets (containing the ambiant RNA). The red line is the trend curve. If the curve forms a plateau at the top, then all the genes have been discovered.
+It's a representation of the number of genes by droplet acording to the number of UMIs by droplet. The droplet with the less of genes and the less of UMI are the empty droplets (containing the ambiant RNA).  
+The red line is the trend curve. If the curve forms a plateau at the top, then all the genes have been discovered.
 
 ### The kneeplot:
 Provided by the Droplets_QC_GE step.
@@ -265,7 +267,8 @@ Provided by the Droplets_QC_GE step.
 /example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png
 </details>
 
-It's a representation of the number of UMIs by droplet rank. The top plateau corresponds to the real cells and the bottom plateau corresponds to the empty droplets. We must to see this 2 plateaus for a good identification of empty droplets. Between this 2 plateaus, there are little cells or heterogeneous empty droplets. The Knee Line and the Inflection Line are the caracteristic lines computed by the emptyDrops() function.
+It's a representation of the number of UMIs by droplet rank. The top plateau corresponds to the real cells and the bottom plateau corresponds to the empty droplets. We must to see this 2 plateaus for a good identification of empty droplets.  
+Between this 2 plateaus, there are little cells or heterogeneous empty droplets. The Knee Line and the Inflection Line are the caracteristic lines computed by the emptyDrops() function.
 
 ### Histograms:
 Provided by the Droplets_QC_GE step.
@@ -274,16 +277,59 @@ Provided by the Droplets_QC_GE step.
 
 /example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png  
 </details>
-At this step, the empty droplets are removed.
+
+At this step, the empty droplets are removed.  
 It's a representation of the cells frequencies according to the number of genes (nFeatures_RNA), the number of transcripts (nCount_RNA), the percentage of mitochondrial transcripts (%mito) and the percentage of ribosomal transcripts (%ribo). The red lines are the thresholds choosen. In the title of each histogram there is the threshold and the the number of kept cell if the threshold is applied.  
 Cells must have less than 20% of mitochondrial RNA for publication, and in general, we use a value within 5% (20%, 15%, 10% or 5%). Here many cells have less than 20% so the cells are not dying. We could even set the threshold at 15%, or even 10%, to keep only the best quality cells.  
 For the percentage of ribosomal RNA are rarely filtered.  
 For the number of genes and the number of transcripts, the filtering depends on data.  
 
-## 
+## Filtering
+### Histograms:
+Provided by the Filtering_GE step.
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
 
-Droplets_QC_GE
-Filtering_GE
+/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png
+</details>
+
+It is the same histogram as before, but **after** filtering by the number of genes, the number of transcripts, the percentage of mitochondrial transcripts and the percentage of ribosomal transcripts, and **before** removing the doublets.
+
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
+
+/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png
+</details>
+
+It is the same histogram as before but **after** filtering by the number of genes, the number of transcripts, the percentage of mitochondrial transcripts and the percentage of ribosomal transcripts, and **after** removing the doublets.
+
+### Cell Cycle and Doublet identification:
+Provided by the Filtering_GE step.
+Cell cycle is compute at this step, followed by the doublets indentification. To be sure that the identified doublets do not only correspond to cells in the G2M phase of the cell cycle, a full data analysis is performed with default settings.  
+
+<summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png</summary>
+
+/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png
+</details>
+
+<summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE
+/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png</summary>
+
+/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png
+</details>
+
+These graphs correspond to the 2D and 3D umaps of the data, and there are not really important at this step of the analysis because it is made with default parameters.
+
+<summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE
+/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
+
+/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png
+</details>
+
+This group of graphs corresponds to the plotting of biases on the umap. We can see doublets (compute by the 2 available methods), the attribution of the cell cycle (compute by seurat and cyclone) and the other biases.  
+Here we can see that cells in G2M phase are not just doublets and vice versa. So no problème we can filtering doublets. If there is a correspondance maybe you only need to use one doublet detection method, or not filter them.  
+The other graphs in this folder (technical) are not really usefull, they correspond to the grouped graphs.
+
 Norm_DimRed_Eval_GE
 Clust_Markers_Annot_GE
 Cerebro

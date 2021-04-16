@@ -6,7 +6,7 @@ To help distinguish between different types of data easier, a tag is added as a 
 * "_TCR": for T cell receptor expression
 * "_BCR": for B cell receptor expression
 
-If these tag are already at the end of your sample, they will not be added.
+If the tag is already at the end of your sample, it will not be added.
 
 ## Alignment_countTable_GE
 ### Goal:

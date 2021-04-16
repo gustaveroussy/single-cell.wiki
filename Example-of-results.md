@@ -9,7 +9,7 @@ It is Human PBMC sample from a Healthy Donor with:
 This sample contains average 1k cells and it was made by v2 chemistry technology.
 
 The Configuration Parameter file:
-```bash
+```yaml
 Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotations_TCR_BCR","Droplets_QC_GE","Filtering_GE","Norm_DimRed_Eval_GE","Clust_Markers_Annot_GE","Adding_ADT","Adding_TCR","Adding_BCR","Cerebro"]
 
 ############################################ GE (RNA) ############################################
@@ -35,9 +35,6 @@ Clust_Markers_Annot_GE:
   markfile : "/mnt/beegfs/userdata/m_aglave/Nextcloud/markfile1.xlsx"
   keep.dims : 32
   keep.res : 0.9
-
-Cerebro:
-  remove.other.reductions: TRUE
 
 ############################################ ADT ############################################
 

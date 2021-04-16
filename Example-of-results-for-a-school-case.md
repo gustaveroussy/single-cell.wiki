@@ -232,6 +232,7 @@ conda deactivate
 
 # Interpretation of results:
 See [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results) for understand the arborecence.
+The .rda files are snapshots of data at key points in the analysis.
 
 ## Quality control of reads:  
 ```bash
@@ -274,9 +275,10 @@ Provided by the Droplets_QC_GE step.
 /example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png  
 </details>
 At this step, the empty droplets are removed.
-It's a representation of the cells frequencies according to the number of genes (nFeatures_RNA), the number of transcripts (nCount_RNA), the percentage of mitochondrial transcripts (%mito) and the percentage of ribosomal transcripts (%ribo). The red lines are the thresholds choosen. In the title of each histogram there is the threshold and the the number of kept cell if the threshold is applied.
-Cells must have less than 20% of mitochondrial RNA for publication, and in general, we use a value within 5% (20%, 15%, 10% or 5%).
-For the percentage of ribosomal RNA
+It's a representation of the cells frequencies according to the number of genes (nFeatures_RNA), the number of transcripts (nCount_RNA), the percentage of mitochondrial transcripts (%mito) and the percentage of ribosomal transcripts (%ribo). The red lines are the thresholds choosen. In the title of each histogram there is the threshold and the the number of kept cell if the threshold is applied.  
+Cells must have less than 20% of mitochondrial RNA for publication, and in general, we use a value within 5% (20%, 15%, 10% or 5%). Here many cells have less than 20% so the cells are not dying. We could even set the threshold at 15%, or even 10%, to keep only the best quality cells.  
+For the percentage of ribosomal RNA are rarely filtered.  
+For the number of genes and the number of transcripts, the filtering depends on data.  
 
 ## 
 

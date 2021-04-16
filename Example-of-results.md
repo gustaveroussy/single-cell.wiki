@@ -8,7 +8,11 @@ It is Human PBMC sample from a Healthy Donor with:
 * ADT (named Feature Barcoding by 10XGenomics).
 This sample contains average 1k cells and it was made by v2 chemistry technology.
 
+
 The Configuration Parameter file:
+<details>
+   <summary><b>Click to expand</b></summary>
+
 ```yaml
 Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotations_TCR_BCR","Droplets_QC_GE","Filtering_GE","Norm_DimRed_Eval_GE","Clust_Markers_Annot_GE","Adding_ADT","Adding_TCR","Adding_BCR","Cerebro"]
 
@@ -57,3 +61,4 @@ Alignment_annotations_TCR_BCR:
   input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
   output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
 ```
+</details>

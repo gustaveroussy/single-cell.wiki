@@ -67,5 +67,6 @@
     * [Analysis of individual samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-individual-samples)
     * [Analysis of integrated/grouped samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-integratedgrouped-samples)
 </details>
+  * [Example of results for a school case](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case)
 
 <br>

@@ -38,9 +38,9 @@ In sc5p_v2_hs_PBMC_1k_feature_ref.csv file (found here too: https://support.10xg
 | HLA-DR | HLA-DR_TotalC | R2 | ^NNNNNNNNNN(BC)NNNNNNNNN | AATAGCGAGCAAGTA | Antibody Capture |
 </details>
 
-Thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file, we can make the fasta file:
+#### 1. Make the fasta file (thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file)
 <details>
-   <summary>ADT.fa</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT.fa</summary>
 
 ```
 >CD3
@@ -84,9 +84,9 @@ AATAGCGAGCAAGTA
 ```
 </details>
 
-Thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file, we can make the tr2gs file:
+#### 2. Make the tr2gs file (thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file)
 <details>
-   <summary>ADT_tr2gs.txt</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT_tr2gs.txt</summary>
 
 ```
 transcript gene gene_name
@@ -111,6 +111,14 @@ CCR7 CCR7 CCR7
 HLA-DR HLA-DR HLA-DR
 ```
 </details>
+
+#### 3. Make the index
+```
+cd '/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/'
+kallisto index 'ADT.fa' -i 'ADT.kidx' --kmer-size=15
+```
+
+
 
 ## Make the Configuration Parameter file:
 <details>
@@ -149,7 +157,7 @@ Alignment_countTable_ADT:
   sample.name.adt : ["sc5p_v2_hs_PBMC_1k_5fb"]
   input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
   output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
-  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/INDEX_ADT/ADT.kidx"
+  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT.kidx"
   tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT_tr2gs.txt"
 
 Adding_ADT:

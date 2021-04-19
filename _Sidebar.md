@@ -10,8 +10,8 @@
 
 <details>
    <summary><b>Pipeline details</b></summary>
-
-  * [Names of samples](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#names-of-samples)
+  * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophys#pipeline-philosophys)
+  * [Names of samples](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophys#names-of-samples)
   * [Alignment_countTable_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_counttable_ge)
   * [Droplets_QC_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#droplets_qc_ge)
   * [Filtering_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#filtering_ge)

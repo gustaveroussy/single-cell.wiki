@@ -1,6 +1,23 @@
 ## Pipeline philosophy:
-L'analyse de données single-cell ne peut pas se réaliser par un pipeline one shot. En effet les différents paramètres à utiliser tout au long du pipeline dépendent fortement de la qualité des données et de la variabilité biologique dû au type de tissu étudié. Il sont donc à estimer en fonction des étapes précédentes. Par exemple, pour les seuils de filtres des droplets de mauvaises qualité ou des droplets vides, il faut étudier la qualité des droplets de l'échantillon.
-Ainsi, il y a de nombreuses interruptions au court du pipeline qui doivent être faite, matérialisée par des étapes: 
+
+Single-cell data analysis cannot be done through a one-shot pipeline. Indeed, the parameters used in the pipeline strongly depend on the quality of the data and the biological variability (due to the type of tissue studied). So, you have to estimate them based on the previous steps. For example, for the filter thresholds of poor quality droplets or empty droplets, the quality of the droplets in the sample should be studied.
+
+Thus, there are many interruptions in the pipeline that must be performed, materialized by steps:
+* Alignment_countTable_GE,
+* Droplets_QC_GE,
+* Filtering_GE,
+* Norm_DimRed_Eval_GE,
+* Clust_Markers_Annot_GE,
+* Cerebro,
+* Alignment_countTable_ADT,
+* Adding_ADT,
+* Alignment_annotations_TCR_BCR,
+* Adding_TCR,
+* Adding_BCR.
+
+This step system also makes it easy to rerun specific steps to test multiple parameters and compare results, without having to rerun the entire pipeline.
+
+Also, it allows to choose the type of analysis to be carried out according to the type of data (gene expression, cell surface proteins, immune repertoire profiling, etc.), and thus to be able to carry out multiomics analysis, all combined in a single pipeline of analysis.
 
 ## Names of samples:
 To help distinguish between different types of data easier, a tag is added as a suffix to the name of the samples:

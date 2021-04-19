@@ -10,6 +10,7 @@
 
 <details>
    <summary><b>Pipeline details</b></summary>
+
   * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophys#pipeline-philosophys)
   * [Names of samples](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophys#names-of-samples)
   * [Alignment_countTable_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_counttable_ge)

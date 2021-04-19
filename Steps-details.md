@@ -1,13 +1,3 @@
-
-## Names of samples:
-To help distinguish between different types of data easier, a tag is added as a suffix to the name of the samples:
-* "_GE": for Gene Expressions
-* "_ADT": for Antibody-Derived Tags (Cell Surface Proteins corresponding to the CITE-seq part)
-* "_TCR": for T cell receptor expression
-* "_BCR": for B cell receptor expression
-
-If the tag is already at the end of your sample, it will not be added.
-
 ## Alignment_countTable_GE
 ### Goal:
 Make quality control of reads and get the count matrix from fastq files.

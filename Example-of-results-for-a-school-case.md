@@ -44,7 +44,7 @@ In sc5p_v2_hs_PBMC_1k_feature_ref.csv file (found here too: https://support.10xg
 
 #### 1. Make the fasta file (thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file)
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT.fa</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT.fa</summary>
 
 ```
 >CD3
@@ -90,7 +90,7 @@ AATAGCGAGCAAGTA
 
 #### 2. Make the tr2gs file (thanks to the sc5p_v2_hs_PBMC_1k_feature_ref.csv file)
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT_tr2gs.txt</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT_tr2gs.txt</summary>
 
 ```
 transcript gene gene_name
@@ -118,13 +118,13 @@ HLA-DR HLA-DR HLA-DR
 
 #### 3. Make the index
 ```
-cd '/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/'
+cd '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/'
 kallisto index 'ADT.fa' -i 'ADT.kidx' --kmer-size=15
 ```
 
 ## Make the Markfile (Additional files):
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/markfile.xlsx</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/markfile.xlsx</summary>
 
 | Genes | Signatures |
 | ------------- | ------------- |
@@ -162,7 +162,7 @@ So, the rest of the explanation will be a repetition of several phases:
 We will do all the alignments, and evaluate the quality of the droplets.
 
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Params.yaml</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Params.yaml</summary>
 
 ```yaml
 Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotations_TCR_BCR","Droplets_QC_GE"]
@@ -172,8 +172,8 @@ Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotati
 Alignment_countTable_GE:
   ### Project
   sample.name.ge : ["sc5p_v2_hs_PBMC_1k_5gex"]
-  input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/'
-  output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/Results/'
+  input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/'
+  output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/'
   sctech : '10xv2'
   kindex.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir.kidx'
   tr2g.file.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir_tr2gs.txt'
@@ -187,19 +187,19 @@ Droplets_QC_GE:
 
 Alignment_countTable_ADT:
   sample.name.adt : ["sc5p_v2_hs_PBMC_1k_5fb"]
-  input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-  output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
-  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT.kidx"
-  tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT_tr2gs.txt"
+  input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+  output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
+  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT.kidx"
+  tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT_tr2gs.txt"
 
 ############################################ TCR/BCR ############################################
 
 Alignment_annotations_TCR_BCR:
   sample.name.tcr : ["sc5p_v2_hs_PBMC_1k_t"]
-  input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
+  input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
   sample.name.bcr : ["sc5p_v2_hs_PBMC_1k_b"]
-  input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-  output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
+  input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+  output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
 ```
 </details>
 
@@ -207,7 +207,7 @@ Alignment_annotations_TCR_BCR:
 
 For the traceability of the analysis, I prefer to put the command lines in a script, but it is not mandatory.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh</summary>
 
 ```bash
 #!/bin/bash
@@ -215,7 +215,7 @@ For the traceability of the analysis, I prefer to put the command lines in a scr
 ########################################################################
 ## Single-cell script to launch single-cell pipeline
 ##
-## using: sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
+## using: sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh
 ########################################################################
 #SBATCH --job-name=pipeline_sc
 #SBATCH --nodes=1
@@ -226,7 +226,7 @@ For the traceability of the analysis, I prefer to put the command lines in a scr
 conda activate /mnt/beegfs/userdata/m_aglave/.environnement_conda/single_cell_user
 module load singularity
 
-path_to_configfile="/mnt/beegfs/userdata/m_aglave/pipeline/Params.yaml"
+path_to_configfile="/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Params.yaml"
 path_to_pipeline="/mnt/beegfs/pipelines/single-cell"
 
 snakemake --profile ${path_to_pipeline}/profiles/slurm -s ${path_to_pipeline}/Snakefile --configfile ${path_to_configfile}
@@ -237,7 +237,7 @@ conda deactivate
 </details>
 
 ```bash
-sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
+sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh
 ```
 
 ## 1- Interpretation of results:
@@ -245,12 +245,12 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
 ### Quality control of reads:  
 ```bash
 #provided by the Alignment_countTable_GE step
-/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_reads/sc5p_v2_hs_PBMC_1k_5gex_GE_RAW.html
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_reads/sc5p_v2_hs_PBMC_1k_5gex_GE_RAW.html
 #provided by the Alignment_countTable_ADT step
-/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5fb_ADT/QC_reads/sc5p_v2_hs_PBMC_1k_5fb_ADT_RAW.html
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5fb_ADT/QC_reads/sc5p_v2_hs_PBMC_1k_5fb_ADT_RAW.html
 #provided by the Alignment_annotations_TCR_BCR step
-/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_t_TCR/QC_reads/sc5p_v2_hs_PBMC_1k_t_TCR_RAW.html
-/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_b_BCR/QC_reads/sc5p_v2_hs_PBMC_1k_b_BCR_RAW.html
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_t_TCR/QC_reads/sc5p_v2_hs_PBMC_1k_t_TCR_RAW.html
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_b_BCR/QC_reads/sc5p_v2_hs_PBMC_1k_b_BCR_RAW.html
 ```
 It is a classical way to make controle-quality of reads. We can check the number of reads, the reads lentgh (R1 = Barcodes + UMI; R2 = ARN) and other usual metrics.  
 If there are duplicated reads, it's totally normal, it's the role of UMI to correct the PCR duplicates.
@@ -259,9 +259,9 @@ If there are duplicated reads, it's totally normal, it's the role of UMI to corr
 #### The saturation plot:
 Provided by the Droplets_QC_GE step.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot"></p>
 </details>
 
 It's a representation of the number of genes by droplet acording to the number of UMIs by droplet. The droplet with the less of genes and the less of UMI are the empty droplets (containing the ambiant RNA).  
@@ -270,9 +270,9 @@ The red line is the trend curve. If the curve forms a plateau at the top, then a
 #### The kneeplot:
 Provided by the Droplets_QC_GE step.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot"></p>
 </details>
 
 It's a representation of the number of UMIs by droplet rank. The top plateau corresponds to the real cells and the bottom plateau corresponds to the empty droplets. We must to see this 2 plateaus for a good identification of empty droplets.  
@@ -281,9 +281,9 @@ Between this 2 plateaus, there are little cells or heterogeneous empty droplets.
 #### Histograms:
 Provided by the Droplets_QC_GE step.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png  
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_QChist"></p>
 </details>
 
 At this step, the empty droplets are removed.  
@@ -299,7 +299,7 @@ We will do the filtering of droplets, and evaluate the identification of doublet
 We keep the same Configuration Parameter file, but we add the Filtering_GE step, so the parameters of the sample.name.ge and input.rda.ge will be determined automatically. We only have to add the special parameters of the Filtering_GE step (and add `"Filtering_GE"` into `Steps`).
 
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Params.yaml</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Params.yaml</summary>
 
 ```yaml
 Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotations_TCR_BCR","Droplets_QC_GE","Filtering_GE"]
@@ -309,8 +309,8 @@ Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotati
 Alignment_countTable_GE:
   ### Project
   sample.name.ge : ["sc5p_v2_hs_PBMC_1k_5gex"]
-  input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/'
-  output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/Results/'
+  input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/'
+  output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/'
   sctech : '10xv2'
   kindex.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir.kidx'
   tr2g.file.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir_tr2gs.txt'
@@ -327,28 +327,28 @@ Filtering_GE:
 
 Alignment_countTable_ADT:
   sample.name.adt : ["sc5p_v2_hs_PBMC_1k_5fb"]
-  input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-  output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
-  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT.kidx"
-  tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT_tr2gs.txt"
+  input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+  output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
+  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT.kidx"
+  tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT_tr2gs.txt"
 
 ############################################ TCR/BCR ############################################
 
 Alignment_annotations_TCR_BCR:
   sample.name.tcr : ["sc5p_v2_hs_PBMC_1k_t"]
-  input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
+  input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
   sample.name.bcr : ["sc5p_v2_hs_PBMC_1k_b"]
-  input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-  output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
+  input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+  output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
 ```
 </details>
 
 ## 2- Launch of the analysis:
 
-No change in /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh script.
+No change in /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh script.
 
 ```bash
-sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
+sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh
 ```
 
 ## 2- Interpretation of results:
@@ -357,18 +357,18 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
 #### Histograms:
 Provided by the Filtering_GE step.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_QChist"></p>
 </details>
 
 It is the same histogram as before, but **after** filtering by the number of genes, the number of transcripts, the percentage of mitochondrial transcripts and the percentage of ribosomal transcripts, and **before** removing the doublets.  
 Here there are 907 cells which have less than 15% of mitochondrial RNA.
 
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_QChist"></p>
 </details>
 
 It is the same histogram as before but **after** filtering by the number of genes, the number of transcripts, the percentage of mitochondrial transcripts and the percentage of ribosomal transcripts, and **after** removing the doublets.  
@@ -379,25 +379,23 @@ Provided by the Filtering_GE step.
 Cell cycle is compute at this step, followed by the doublets indentification. To be sure that the identified doublets do not only correspond to cells in the G2M phase of the cell cycle, a full data analysis is performed with default settings.  
 
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP_dim15_res0.8"></p>
 </details>
 
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE
-/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png</summary>
 
-/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8"></p>
 </details>
 
 These graphs correspond to the 2D and 3D umaps of the data, and there are not really important at this step of the analysis because it is made with default parameters.
 
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE
-/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
 
-/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs"></p>
 </details>
 
 This group of graphs corresponds to the plotting of biases on the umap. We can see doublets (compute by the 2 available methods), the attribution of the cell cycle (compute by seurat and cyclone) and the other biases.  
@@ -407,7 +405,7 @@ The other graphs in this folder (technical) are not really usefull, they corresp
 #### Statistics:
 Provided by the Filtering_GE step.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_stat.txt</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_stat.txt</summary>
 
 | Droplet_Quality.captured_droplet | 126489 |
 | :-----------: | :-----------: |
@@ -489,11 +487,11 @@ We will do the normalization and the dimension reduction, and evaluate the biais
 We keep the same Configuration Parameter file, but we add the Norm_DimRed_Eval_GE step, so the parameters of the sample.name.ge and input.rda.ge will be determined automatically. We only have to add the special parameters of the Norm_DimRed_Eval_GE step (and add `"Norm_DimRed_Eval_GE"` into `Steps`).  
 To simplify the explanation, we will focus on an analysis by `SCTransform` and `pca`, but for an optimal analysis, we should test the normalization by `LogNormalize` followed by a dimension reduction by `scbfa`, then compare the methods at the umap level (number, shape and coherence of the clusters).   
 
-Note:
-* `SCTransform` and `pca` correspond to default parameters of Norm_DimRed_Eval_GE step.
+Note:  
+`SCTransform` and `pca` correspond to default parameters of Norm_DimRed_Eval_GE step.
 
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Params.yaml</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Params.yaml</summary>
 
 ```yaml
 Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotations_TCR_BCR","Droplets_QC_GE","Filtering_GE","Norm_DimRed_Eval_GE"]
@@ -503,8 +501,8 @@ Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotati
 Alignment_countTable_GE:
   ### Project
   sample.name.ge : ["sc5p_v2_hs_PBMC_1k_5gex"]
-  input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/'
-  output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/Results/'
+  input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/'
+  output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/'
   sctech : '10xv2'
   kindex.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir.kidx'
   tr2g.file.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir_tr2gs.txt'
@@ -524,28 +522,28 @@ Norm_DimRed_Eval_GE:
 
 Alignment_countTable_ADT:
   sample.name.adt : ["sc5p_v2_hs_PBMC_1k_5fb"]
-  input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-  output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
-  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT.kidx"
-  tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT_tr2gs.txt"
+  input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+  output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
+  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT.kidx"
+  tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT_tr2gs.txt"
 
 ############################################ TCR/BCR ############################################
 
 Alignment_annotations_TCR_BCR:
   sample.name.tcr : ["sc5p_v2_hs_PBMC_1k_t"]
-  input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
+  input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
   sample.name.bcr : ["sc5p_v2_hs_PBMC_1k_b"]
-  input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-  output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
+  input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+  output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
 ```
 </details>
 
 ## 3- Launch of the analysis:
 
-No change in /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh script.
+No change in /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh script.
 
 ```bash
-sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
+sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh
 ```
 
 ## 3- Interpretation of results:
@@ -554,9 +552,9 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
 #### Correlation graph:
 Provided by the Norm_DimRed_Eval_GE step.
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/SCTransform/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C2000_M0-0.22_R0-0.9_G5/DOUBLETSFILTER_all/SCTransform/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor"></p>
 </details>
 
 This graph represent the correlation between potential biases and each dimension, after nomalization and dimension reduction.  
@@ -582,7 +580,7 @@ We keep the same Configuration Parameter file, but we add the correction of the 
 
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Params.yaml</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Params.yaml</summary>
 
  ```yaml
  Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotations_TCR_BCR","Droplets_QC_GE","Filtering_GE","Norm_DimRed_Eval_GE"]
@@ -592,8 +590,8 @@ We keep the same Configuration Parameter file, but we add the correction of the 
  Alignment_countTable_GE:
    ### Project
    sample.name.ge : ["sc5p_v2_hs_PBMC_1k_5gex"]
-   input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/'
-   output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/Results/'
+   input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/'
+   output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/'
    sctech : '10xv2'
    kindex.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir.kidx'
    tr2g.file.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir_tr2gs.txt'
@@ -614,28 +612,28 @@ Norm_DimRed_Eval_GE:
 
  Alignment_countTable_ADT:
    sample.name.adt : ["sc5p_v2_hs_PBMC_1k_5fb"]
-   input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-   output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
-   kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT.kidx"
-   tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT_tr2gs.txt"
+   input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+   output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
+   kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT.kidx"
+   tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT_tr2gs.txt"
 
  ############################################ TCR/BCR ############################################
 
  Alignment_annotations_TCR_BCR:
    sample.name.tcr : ["sc5p_v2_hs_PBMC_1k_t"]
-   input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
+   input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
    sample.name.bcr : ["sc5p_v2_hs_PBMC_1k_b"]
-   input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-   output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
+   input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+   output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
  ```
 </details>
 
 ## 4- Launch of the analysis:
 
-No change in /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh script.
+No change in /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh script.
 
 ```bash
-sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
+sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh
 ```
 
 ## 4- Interpretation of results:
@@ -644,10 +642,9 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
 #### Correlation graph:
 Provided by the Norm_DimRed_Eval_GE step.
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform_nCount_RNA/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform_nCount_RNA/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png</summary>
 
-
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform_nCount_RNA/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform_nCount_RNA/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor"></p>
 </details>
 
 Here the correction is not very convincing, the regressed bias seems to be even more correlated than initially (not more strongly (the maximum having moved from dimension 5 to dimension 4), but on much dimensions). No change for mitochondrial or stress RNA, nor for GAPDH or cell cycle genes (cyclone).   
@@ -658,119 +655,144 @@ In the end, this regression doesn't bring any improvement, so it is better to co
 #### UMAPs graph:
 Provided by the Norm_DimRed_Eval_GE step.
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/</summary>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca5_ALLres.png</summary>
+
+       <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca5_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca5_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca7_ALLres.png</summary>
+
+       <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca7_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca7_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca9_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca9_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca9_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca11_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca11_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca11_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca13_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca13_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca13_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca15_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca15_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca15_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca17_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca17_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca17_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca19_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca19_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca19_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca21_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca21_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca21_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca23_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca23_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca23_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca25_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca25_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca25_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca27_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca27_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca27_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca29_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca29_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca29_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca31_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca31_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca31_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca33_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca33_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca33_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca35_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca35_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca35_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca37_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca37_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca37_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca39_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca39_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca39_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca41_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca41_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca41_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca43_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca43_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca43_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca45_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca45_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca45_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca47_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca47_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca47_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca49_ALLres.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca49_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca49_ALLres"></p>
   </details>
 
 </details>
@@ -789,15 +811,232 @@ The clutree plot is a tree plot to observe the influence of a parameter on the r
 Here we measure the evolution of the membership of cells to a cluster:  
 * the resolution is fixed and the number of dimensions to keep evolves:
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution</summary>
   Provided by the Norm_DimRed_Eval_GE step.
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.1.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.1.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.1"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.2.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.2.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.2"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.3.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.3.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.3"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.4.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.4.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.4"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.5.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.5.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.5"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.6.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.6.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.6"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.7.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.7.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.7"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.8.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.8.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.8"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.9.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.9.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.9"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.0.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.0.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.0"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.1.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.1.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.1"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.2.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.2.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res1.2"></p>
+  </details>
 
 </details>
 
 * the number of dimensions to keep is fixed and the resolution evolves:
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/</summary>
   Provided by the Norm_DimRed_Eval_GE step.
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca3.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca3.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca3"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca5.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca5.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca5"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca7.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca7.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca7"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca9.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca9.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca9"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca11.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca11.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca11"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca13.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca13.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca13"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca15.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca15.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca15"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca17.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca17.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca17"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca19.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca19.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca19"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca21.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca21.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca21"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca23.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca23.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca23"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca25.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca25.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca25"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca27.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca27.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca27"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca29.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca29.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca29"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca31.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca31.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca31"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca33.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca33.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca33"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca35.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca35.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca35"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca37.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca37.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca37"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca39.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca39.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca39"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca41.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca41.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca41"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca43.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca43.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca43"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca45.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca45.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca45"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca47.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca47.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca47"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca49.png</summary>
+
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca49.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca49"></p>
+  </details>
+
 
 </details>
 
@@ -831,7 +1070,7 @@ We keep the same Configuration Parameter file, but we add Clust_Markers_Annot_GE
 Reminder: we start again from the uncorrected version.  
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/Params.yaml</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Params.yaml</summary>
 
  ```yaml
 Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotations_TCR_BCR","Droplets_QC_GE","Filtering_GE","Norm_DimRed_Eval_GE","Clust_Markers_Annot_GE","Adding_ADT","Adding_TCR","Adding_BCR","Cerebro"]
@@ -841,8 +1080,8 @@ Steps: ["Alignment_countTable_GE","Alignment_countTable_ADT","Alignment_annotati
 Alignment_countTable_GE:
  ### Project
  sample.name.ge : ["sc5p_v2_hs_PBMC_1k_5gex"]
- input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/'
- output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/Results/'
+ input.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/'
+ output.dir.ge : '/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/'
  sctech : '10xv2'
  kindex.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir.kidx'
  tr2g.file.ge : '/mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir_tr2gs.txt'
@@ -859,7 +1098,7 @@ Norm_DimRed_Eval_GE:
   eval.markers : "GAPDH"
 
 Clust_Markers_Annot_GE:
-  markfile : "/mnt/beegfs/userdata/m_aglave/pipeline/markfile.xlsx"
+  markfile : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/markfile.xlsx"
   keep.dims : 35
   keep.res : 1.2
 
@@ -867,10 +1106,10 @@ Clust_Markers_Annot_GE:
 
 Alignment_countTable_ADT:
   sample.name.adt : ["sc5p_v2_hs_PBMC_1k_5fb"]
-  input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
-  output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
-  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT.kidx"
-  tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/INDEX_ADT/ADT_tr2gs.txt"
+  input.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+  output.dir.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
+  kindex.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT.kidx"
+  tr2g.file.adt : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/INDEX_ADT/ADT_tr2gs.txt"
 
 Adding_ADT:
   gene.names: "CD3G,CD19,PTPRC,CD4,CD8A,CD14,FCGR3A,NCAM1,IL2RA,PTPRC,PDCD1,TIGIT,IGHG1,IGHG2,IGHG2,IL7R,FUT4,CCR7,HLA-DRA"
@@ -879,19 +1118,19 @@ Adding_ADT:
 
 Alignment_annotations_TCR_BCR:
  sample.name.tcr : ["sc5p_v2_hs_PBMC_1k_t"]
- input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
+ input.dir.tcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
  sample.name.bcr : ["sc5p_v2_hs_PBMC_1k_b"]
- input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/fastq_10X/"
- output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/Results/"
+ input.dir.bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/fastq_10X/"
+ output.dir.tcr_bcr : "/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/"
  ```
 </details>
 
 ## 5- Launch of the analysis:
 
-No change in /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh script.
+No change in /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh script.
 
 ```bash
-sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
+sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/launcher.sh
 ```
 
 ## 5- Interpretation of results:
@@ -900,15 +1139,15 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/launcher.sh
 #### final umap with clusters:
 Provided by the Clust_Markers_Annot_GE step.
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP_dim35_res1.2.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP_dim35_res1.2.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP_dim35_res1.2.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP_dim35_res1.2.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP_dim35_res1.2"></p>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP3d_dim35_res1.2.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP3d_dim35_res1.2.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP3d_dim35_res1.2.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP3d_dim35_res1.2.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP3d_dim35_res1.2"></p>
 </details>
 
 These graphs correspond to the 2D and 3D umaps of the data with the assignment of cells to their cluster. It corresponds to the umap chosen in the previous step.  
@@ -916,9 +1155,9 @@ These graphs correspond to the 2D and 3D umaps of the data with the assignment o
 #### final umap with biases:
 Provided by the Clust_Markers_Annot_GE step.
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs"></p>
 </details>
 
 This group of graphs corresponds to the plotting of biases on the umap. The goal of these graphs is to check the correction or not of biases. The cells should not be separated according to biases, but according to the biological processes of interest of the cells.  
@@ -938,15 +1177,15 @@ The other graphs in this folder (technical) are not really usefull, they corresp
 #### Upsetplot
 Provided by the Clust_Markers_Annot_GE step.
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_all.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_all.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_all.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_all.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_all"></p>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_top10.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_top10.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_top10.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_top10.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_top10"></p>
 </details>
 
 An upsetplot is a kind of venn diagram where you can display as many groups as you need.  
@@ -957,7 +1196,7 @@ For example, cluster 6 has only 2 specific marker genes, but it shares 5 marker 
 #### Table file
 Provided by the Clust_Markers_Annot_GE step.
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca.35_res.1.2_findmarkers_all.txt</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca.35_res.1.2_findmarkers_all.txt</summary>
 
 ```
 #Ten first lines of file:
@@ -983,9 +1222,9 @@ This table lists all the marker genes for each cluster (comparison 1 cluster aga
 #### Heatmap
 Provided by the Clust_Markers_Annot_GE step.
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap"></p>
 </details>
 
 The heatmap represents the expression of the 10 best marker genes in logFC for each cluster for all cells group by cluster (also identified in the upsetplot). The width of the top bar representing the cluster corresponds to the number of cells in the cluster, each column representing a cell and each row representing a gene.  
@@ -996,51 +1235,60 @@ For example, close clusters can be the same cell type in 2 different activity st
 #### Violinplot
 Provided by the Clust_Markers_Annot_GE step.
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/</summary>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster0_vln.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster0_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster0_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster1_vln.png</summary>
 
+<p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster1_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster1_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster2_vln.png</summary>
 
+<p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster2_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster2_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster3_vln.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster3_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster3_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster4_vln.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster4_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster4_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster5_vln.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster5_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster5_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster6_vln.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster6_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster6_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster7_vln.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster7_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster7_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster8_vln.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster8_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster8_vln"></p>
   </details>
 
 </details>
@@ -1056,9 +1304,9 @@ Thus we can cross the results between the upsetplot, the heatmap and the violopl
 ### Markers plot from the Markfile:
 Provided by the Clust_Markers_Annot_GE step.
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/markers/sc5p_v2_hs_PBMC_1k_5gex_GE_markers_ALL_uMAPs.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/markers/sc5p_v2_hs_PBMC_1k_5gex_GE_markers_ALL_uMAPs.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/markers/sc5p_v2_hs_PBMC_1k_5gex_GE_markers_ALL_uMAPs.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/markers/sc5p_v2_hs_PBMC_1k_5gex_GE_markers_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_markers_ALL_uMAPs"></p>
 </details>
 
 This is a representation of all genes from the Markfile. This can help annotate cell types.  
@@ -1075,15 +1323,15 @@ The other graphs in this folder (markers) correspond to the grouped graphs by si
 Provided by the Clust_Markers_Annot_GE step.
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_clust.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_clust.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_clust.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_clust.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_clust"></p>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_cells.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_cells.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_cells.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_cells.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_cells"></p>
 </details>
 
 The automatic annotation is done with 2 tools (clusterifyR and singleR) with the references included in these tools. There are 2 types of annotation:
@@ -1115,18 +1363,18 @@ By cross-checking the results with the Markfile we can conclude that:
 Provided by the Adding_ADT step.
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot.png" title="ADT_dimplot"></p>
 </details>
 
 This plot shows the normalized expression of the genes (left) with the normalized expression of the corresponding proteins (right).  
 Often protein expression is very strong with background noise due to non-specific hybridization of the antibodies. To solve this problem we can modify the cutoff of the legend by quantiles.  
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot_legend_cutoff.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot_legend_cutoff.png</summary>
 
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot_legend_cutoff.png
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot_legend_cutoff.png" title="ADT_dimplot_legend_cutoff"></p>
 </details>
 
 This plot shows exactly the same things, but with a legend cutoff (default parameters).  
@@ -1144,8 +1392,9 @@ There are several ways to define a clonotype:
 #### Global analysis
 ##### Productivity of receptors
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/QC_quantif.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/QC_quantif.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/QC_quantif.png" title="QC_quantif"></p>
 </details>
 
 This group of graphs represents the number of productive receptors (functional receptors) for the sample.
@@ -1154,8 +1403,9 @@ Here there are more productive than non-productive receptors and most cells have
 
 ##### Unique Contigs Quantification
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/quantUniqueContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/quantUniqueContig.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/quantUniqueContig.png" title="quantUniqueContig"></p>
 </details>
 
 This group of graphs represents the number of different (unique) clonotypes in the sample.  
@@ -1166,8 +1416,9 @@ For clonotypes defined only by their gene, we observe 444 unique contigs out of 
 ##### Clonotypes Abundance
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/abundanceContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/abundanceContig.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/abundanceContig.png" title="abundanceContig"></p>
 </details>       
 
 This group of line graphs represents the number of clonotypes depending on the number of cells where the contig is present. The points of the graph are connected.  
@@ -1179,8 +1430,9 @@ For the clonotypes defined only by their gene, if we group these results with th
 
 ##### Clonal Space Homeostasis
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clhomeo.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clhomeo.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clhomeo.png" title="clhomeo"></p>
 </details>
 
 By examining the clonal space, we are effectively looking at the relative space occupied by clones at specific proportions. Another way to think about this would be thinking of the total immune receptor sequencing run as a measuring cup. In this cup, we will fill liquids of different viscosity - or different number of clonal proportions. Clonal space homeostasis is asking what percentage of the cup is filled by clones in distinct proportions (or liquids of different viscosity, to extend the analogy).
@@ -1192,8 +1444,9 @@ There are no clonotypes more represented (Hyperexpanded) and others under-repres
 
 ##### Clonal Proportion
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clprop.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clprop.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clprop.png" title="clprop"></p>
 </details>
 
 Like clonal space homeostasis above, clonal proportion acts to place clones into separate bins. The key difference is instead of looking at the relative proportion of the clone to the total, the clonalProportion() function will rank the clones by total number and place them into bins.
@@ -1205,18 +1458,21 @@ The decomposition into 9+1x2, and 3+7x2 is deduced thanks to the abundance graph
 
 ##### Clonotypes Frequencies
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 The frequency represents the number of cells that contain the clonotype based on its amino acid sequence.  
@@ -1226,8 +1482,9 @@ The localization of clonotypes on the umap confirms the T cell annotation of the
 
 ##### CDR3 Length        
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/lengthContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/lengthContig.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/lengthContig.png" title="lengthContig"></p>
 </details>
 
 This graph represents the length distribution of the CDR3 sequences (combined or separate chains).
@@ -1236,8 +1493,9 @@ The interpretation of this type of graph depends on the biological context.
 
 ##### Clonotypes Decomposition
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/cloneType.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/cloneType.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/cloneType.png" title="cloneType"></p>
 </details>
 
 This group of graphs represents several umap with the location of each part of the TCR and the size of the TRA and TRB.
@@ -1246,8 +1504,9 @@ The interpretation of this type of graph depends on the biological context.
 
 ##### Diversity
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/cldiv.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/cldiv.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/cldiv.png" title="cldiv"></p>
 </details>
 
 This graph represents the measures the diversity of clonotypes within the sample.
@@ -1257,8 +1516,9 @@ The interpretation of this type of graph depends on the biological context.
 
 ##### Physicochemical Properties
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/aaProperties.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/aaProperties.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/aaProperties.png" title="aaProperties"></p>
 </details>
 
 This group of graphs represents a list the physicochemical properties of the amino acids that make up the receptors.
@@ -1269,8 +1529,9 @@ The interpretation of this type of graph depends on the biological context.
 #### Clusters analysis
 ##### Unique Contigs Quantification
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
@@ -1278,67 +1539,79 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 ##### Clonotypes Abundance
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/abundanceContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/abundanceContig.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/abundanceContig.png" title="abundanceContig"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
 ##### Clonal Space Homeostasis
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clhomeosc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clhomeosc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clhomeosc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clhomeosc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
 ##### Clonal Proportion
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clpropsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
 ##### Clonotypes Frequencies
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/png.png" title="png"></p>
+  </details>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  </details>
 </details>
 
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  </details>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
 ##### Overlap
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 ```
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/overlap_aa_sc5p_v2_hs_PBMC_1k_5gex.txt
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/overlap_gene_nt_sc5p_v2_hs_PBMC_1k_5gex.txt
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/overlap_gene_sc5p_v2_hs_PBMC_1k_5gex.txt
-/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/overlap_nt_sc5p_v2_hs_PBMC_1k_5gex.txt
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/overlap_aa_sc5p_v2_hs_PBMC_1k_5gex.txt
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/overlap_gene_nt_sc5p_v2_hs_PBMC_1k_5gex.txt
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/overlap_gene_sc5p_v2_hs_PBMC_1k_5gex.txt
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/overlap_nt_sc5p_v2_hs_PBMC_1k_5gex.txt
 ```
 <details>
   <summary>example of overlap_gene_sc5p_v2_hs_PBMC_1k_5gex.txt</summary>
@@ -1378,16 +1651,18 @@ According to the text file with the clonotypes defined only by their gene, 2 clo
 
 ##### Diversity
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_cldivsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_cldivsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_cldivsc5p_v2_hs_PBMC_1k_5gex.png" title="clust_cldivsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
 ##### Physicochemical Properties
 <details>
-  <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png" title="aaProperties_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
@@ -1396,13 +1671,17 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 ### BCR
 Provided by the Adding_BCR step.
 
+```
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/BCR_results/
+```
 The results provided for the BCRs are the same as for the TCR analysis. So I will not explain again.  
 We observe that all the clonotypes are unique except one. In addition, the clonotypes colocalize well with the cluster of B lymphocytes identified with the annotation.  
 Cluster analysis is not very interesting because we have only one cluster of B lymphocytes in this sample.  
 
 ### Cerebro
 Provided by the Cerebro step.
-```/home/m_aglave/Bureau/m_aglave/pipeline/test_new_data/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCTransform_pca_35_1.2_ADT_TCR_BCR.crb
+```
+/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCTransform_pca_35_1.2_ADT_TCR_BCR.crb
 
 ```
 Cerebro file can be loaded into CerebroApp R Shiny to exploit the main results.

@@ -958,6 +958,7 @@ For example, cluster 6 has only 2 specific marker genes, but it shares 5 marker 
 Provided by the Clust_Markers_Annot_GE step.
 <details>
   <summary>/example/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca.35_res.1.2_findmarkers_all.txt</summary>
+
 ```
 #Ten first lines of file:
 
@@ -1263,11 +1264,6 @@ The interpretation of this type of graph depends on the biological context.
 This group of graphs represents a list the physicochemical properties of the amino acids that make up the receptors.
 
 The interpretation of this type of graph depends on the biological context.
-
-
-
-
-
 
 
 #### Clusters analysis

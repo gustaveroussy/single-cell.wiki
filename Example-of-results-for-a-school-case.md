@@ -259,9 +259,9 @@ If there are duplicated reads, it's totally normal, it's the role of UMI to corr
 #### The saturation plot:
 *Provided by the Droplets_QC_GE step.*
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png</summary>
 
-   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot"></p>
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot"></p>
 </details>
 
 It's a representation of the number of genes by droplet acording to the number of UMIs by droplet. The droplet with the less of genes and the less of UMI are the empty droplets (containing the ambiant RNA).  
@@ -270,9 +270,9 @@ The red line is the trend curve. If the curve forms a plateau at the top, then a
 #### The kneeplot:
 *Provided by the Droplets_QC_GE step.*
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png</summary>
 
-   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot"></p>
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot"></p>
 </details>
 
 It's a representation of the number of UMIs by droplet rank. The top plateau corresponds to the real cells and the bottom plateau corresponds to the empty droplets. We must to see this 2 plateaus for a good identification of empty droplets.  

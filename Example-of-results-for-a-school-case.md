@@ -257,7 +257,7 @@ If there are duplicated reads, it's totally normal, it's the role of UMI to corr
 
 ### Quality control of droplets:  
 #### The saturation plot:
-Provided by the Droplets_QC_GE step.
+*Provided by the Droplets_QC_GE step.*
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_kneeplot.png</summary>
 
@@ -268,7 +268,7 @@ It's a representation of the number of genes by droplet acording to the number o
 The red line is the trend curve. If the curve forms a plateau at the top, then all the genes have been discovered.
 
 #### The kneeplot:
-Provided by the Droplets_QC_GE step.
+*Provided by the Droplets_QC_GE step.*
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_saturation_plot.png</summary>
 
@@ -279,7 +279,7 @@ It's a representation of the number of UMIs by droplet rank. The top plateau cor
 Between this 2 plateaus, there are little cells or heterogeneous empty droplets. The Knee Line and the Inflection Line are the caracteristic lines computed by the emptyDrops() function.
 
 #### Histograms:
-Provided by the Droplets_QC_GE step.
+*Provided by the Droplets_QC_GE step.*
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/QC_droplets/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
 
@@ -355,7 +355,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/
 
 ### Filtering
 #### Histograms:
-Provided by the Filtering_GE step.
+*Provided by the Filtering_GE step.*
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/sc5p_v2_hs_PBMC_1k_5gex_GE_QChist.png</summary>
 
@@ -375,7 +375,7 @@ It is the same histogram as before but **after** filtering by the number of gene
 Here there are 873 cells which have less than 15% of mitochondrial RNA.
 
 #### Cell Cycle and Doublet identification:
-Provided by the Filtering_GE step.
+*Provided by the Filtering_GE step.*
 Cell cycle is compute at this step, followed by the doublets indentification. To be sure that the identified doublets do not only correspond to cells in the G2M phase of the cell cycle, a full data analysis is performed with default settings.  
 
 <details>
@@ -403,7 +403,7 @@ Here, we can see that cells in G2M phase are not just doublets and vice versa. S
 The other graphs in this folder (technical) are not really usefull, they correspond to the grouped graphs.
 
 #### Statistics:
-Provided by the Filtering_GE step.
+*Provided by the Filtering_GE step.*
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_stat.txt</summary>
 
@@ -487,7 +487,7 @@ We will do the normalization and the dimension reduction, and evaluate the biais
 We keep the same Configuration Parameter file, but we add the Norm_DimRed_Eval_GE step, so the parameters of the sample.name.ge and input.rda.ge will be determined automatically. We only have to add the special parameters of the Norm_DimRed_Eval_GE step (and add `"Norm_DimRed_Eval_GE"` into `Steps`).  
 To simplify the explanation, we will focus on an analysis by `SCTransform` and `pca`, but for an optimal analysis, we should test the normalization by `LogNormalize` followed by a dimension reduction by `scbfa`, then compare the methods at the umap level (number, shape and coherence of the clusters).   
 
-Note:  
+<u>Note:</u>  
 `SCTransform` and `pca` correspond to default parameters of Norm_DimRed_Eval_GE step.
 
 <details>
@@ -550,7 +550,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/
 
 ### Normalization, Dimension Reduction and Clustering
 #### Correlation graph:
-Provided by the Norm_DimRed_Eval_GE step.
+*Provided by the Norm_DimRed_Eval_GE step.*
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png</summary>
 
@@ -565,12 +565,12 @@ Note that the number of transcripts (nCount_RNA) is related to the percentages o
 Here, we observe a strong correlation of the number of transcripts (nCount_RNA), the percentage of ribosomal RNA and mechanical stress. Also, we have indicated GAPDH as a marker gene (here it is a negative control gene, so it should not vary with size; conversely, a positive control gene should vary).  
 Therefore, we will repeat this step with a correction of the number of transcripts.
 
-Notes:
+<u>Notes:</u>  
 * As we do not know if the percentage of ribosomal RNA corresponds to the cellular activity (which could be interesting to preserve), the correction of this bias depends on the project. Often, I propose 2 versions of results: with and without correction of this bias.
 * Mechanical stress genes rarely have a real influence on cell separation, even though it is strongly correlated with dimensions because the percentage of stress RNA is often low in the cells (less than 5%).
- * If the correlations are all very low (between 0 and 0.1) for all dimensions, the umap will most likely be a large central patatoid. The explanation is that the correction applied has also corrected the biological variations of interest at the same time as the bias. In this case it is better not to correct.
- * Sometimes the correction worsens the phenomenon (the correlations increase with the correction) and it is better not to correct. This is due to the interdependence of the biases explained above.
- * **If you have any doubt about the correction, it is better not to correct.** The impact of the biases will be visible in the final results and it will be easier to evaluate whether they should be corrected or not. If so, you can easily go back to this step and correct.
+* If the correlations are all very low (between 0 and 0.1) for all dimensions, the umap will most likely be a large central patatoid. The explanation is that the correction applied has also corrected the biological variations of interest at the same time as the bias. In this case it is better not to correct.
+* Sometimes the correction worsens the phenomenon (the correlations increase with the correction) and it is better not to correct. This is due to the interdependence of the biases explained above.
+* **If you have any doubt about the correction, it is better not to correct.** The impact of the biases will be visible in the final results and it will be easier to evaluate whether they should be corrected or not. If so, you can easily go back to this step and correct.
 
 
 ## 4- Make the Configuration Parameter file:
@@ -640,7 +640,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/
 
 ### Normalization, Dimension Reduction and Biases
 #### Correlation graph:
-Provided by the Norm_DimRed_Eval_GE step.
+*Provided by the Norm_DimRed_Eval_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform_nCount_RNA/pca/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_dims.bias.cor.png</summary>
 
@@ -653,7 +653,7 @@ In the end, this regression doesn't bring any improvement, so it is better to co
 
 ### Dimensions and Clustering
 #### UMAPs graph:
-Provided by the Norm_DimRed_Eval_GE step.
+*Provided by the Norm_DimRed_Eval_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/</summary>
 
@@ -803,7 +803,7 @@ To identify the number of dimensions to keep for clustering as well as the adequ
 We have to look at all the umaps and choose the one that seems to be the most "beautiful": cluster well isolated from each other, cells well grouped within its cluster, in accordance with the expected number of clusters (hence the importance of having an estimate of the number of cell types present in the sample).  
 It is important to know that choosing a low number of dimensions will not capture all the interesting biological information. And, on the contrary, choosing a high number of dimensions will capture all the interesting biological information but also noise. The threshold between the dimensions that bring information and those that bring noise is difficult to detect. However, at the beginning, the more dimensions we add, the more relevant biological information we add, and the more "beautiful" the umaps will be; until a moment when the more dimensions we continue to add, the more noise we will add and the more the umaps will degrade. So you have to take an umap just before the "degradation".  
 
-Tips:
+<u>Note:</u>  
 To choose the right number of dimensions, I look at the umap with a resolution of 1.2 (high resolution), then I choose 2 or 3 numbers of dimensions to keep (depending on the degradation of the umap), then I look at their lower resolution. The evolution of the number of clusters must increase (with the increase of the resolution) and remain coherent for the same number of dimensions (no cells which constantly change cluster, or clusters which appear then disappear). This verification can also be done by the clustree plot.
 
 
@@ -813,7 +813,7 @@ Here we measure the evolution of the membership of cells to a cluster:
 * the resolution is fixed and the number of dimensions to keep evolves:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/louvain_resolution</summary>
-  Provided by the Norm_DimRed_Eval_GE step.
+  *Provided by the Norm_DimRed_Eval_GE step.*
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_res0.1.png</summary>
@@ -892,7 +892,7 @@ Here we measure the evolution of the membership of cells to a cluster:
 * the number of dimensions to keep is fixed and the resolution evolves:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/dimensions/</summary>
-  Provided by the Norm_DimRed_Eval_GE step.
+  *Provided by the Norm_DimRed_Eval_GE step.*
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca3.png</summary>
@@ -1046,18 +1046,18 @@ The goal is that the membership of the cells in a cluster remains relatively sta
 Here, the umap are very similar between 19 and 35 dimensions, except for clusters 6 and 7 which sometimes disassociate from each other. From 37 dimensions, the umap become blurred with less different cell types. Some noise is certainly captured. We can choose 35 dimensions, just before degradation.
 Keeping only 15 dimensions could also be interesting because it seems that clusters 1,2,6 and 10 of the first 15 dimensions (resolution 1.2) correspond to clusters 0 and 2 of the first 35 dimensions (resolution 1.2). So to go from the results of the first 15 dimensions to the first 35 dimensions, either information has been added or noise has been added. Since the version with 35 dimensions shows a real stability, I assume the first one (information).
 
-Tips:
+<u>Notes:</u>  
 * The best practice is to choose at least 2 resolutions:
     * one lower to see main cell types,
     * one higher to see cell sub-types.
 * If in doubt, it is better to use a resolution that is too high, because clusters that should not have been separated can always be joined (the reverse is not possible, you would have to re-cluster).
 
 Here, we can choose a 0.3 and 1.2 resolutions.  
-What interests me between these 2 resolutions:
-- a part of cluster 6 is attached to cluster 3 in resolution 1.2, while it is part of cluster 3 in resolution 0.3. This is a re-assignment of cell membership (reproducible over several choices of the resolution parameter), and I don't know which version is the right one.
-- clusters 1 and 4 in resolution 1.2 are assembled in a single cluster 0 in resolution 0.3. However, given the proximity and the shape of these clusters, I think that they are the same cell type.
 
-Note:  
+What interests me between these 2 resolutions:
+* a part of cluster 6 is attached to cluster 3 in resolution 1.2, while it is part of cluster 3 in resolution 0.3. This is a re-assignment of cell membership (reproducible over several choices of the resolution parameter), and I don't know which version is the right one.
+* clusters 1 and 4 in resolution 1.2 are assembled in a single cluster 0 in resolution 0.3. However, given the proximity and the shape of these clusters, I think that they are the same cell type.
+
 With 35 dimensions, we can see a very small group with 2-3 cells at the bottom of the graph. Maybe it might be interesting to test higher resolutions to isolate those few cells in a cluster.  
 
 For the rest of the explanation, I will only show the results with 35 dimension and 1.2 in resolution, but the interpretation is transposable on the version of the results with a resolution of 0.3.
@@ -1138,7 +1138,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/
 
 ### Clustering:
 #### final umap with clusters:
-Provided by the Clust_Markers_Annot_GE step.
+*Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP_dim35_res1.2.png</summary>
 
@@ -1154,7 +1154,7 @@ Provided by the Clust_Markers_Annot_GE step.
 These graphs correspond to the 2D and 3D umaps of the data with the assignment of cells to their cluster. It corresponds to the umap chosen in the previous step.  
 
 #### final umap with biases:
-Provided by the Clust_Markers_Annot_GE step.
+*Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
 
@@ -1169,14 +1169,13 @@ It can be observed that there is no separation of cells according to the percent
 So the corrections were superfluous.  
 We can see no doublets and the attribution of the cell cycle is not specific to the clusters.  
 
-Notes:
+<u>Notes:</u>  
 * If there was a correlation between the clusters and a bias, we should go back to the normalization and dimension reduction step to correct the bias (unless the correction worsens the phenomenon, in which case there is no solution, the results must be interpreted with full knowledge of the facts).  
-
-The other graphs in this folder (technical) are not really usefull, they correspond to the grouped graphs.  
+* The other graphs in this folder (technical) are not really usefull, they correspond to the grouped graphs.  
 
 ### Marker genes of clusters
 #### Upsetplot
-Provided by the Clust_Markers_Annot_GE step.
+*Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_all.png</summary>
 
@@ -1195,24 +1194,24 @@ So if 2 clusters share all their marker genes, it is a single cell type so the r
 For example, cluster 6 has only 2 specific marker genes, but it shares 5 marker genes with cluster 7 and cluster 8, it shares 4 with 8 only and 1 with 7 only. Of the 21 marker genes identified for cluster 6, only 2 are specific for cluster 6.
 
 #### Table file
-Provided by the Clust_Markers_Annot_GE step.
+*Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca.35_res.1.2_findmarkers_all.txt</summary>
 
-```
-#Ten first lines of file:
+Ten first lines of file:
 
-  p_val	                avg_log2FC     	    pct.1	pct.2	 p_val_adj	            cluster	gene
-  8.12479701874232e-74	0.916508905160442  	1	    1	     1.37959053378245e-69	  0	      RPL30
-  1.54261075374736e-71	0.872106380074094  	1	    0.998	 2.61935305986301e-67  	0	      RPS14
-  3.12110760111916e-70	0.919787852083529  	1    	0.998  5.29964070670034e-66	  0	      RPS15A
-  8.26611796979938e-70	0.897483269401748  	1	    1	     1.40358683127194e-65	  0	      RPL32
-  1.35926612570412e-69	1.01449364815204   	1   	0.997	 2.3080338814456e-65	  0	      RPS27
-  3.95309967442229e-69	0.915744210277118	  1	    0.998	 6.71236324716905e-65	  0	      RPS3A
-  9.39445446762252e-69	1.29790808847987	  0.929	0.274	 1.5951783686023e-64	  0	      LEF1
-  2.64537156504439e-68	1.41638327606605	  0.967	0.427	 4.49184091744538e-64	  0	      TCF7
-  3.38257222845832e-66	0.779272397622583	  1	    1	     5.74360764392222e-62	  0	      RPL35A
-```
+| p_val | avg_log2FC | pct.1 | pct.2 | p_val_adj | cluster | gene |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| 8.12479701874232e-74 | 0.916508905160442 | 1 | 1 | 1.37959053378245e-69 | 0 | RPL30 |
+| 1.54261075374736e-71 | 0.872106380074094 | 1 | 0.998 | 2.61935305986301e-67 | 0 | RPS14 |
+| 3.12110760111916e-70 | 0.919787852083529 | 1 | 0.998 | 5.29964070670034e-66 | 0 | RPS15A |
+| 8.26611796979938e-70 | 0.897483269401748 | 1 | 1 | 1.40358683127194e-65 | 0 | RPL32 |
+| 1.35926612570412e-69 | 1.01449364815204 | 1 | 0.997 | 2.3080338814456e-65 | 0 | RPS27 |
+| 3.95309967442229e-69 | 0.915744210277118 | 1 | 0.998 | 6.71236324716905e-65 | 0 | RPS3A |
+| 9.39445446762252e-69 | 1.29790808847987 | 0.929 | 0.274 | 1.5951783686023e-64 | 0 | LEF1 |
+| 2.64537156504439e-68 | 1.41638327606605 | 0.967 | 0.427 | 4.49184091744538e-64 | 0 | TCF7 |
+| 3.38257222845832e-66 | 0.779272397622583 | 1 | 1 | 5.74360764392222e-62 | 0 | RPL35A |
+
 </details>
 
 This table lists all the marker genes for each cluster (comparison 1 cluster against all the others):
@@ -1221,7 +1220,7 @@ This table lists all the marker genes for each cluster (comparison 1 cluster aga
 * pct.1 or pct.2 > 0.75 (pct.x: percentage of cells in the group x expressing the tested gene (example: 0.75 corresponds to 75% of cells)).
 
 #### Heatmap
-Provided by the Clust_Markers_Annot_GE step.
+*Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap.png</summary>
 
@@ -1234,7 +1233,7 @@ Here we can confirm that clusters 6 and 7 are very close at the expression level
 For example, close clusters can be the same cell type in 2 different activity states.
 
 #### Violinplot
-Provided by the Clust_Markers_Annot_GE step.
+*Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/</summary>
 
@@ -1303,25 +1302,23 @@ Here, we observe that the CCL5 and NKG7 genes, markers of cluster 6 are also str
 Thus we can cross the results between the upsetplot, the heatmap and the violoplot in order to confirm the top10 marker genes.  
 
 ### Markers plot from the Markfile:
-Provided by the Clust_Markers_Annot_GE step.
+*Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/markers/sc5p_v2_hs_PBMC_1k_5gex_GE_markers_ALL_uMAPs.png</summary>
 
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/markers/sc5p_v2_hs_PBMC_1k_5gex_GE_markers_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_markers_ALL_uMAPs"></p>
 </details>
 
-This is a representation of all genes from the Markfile. This can help annotate cell types.  
+This is a representation of all genes from the Markfile. It can help to annotate cell types.  
 
-Tips:  
-The tracing of gene expression can also be done via the cerebro application.  
-
-Note:  
 The very small group with 2-3 cells at the bottom of the graph seems to express very strongly and specifically the PPBP gene, a marker for Platelet cells. So maybe these are Platelet cells that suffered more from the 10X passage.  
 
-The other graphs in this folder (markers) correspond to the grouped graphs by signature or not grouped graphs.  
+<u>Notes:</u>  
+* The other graphs in this folder (markers) correspond to the grouped graphs by signature or not grouped graphs. 
+* The tracing of gene expression can also be done via the cerebro application.  
 
 ### Annotations
-Provided by the Clust_Markers_Annot_GE step.
+*Provided by the Clust_Markers_Annot_GE step.*
 
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_uMAP_CFR_hema_microarray_matrix_clust.png</summary>
@@ -1341,8 +1338,8 @@ The automatic annotation is done with 2 tools (clusterifyR and singleR) with the
 Each tool assigns a score to their annotation and scores below the threshold (`cfr.minscore` and `sr.minscore` parameters) are considered uncertain and annotated as "NA".
 Warning: the references provided with the tools are not necessarily very relevant (from microarray or bulk RNA-seq) but they are the best available at the moment. So, the results should be interpreted with caution.
 
-Tips:
-* It is better to group the information to annotate the cells: the automatic annotation, the marker genes and the Markfile genes.
+<u>Note:</u>  
+**It is better to group the information to annotate the cells: the automatic annotation, the marker genes and the Markfile genes.**
 
 Here, I present you 2 examples (one realized on the clusters, the other realized on each cell).
 By cross-checking the results with the Markfile we can conclude that:
@@ -1361,7 +1358,7 @@ By cross-checking the results with the Markfile we can conclude that:
 
 ### ADT
 #### Comparison gene expression and protein level plot
-Provided by the Adding_ADT step.
+*Provided by the Adding_ADT step.*
 
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/ADT_results/ADT_dimplot.png</summary>
@@ -1383,7 +1380,8 @@ This plot shows exactly the same things, but with a legend cutoff (default param
 For example we can see an improvement of the graph for the CD19 protein which shows less non-specific expression with the legend cutoff, although the default parameter is not sufficient to remove all the background noise. It should probably be increased the `ADT.min.cutoff` parameter.  
 
 ### TCR
-Provided by the Adding_TCR step.
+*Provided by the Adding_TCR step.*
+
 There are several ways to define a clonotype:
 * gene: use the genes comprising the TCR.
 * nt: use the nucleotide sequence of the CDR3 region.
@@ -1615,30 +1613,29 @@ This group of graphs are similar to that of the globale analysis, but by cluster
   <summary>example of overlap_gene_sc5p_v2_hs_PBMC_1k_5gex.txt</summary>
   For more readability the columns tested_clust_list_sequences and ref_clust_list_sequences have been replaced by "...".
 
-```
-tested_clust	nb_unique_seq_tested_clust	tested_clust_list_sequences	ref_clust	nb_unique_seq_ref_clust	ref_clust_list_sequences	nb_overlap	overlap_list_sequences
-0	            233		          	          …	                          2        	76	                    …                        	0          	NA
-0	            233		          	          …	                          3	       	83	                    …                       	1          	NA_TRBV2.TRBJ2-7.None.TRBC2
-0		          233		          	          …	                          6	       	32	                    …                         0          	NA
-0		          233		          	          …	                          7	       	27		                  …                        	2          	TRAV8-3.TRAJ37.TRAC_TRBV20-1.TRBJ1-1.None.TRBC1;NA_TRBV6-2.TRBJ2-2.None.TRBC2
-2		          76	          	          	…	                          0	       	233		                  …                       	0          	NA
-2		          76	          	          	…	                          3	       	83		                  …                       	0          	NA
-2		          76	          	          	…	                          6       	32	                    …                       	0          	NA
-2		          76	          	          	…	                          7	       	27	                    …                       	0	          NA
-3		          83	          	          	…	                          0       	233	                    …                       	1	          NA_TRBV2.TRBJ2-7.None.TRBC2
-3		          83	          	          	…	                          2       	76	                    …                       	0          	NA
-3		          83	          	          	…	                          6       	32	                    …                       	0	          NA
-3		          83	          	          	…	                          7	       	27	                    …                       	1          	NA_TRBV4-2.TRBJ2-6.None.TRBC2
-6		          32	          	          	…	                          0	       	233	                    …                       	0          	NA
-6		          32	          	          	…	                          2       	76	                    …                       	0          	NA
-6		          32	          	          	…	                          3	       	83	                    …                       	0          	NA
-6	          	32	          	          	…	                          7	       	27	                    …                       	0          	NA
-7		          27	          	          	…	                          0	       	233	                    …                       	2          	NA_TRBV6-2.TRBJ2-2.None.TRBC2;TRAV8-3.TRAJ37.TRAC_TRBV20-1.TRBJ1-1.None.TRBC1
-7		          27	          	          	…	                          2	       	76	                    …                       	0	          NA
-7		          27	          	          	…	                          3       	83	                    …                       	1          	NA_TRBV4-2.TRBJ2-6.None.TRBC2
-7	            27	          	          	…	                          6       	32	                    …                       	0          	NA
+| tested_clust | nb_unique_seq_tested_clust | tested_clust_list_sequences | ref_clust | nb_unique_seq_ref_clust | ref_clust_list_sequences | nb_overlap | overlap_list_sequences |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| 0 | 233 | … | 2 | 76 | … | 0 | NA |
+| 0 | 233 | … | 3 | 83 | … | 1 | NA_TRBV2.TRBJ2-7.None.TRBC2 |
+| 0 | 233 | … | 6 | 32 | … | 0 | NA |
+| 0 | 233 | … | 7 | 27 | … | 2 | TRAV8-3.TRAJ37.TRAC_TRBV20-1.TRBJ1-1.None.TRBC1;NA_TRBV6-2.TRBJ2-2.None.TRBC2 |
+| 2 | 76 | … | 0 | 233 | … | 0 | NA |
+| 2 | 76 | … | 3 | 83 | … | 0 | NA |
+| 2 | 76 | … | 6 | 32 | … | 0 | NA |
+| 2 | 76 | … | 7 | 27 | … | 0 | NA |
+| 3 | 83 | … | 0 | 233 | … | 1 | NA_TRBV2.TRBJ2-7.None.TRBC2 |
+| 3 | 83 | … | 2 | 76 | … | 0 | NA |
+| 3 | 83 | … | 6 | 32 | … | 0 | NA |
+| 3 | 83 | … | 7 | 27 | … | 1 | NA_TRBV4-2.TRBJ2-6.None.TRBC2 |
+| 6 | 32 | … | 0 | 233 | … | 0 | NA |
+| 6 | 32 | … | 2 | 76 | … | 0 | NA |
+| 6 | 32 | … | 3 | 83 | … | 0 | NA |
+| 6 | 32 | … | 7 | 27 | … | 0 | NA |
+| 7 | 27 | … | 0 | 233 | … | 2 | NA_TRBV6-2.TRBJ2-2.None.TRBC2;TRAV8-3.TRAJ37.TRAC_TRBV20-1.TRBJ1-1.None.TRBC1 |
+| 7 | 27 | … | 2 | 76 | … | 0 | NA |
+| 7 | 27 | … | 3 | 83 | … | 1 | NA_TRBV4-2.TRBJ2-6.None.TRBC2 |
+| 7 | 27 | … | 6 | 32 | … | 0 | NA |
 
-```
 </details>
 
 The graph represents the percentages of common clonotypes between 2 clusters (scaled to the number of unique clonotypes in the smaller cluster).  
@@ -1667,7 +1664,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 
 ### BCR
-Provided by the Adding_BCR step.
+*Provided by the Adding_BCR step.*
 
 ```
 /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/BCR_results/
@@ -1677,7 +1674,7 @@ We observe that all the clonotypes are unique except one. In addition, the clono
 Cluster analysis is not very interesting because we have only one cluster of B lymphocytes in this sample.  
 
 ### Cerebro
-Provided by the Cerebro step.
+*Provided by the Cerebro step.*
 ```
 /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCTransform_pca_35_1.2_ADT_TCR_BCR.crb
 

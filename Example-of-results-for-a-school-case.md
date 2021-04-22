@@ -390,7 +390,7 @@ Cell cycle is compute at this step, followed by the doublets indentification. To
    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_RNA_pca_uMAP3d_dim15_res0.8"></p>
 </details>
 
-These graphs correspond to the 2D and 3D umaps of the data, and there are not really important at this step of the analysis because it is made with default parameters.
+These graphs correspond to the 2D and 3D umaps of the data, and they are not really important at this step of the analysis because it is made with default parameters.
 
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSKEPT/LogNormalize/pca/pca_15_0.8/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
@@ -399,7 +399,7 @@ These graphs correspond to the 2D and 3D umaps of the data, and there are not re
 </details>
 
 This group of graphs corresponds to the plotting of biases on the umap. We can see doublets (compute by the 2 available methods), the attribution of the cell cycle (compute by seurat and cyclone) and the other biases.  
-Here we can see that cells in G2M phase are not just doublets and vice versa. So no problem, we can filtering doublets. If there is a correspondance maybe you only need to use one doublets detection method, or not filter them.  
+Here, we can see that cells in G2M phase are not just doublets and vice versa. So no problem, we can filtering doublets. If there is a correspondance maybe you only need to use one doublets detection method, or not filter them.  
 The other graphs in this folder (technical) are not really usefull, they correspond to the grouped graphs.
 
 #### Statistics:
@@ -658,63 +658,64 @@ Provided by the Norm_DimRed_Eval_GE step.
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/</summary>
 
   <details>
-    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca5_ALLres.png</summary>
+    <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca3_ALLres.png</summary>
 
-       <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca5_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca5_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca3_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca3_ALLres"></p>
   </details>
+
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca7_ALLres.png</summary>
 
-       <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca7_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca7_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca7_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca7_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca9_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca9_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca9_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca9_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca9_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca11_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca11_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca11_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca11_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca11_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca13_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca13_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca13_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca13_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca13_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca15_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca15_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca15_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca15_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca15_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca17_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca17_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca17_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca17_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca17_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca19_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca19_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca19_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca19_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca19_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca21_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca21_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca21_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca21_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca21_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca23_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca23_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca23_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca23_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca23_ALLres"></p>
   </details>
 
   <details>
@@ -726,73 +727,73 @@ Provided by the Norm_DimRed_Eval_GE step.
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca27_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca27_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca27_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca27_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca27_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca29_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca29_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca29_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca29_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca29_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca31_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca31_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca31_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca31_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca31_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca33_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca33_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca33_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca33_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca33_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca35_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca35_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca35_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca35_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca35_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca37_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca37_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca37_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca37_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca37_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca39_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca39_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca39_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca39_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca39_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca41_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca41_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca41_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca41_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca41_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca43_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca43_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca43_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca43_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca43_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca45_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca45_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca45_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca45_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca45_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca47_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca47_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca47_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca47_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca47_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca49_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca49_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca49_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca49_ALLres.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_uMAPs_SCT_pca49_ALLres"></p>
   </details>
 
 </details>
@@ -1246,49 +1247,49 @@ Provided by the Clust_Markers_Annot_GE step.
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster1_vln.png</summary>
 
-<p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster1_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster1_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster1_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster1_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster2_vln.png</summary>
 
-<p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster2_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster2_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster2_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster2_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster3_vln.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster3_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster3_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster3_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster3_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster4_vln.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster4_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster4_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster4_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster4_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster5_vln.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster5_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster5_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster5_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster5_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster6_vln.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster6_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster6_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster6_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster6_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster7_vln.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster7_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster7_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster7_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster7_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster8_vln.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster8_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster8_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster8_vln.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_cluster8_vln"></p>
   </details>
 
 </details>
@@ -1580,22 +1581,19 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/png.png" title="png"></p>
-  </details>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
-  </details>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
-  </details>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.

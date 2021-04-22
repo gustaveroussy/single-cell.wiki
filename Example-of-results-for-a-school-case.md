@@ -295,7 +295,7 @@ For the number of genes and the number of transcripts, the filtering depends on 
 
 ## 2- Make the Configuration Parameter file:
 
-We will do the filtering of droplets, and evaluate the identification of doublets.
+We will do the filtering of droplets, and evaluate the identification of doublets.  
 We keep the same Configuration Parameter file, but we add the Filtering_GE step, so the parameters of the sample.name.ge and input.rda.ge will be determined automatically. We only have to add the special parameters of the Filtering_GE step (and add `"Filtering_GE"` into `Steps`).
 
 <details>

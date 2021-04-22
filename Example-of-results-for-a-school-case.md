@@ -483,7 +483,7 @@ At the end of all filters, we have 873 cells and 17 374 genes.
 
 ## 3- Make the Configuration Parameter file:
 
-We will do the normalization and the dimension reduction, and evaluate the biais and the clustering.
+We will do the normalization and the dimension reduction, and evaluate the biais and the clustering.  
 We keep the same Configuration Parameter file, but we add the Norm_DimRed_Eval_GE step, so the parameters of the sample.name.ge and input.rda.ge will be determined automatically. We only have to add the special parameters of the Norm_DimRed_Eval_GE step (and add `"Norm_DimRed_Eval_GE"` into `Steps`).  
 To simplify the explanation, we will focus on an analysis by `SCTransform` and `pca`, but for an optimal analysis, we should test the normalization by `LogNormalize` followed by a dimension reduction by `scbfa`, then compare the methods at the umap level (number, shape and coherence of the clusters).   
 
@@ -575,9 +575,8 @@ Therefore, we will repeat this step with a correction of the number of transcrip
 
 ## 4- Make the Configuration Parameter file:
 
-We will do the normalization and the dimension reduction, and evaluate the biais and the clustering.
+We will do the normalization and the dimension reduction, and evaluate the biais and the clustering.  
 We keep the same Configuration Parameter file, but we add the correction of the number of transcripts in the Norm_DimRed_Eval_GE step.  
-
 
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Params.yaml</summary>
@@ -1065,8 +1064,7 @@ For the rest of the explanation, I will only show the results with 35 dimension 
 
 ## 5- Make the Configuration Parameter file:
 
-We will do the clustering, find the marker genes, make the annotation, add ADT, add TCR, add BCR and convert main results into a cerebro object.
-
+We will do the clustering, find the marker genes, make the annotation, add ADT, add TCR, add BCR and convert main results into a cerebro object.  
 We keep the same Configuration Parameter file, but we add Clust_Markers_Annot_GE, Adding_ADT, Adding_TCR, Adding_BCR and Cerebro steps, with specific parameters for Clust_Markers_Annot_GE and Adding_ADT steps.  
 Reminder: we start again from the uncorrected version.  
 

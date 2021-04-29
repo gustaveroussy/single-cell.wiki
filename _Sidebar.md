@@ -69,6 +69,15 @@
     * [Analysis of individual samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-individual-samples)
     * [Analysis of integrated/grouped samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-integratedgrouped-samples)
   * [Observations and weird results](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results)
+    * [Not a threshold by emptyDrops](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results#not-a-threshold-by-emptydrops)
+    * [Large and small cells into the same sample](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results#large-and-small-cells-into-the-same-sample)
+    * [emptyDrops does't work well](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results#emptydrops-doest-work-well)
+    * [More than 15% mitochondrial RNA while I filtered them out at 15%](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results#there-are-cells-left-with-more-than-15-mitochondrial-rna-while-i-filtered-them-out-at-15-also-works-for-ribosomal-rna-mechanical-stress-rna-number-of-transcripts-and-number-of-genes)
+    * [Impact of empty droplets on umap](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results#impact-of-empty-droplets-on-umap)
+    * [Choose the right number of dimensions](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results#choose-the-right-number-of-dimensions)
+    * [Be careful with the colors, they are sometimes misleading](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results#be-careful-with-the-colors-they-are-sometimes-misleading)
+    * [Impact of bias correction on umap](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results#impact-of-bias-correction-on-umap)
+
 </details>
 
 <details>

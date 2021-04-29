@@ -33,13 +33,13 @@ Note: is not the same sample as before.
 
 ## emptyDrops does't work well
 <p align="center">
-  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/.png" title="">
+  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_without_retain.png" title="wiki_without_retain">
 </p>
 
 Sometimes emptyDrops cannot isolate droplets with cells from empty droplets. If it filters too low, it does not matter because it is possible to filter on the number of UMIs in the next filtering step.  
 On the other hand, emptyDrops must not eliminate cells (filter too high). To avoid this, the `emptydrops.retain` parameter can be used to keep all droplets above this threshold.
 <p align="center">
-  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/.png" title="">
+  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_with_retain.png" title="wiki_with_retain">
 </p>
 <br>
 <br>
@@ -73,10 +73,32 @@ NB: the reverse is not true! A central cluster does not mean that these are empt
 </p>
 
 Here there seems to be a trajectory with 29 dimensions, but it does not exist in 27 and 31 dimensions.
-1) Either before 29 dimension, we didn't have enough information to reveal it, at 29, we have enough info, and from 31, we added too much noise and we lost it.
-2) Either dimension 29 added noise which artificially created a trajectory, and the information added by dimension 31 surpasses the added noise and provides a consistent umap again.
+Case 1): Either before 29 dimension, we didn't have enough information to reveal it, at 29, we have enough info, and from 31, we added too much noise and we lost it.
+Case 2): Either dimension 29 added noise which artificially created a trajectory, and the information added by dimension 31 surpasses the added noise and provides a consistent umap again.
 
 To slice:
 - either we expect a trajectory: we offer a version of the result with a trajectory to the biologist and he will check whether it is an artefact or not.
 - either we do not expect a trajectory but it is present in other dimensions: we propose a result version with trajectory and a version without trajectory, and the biologist will check whether it is an artefact or a new discovery.
 - either we do not expect a trajectory and it is not present anywhere else: it is undoubtedly an artefact and I do not take this trajectory into account.
+<br>
+<br>
+
+## Be careful with the colors, they are sometimes misleading
+<p align="center">
+  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_resolution.png" title="wiki_resolution">
+</p>
+
+At a resolution of 0.2, we can clearly see that the orange cells above cluster 6 do indeed belong to cluster 1.
+At resolution 0.3, one might think that these same cells belong to cluster 10, but given the previous observation at resolution 0.2, it is more likely that these cells belong to cluster 9, which in a color similar to cluster 10.
+So you have to be careful, because this umap is less pretty than it initially suggests.
+<br>
+<br>
+
+## Impact of bias correction on umap
+<p align="center">
+  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_bias_correction_ump.png" title="wiki_bias_correction_ump">
+</p>
+
+The yellow, green and blue clusters, before correction, became a single red cluster after correction. So the over-clustering was due to the expression of ribosomal RNAs.
+<br>
+<br>

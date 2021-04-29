@@ -68,7 +68,7 @@ NB: the reverse is not true! A central cluster doesn't mean that these are empty
 <br>
 <br>
 
-## Choose the right number of dimension
+## Choose the right number of dimensions
 <p align="center">
   <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_info_noise.png" title="wiki_info_noise">
 </p>

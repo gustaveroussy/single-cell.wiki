@@ -68,6 +68,7 @@
   * [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results)
     * [Analysis of individual samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-individual-samples)
     * [Analysis of integrated/grouped samples](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results#analysis-of-integratedgrouped-samples)
+  * [Observations and weird results](https://github.com/gustaveroussy/single-cell/wiki/Observations-and-weird-results)
 </details>
 
 <details>

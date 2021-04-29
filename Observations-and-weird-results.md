@@ -38,7 +38,9 @@ Note: is not the same sample as before.
 
 Sometimes emptyDrops cannot isolate droplets with cells from empty droplets. If it filters too low, it does not matter because it is possible to filter on the number of UMIs in the next filtering step.  
 On the other hand, emptyDrops must not eliminate cells (filter too high). To avoid this, the `emptydrops.retain` parameter can be used to keep all droplets above this threshold.
-
+<p align="center">
+  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/.png" title="">
+</p>
 <br>
 <br>
 
@@ -54,8 +56,27 @@ Here, the are very few cells.
 <br>
 <br>
 
-## 
+## Impact of empty droplets on umap
 <p align="center">
-  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_cellranger_kneeplot.png" title="wiki_cellranger_kneeplot">
+  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_empty_droplets.png" title="wiki_empty_droplets">
 </p>
 
+Here the empty droplets (with ambient RNA) correspond to cluster 0.
+Droplets contain ambient RNA shared with all other droplets, so this cluster is a bit similar to all other clusters, which is why it is centrally located and is very close to other clusters.
+NB: the reverse is not true! A central cluster does not mean that these are empty droplets. It can be stem cells, which differentiate into all other clusters.
+<br>
+<br>
+
+## Choose the right number of dimension
+<p align="center">
+  <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_info_noise.png" title="wiki_info_noise">
+</p>
+
+Here there seems to be a trajectory with 29 dimensions, but it does not exist in 27 and 31 dimensions.
+1) Either before 29 dimension, we didn't have enough information to reveal it, at 29, we have enough info, and from 31, we added too much noise and we lost it.
+2) Either dimension 29 added noise which artificially created a trajectory, and the information added by dimension 31 surpasses the added noise and provides a consistent umap again.
+
+To slice:
+- either we expect a trajectory: we offer a version of the result with a trajectory to the biologist and he will check whether it is an artefact or not.
+- either we do not expect a trajectory but it is present in other dimensions: we propose a result version with trajectory and a version without trajectory, and the biologist will check whether it is an artefact or a new discovery.
+- either we do not expect a trajectory and it is not present anywhere else: it is undoubtedly an artefact and I do not take this trajectory into account.

@@ -255,6 +255,57 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/
 It is a classical way to make controle-quality of reads. We can check the number of reads, the reads lentgh (R1 = Barcodes + UMI; R2 = ARN) and other usual metrics.  
 If there are duplicated reads, it's totally normal, it's the role of UMI to correct the PCR duplicates.
 
+### Alignment metrics:
+_provided by the Alignment_countTable_GE step_
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/KALLISTOBUS/run_info.json</summary>
+
+```json
+{
+	"n_targets": 0,
+	"n_bootstraps": 0,
+	"n_processed": 79556908,
+	"n_pseudoaligned": 51554724,
+	"n_unique": 11755362,
+	"p_pseudoaligned": 64.8,
+	"p_unique": 14.8,
+	"kallisto_version": "0.46.2",
+	"index_version": 0,
+	"start_time": "Fri Apr 16 18:56:49 2021",
+	"call": "kallisto bus -i /mnt/beegfs/database/bioinfo/single-cell/INDEX/KB-python_KALLISTO/0.24.4_0.46.2/homo_sapiens/GRCh38/Ensembl/r99/cDNA_LINCs_MIRs/GRCH38_r99_cDNA_linc_mir.kidx -o /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/KALLISTOBUS -x 10xv2 -t 4 /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/fastq/sc5p_v2_hs_PBMC_1k_5gex_GE_S1_L001_R1_001.fastq.gz /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/fastq/sc5p_v2_hs_PBMC_1k_5gex_GE_S1_L001_R2_001.fastq.gz /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/fastq/sc5p_v2_hs_PBMC_1k_5gex_GE_S1_L002_R1_001.fastq.gz /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/fastq/sc5p_v2_hs_PBMC_1k_5gex_GE_S1_L002_R2_001.fastq.gz"
+}
+```
+</details>
+
+_provided by the Alignment_countTable_ADT step_
+<details>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5fb_ADT/KALLISTOBUS/run_info.json</summary>
+
+```json
+{
+	"n_targets": 0,
+	"n_bootstraps": 0,
+	"n_processed": 11043775,
+	"n_pseudoaligned": 10520338,
+	"n_unique": 10520338,
+	"p_pseudoaligned": 95.3,
+	"p_unique": 95.3,
+	"kallisto_version": "0.46.2",
+	"index_version": 0,
+	"start_time": "Fri Apr 16 18:52:01 2021",
+	"call": "kallisto bus -i /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/INDEX_ADT/ADT.kidx -o /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/sc5p_v2_hs_PBMC_1k_5fb_ADT/KALLISTOBUS -x 10xv2 -t 1 /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/fastq/sc5p_v2_hs_PBMC_1k_5fb_ADT_S1_L001_R1_001.fastq.gz /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/fastq/sc5p_v2_hs_PBMC_1k_5fb_ADT_S1_L001_R2_001.fastq.gz /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/fastq/sc5p_v2_hs_PBMC_1k_5fb_ADT_S1_L002_R1_001.fastq.gz /mnt/beegfs/userdata/m_aglave/pipeline/test_new_data/Results/fastq/sc5p_v2_hs_PBMC_1k_5fb_ADT_S1_L002_R2_001.fastq.gz"
+}
+```
+</details>
+
+* n_processed : number of fragments that have been processed.
+* n_pseudoaligned : number of fragments that have been pseudoaligned.
+* p_pseudoaligned : percentage of fragments that have been pseudoaligned.
+* n_unique : number of fragments that have been pseudoaligned to a unique target sequence.
+* p_unique : percentage of fragments that have been pseudoaligned to a unique target sequence.
+* kallisto_version : version of kallisto tool used for the alignment.
+* call : command line used to run the alignment.
+
 ### Quality control of droplets:  
 #### The saturation plot:
 *Provided by the Droplets_QC_GE step.*

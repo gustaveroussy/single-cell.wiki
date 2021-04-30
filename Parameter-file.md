@@ -54,6 +54,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `crb.genes.file` | RDS file with list of ribosomal genes | "/mnt/beegfs/pipelines/single-cell/resources/GENELISTS/homo_sapiens_cribo_symbols_20191015.rds" | determined from `species` parameter of `Droplets_QC_GE` | NA |
 | `str.genes.file` | RDS file with list of mecanic stress genes | "/mnt/beegfs/pipelines/single-cell/resources/GENELISTS/homo_sapiens_stress_symbols_20200224.rds" | determined from `species` parameter of `Droplets_QC_GE` | NA |
 | `translation.file` | file of translation between ENSG into Gene Symbol | "/mnt/beegfs/pipelines/single-cell/resources/GENE_CONVERT/EnsemblToGeneSymbol_Homo_sapiens.GRCh38.txt" | determined from `species` parameter of `Droplets_QC_GE` | NA |
+| `metadata.file` | csv file with the metadata to add in the seurat object | "/mnt/beegfs/userdata/m_aglave/pipeline/meta1.csv,/mnt/beegfs/userdata/m_aglave/pipeline/meta2.csv" | No default value | NA |
 
 ### Filtering_GE:
 
@@ -74,6 +75,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `doublets.filter.method` | method used to filter doublets. To not filter set this parameter to "none" | "all" | "all" | "all","scDblFinder","scds","none" |
 | `cc.seurat.file` | RDS file with list of cell cycle genes for seurat | "/mnt/beegfs/pipelines/single-cell/resources/GENELISTS/homo_sapiens_cyclone_pairs_symbols_20191001.rds" | determined from `species` into seurat object | NA |
 | `cc.cyclone.file` | RDS file with list of cell cycle genes for cyclone | "/mnt/beegfs/pipelines/single-cell/resources/GENELISTS/homo_sapiens_cyclone_pairs_symbols_20191001.rds" | determined from `species` into seurat object | NA |
+| `metadata.file` | csv file with the metadata to add in the seurat object | "/mnt/beegfs/userdata/m_aglave/pipeline/meta1.csv,/mnt/beegfs/userdata/m_aglave/pipeline/meta2.csv" | No default value | NA |
 
 ### Norm_DimRed_Eval_GE:
 
@@ -96,6 +98,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `res.max` | number max of resolution to compute for evaluation | 3 | 1.2 | NA |
 | `res.min` | number min of resolution to compute for evaluation | 0.1 | 0.1 | NA |
 | `res.steps` | steps for resolution to compute for evaluation | 0.2 | 0.1 | NA |
+| `metadata.file` | csv file with the metadata to add in the seurat object | "/mnt/beegfs/userdata/m_aglave/pipeline/meta1.csv,/mnt/beegfs/userdata/m_aglave/pipeline/meta2.csv" | No default value | NA |
 
 ### Clust_Markers_Annot_GE:
 
@@ -111,6 +114,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `keep.res` | resolution value for clustering | 0.5 | No default value | NA |
 | `cfr.minscore` | minimum correlation score for clustifyr to consider | 0.40 | 0.35 | NA |
 | `sr.minscore` | minimum correlation score for SingleR to consider | 0.20 | 0.25 | NA |
+| `metadata.file` | csv file with the metadata to add in the seurat object | "/mnt/beegfs/userdata/m_aglave/pipeline/meta1.csv,/mnt/beegfs/userdata/m_aglave/pipeline/meta2.csv" | No default value | NA |
 
 ### Cerebro:
 
@@ -129,6 +133,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `only.pos.DE` | keep only positive DE genes from customized differential expression analysis (for genes markers identification is always only positive) | FALSE | FALSE | TRUE,FALSE |
 | `remove.custom.DE` | remove results from customized differential expression analysis | FALSE | FALSE | TRUE,FALSE |
 | `gmt.file` | GMT file for cerebro | "/mnt/beegfs/pipelines/single-cell/resources/DATABASE/MSIGDB/7.1/msigdb_v7.1_GMTs/msigdb.v7.1.symbols.gmt" | "/mnt/beegfs/pipelines/single-cell/resources/DATABASE/MSIGDB/7.1/msigdb_v7.1_GMTs/msigdb.v7.1.symbols.gmt" | NA |
+| `metadata.file` | csv file with the metadata to add in the seurat object | "/mnt/beegfs/userdata/m_aglave/pipeline/meta1.csv,/mnt/beegfs/userdata/m_aglave/pipeline/meta2.csv" | No default value | NA |
 
 ### Alignment_countTable_ADT:
 

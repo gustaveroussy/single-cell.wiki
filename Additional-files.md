@@ -57,4 +57,4 @@ sample2_GE;10X;COND
 
 You can put as many files as you want. They will be processed in the order listed.  
 Warning: if a column is present in several files, it will be overwritten.  
-Warning: the metadata must contain all the barcodes (or orig.ident), present in the analyzed samples, but the metadata may contain information on the non-analyzed samples.  
+Warning: the metadata file must contain all the cellular barcodes (or orig.ident), present in the analyzed samples, but the metadata file can contain information on the non-analyzed samples.  

@@ -24,3 +24,36 @@ It is a excel file (.xslx), composed of 2 columns: the first contains the names 
 | PPBP | Platelet |
 
 You can put as many genes and have as many files as you want.
+
+## 2. The "metadata" for all Gene Expression ("_GE") steps
+This file contains all the metadata you want to add in the analysis. They will be added in the seurat object then in the cerebro object. This can be useful for regressing bias, doing custom differential analysis, integrating data or just see them on the umap thanks to cerebro.
+
+Two kinds of .csv files are accepted:
+
+* by cellular barcodes:  
+The first column must be named "barcodes".
+
+```
+barcodes;Lab_orig;Days
+AAACATACAACCAC-1;MOA;1
+AAACATTGAGCTAC-1;ILIO5A;2
+AAACATTGATCAGC-1;ILIO5A;2
+AAACCGTGCTTCCG-1;MOA;3
+AAACCGTGTATGCG-1;MOA;1
+AAACGCACTGGTAC-1;ILIO5A;2
+AAACGCTGACCAGT-1;MOA;3
+AAACGCTGGTTCTT-1;MOA;1
+...
+```
+
+* by orig.ident (i.e. sample name):  
+The first column must be named "orig.ident".
+
+```
+orig.ident;tech;conditions
+sample1_GE;10X;CTRL
+sample2_GE;10X;COND
+```
+
+You can put as many files as you want. They will be processed in the order listed.  
+Warning: if a column is present in several files, it will be overwritten.  

@@ -1276,7 +1276,7 @@ This table lists all the marker genes for each cluster (comparison 1 cluster aga
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap.png" title="sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap"></p>
 </details>
 
-The heatmap represents the expression of the 10 best marker genes in logFC for each cluster for all cells group by cluster (also identified in the upsetplot). The width of the top bar representing the cluster corresponds to the number of cells in the cluster, each column representing a cell and each row representing a gene.  
+The heatmap represents the expression of the 10 best marker genes in logFC for each cluster for all cells group by cluster (also identified in the upsetplot). The expressions were normalized between the genes (scaled with a mean of 0 and an standard deviation of 1) in order to allow a visual comparison between these genes. The width of the top bar representing the cluster corresponds to the number of cells in the cluster, each column representing a cell and each row representing a gene.  
 This allows to verify that a marker gene is quite specific for a cluster and is not shared by other clusters. It coroborates the results of the upsetplot.  
 Here we can confirm that clusters 6 and 7 are very close at the expression level, as are clusters 2 and 3.
 For example, close clusters can be the same cell type in 2 different activity states.

@@ -87,7 +87,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `eval.markers` | list of genes to evaluate normalization and dimension reduction | "GAPDH,CD4,CD8A,CD24,CTLA4" | No default value | NA |
 | `features.n` | number of High Variable Genes to consider | 3000 | 2000 | NA |
 | `norm.method` | name of normalization method | "LogNormalize" | "SCTransform" | "LogNormalize","SCTransform" |
-| `dimred.method` | name of dimension reduction method | "scbfa" | "pca" | "scbfa","bpca","pca","ica","mds" |
+| `dimred.method` | name of dimension reduction method | "scbfa" | "pca" | "scbfa","bpca","pca","mds" |
 | `vtr` | list of biases to regress | "nFeature_RNA,percent_mt" | No default value | percent_mt, percent_rb, nFeature_RNA, percent_st, Cyclone.Phase, and all other column name in metadata |
 | `vtr.scale` | bool to center biaises to regress (for scbfa and bpca only) | FALSE | FALSE | TRUE,FALSE |
 | `dims.max` | number max of dimensions to compute | 100 | 50 | NA |

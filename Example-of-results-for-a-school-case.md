@@ -1248,25 +1248,27 @@ For example, cluster 6 has only 2 specific marker genes, but it shares 5 marker 
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca.35_res.1.2_findmarkers_all.txt</summary>
 
 Ten first lines of file:
+genes = fmark$gene, logFC = fmark[avg_name], p_val = fmark$p_val, adj.P.Val = fmark$p_val_adj, pct.1 = fmark$pct.1, pct.2 = fmark$pct.2, tested_cluster = fmark$cluster, control_cluster = "All", min.pct = min.pct)
 
-| p_val | avg_log2FC | pct.1 | pct.2 | p_val_adj | cluster | gene |
-| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| 8.12479701874232e-74 | 0.916508905160442 | 1 | 1 | 1.37959053378245e-69 | 0 | RPL30 |
-| 1.54261075374736e-71 | 0.872106380074094 | 1 | 0.998 | 2.61935305986301e-67 | 0 | RPS14 |
-| 3.12110760111916e-70 | 0.919787852083529 | 1 | 0.998 | 5.29964070670034e-66 | 0 | RPS15A |
-| 8.26611796979938e-70 | 0.897483269401748 | 1 | 1 | 1.40358683127194e-65 | 0 | RPL32 |
-| 1.35926612570412e-69 | 1.01449364815204 | 1 | 0.997 | 2.3080338814456e-65 | 0 | RPS27 |
-| 3.95309967442229e-69 | 0.915744210277118 | 1 | 0.998 | 6.71236324716905e-65 | 0 | RPS3A |
-| 9.39445446762252e-69 | 1.29790808847987 | 0.929 | 0.274 | 1.5951783686023e-64 | 0 | LEF1 |
-| 2.64537156504439e-68 | 1.41638327606605 | 0.967 | 0.427 | 4.49184091744538e-64 | 0 | TCF7 |
-| 3.38257222845832e-66 | 0.779272397622583 | 1 | 1 | 5.74360764392222e-62 | 0 | RPL35A |
+| genes  	| log2FC             	| p_val                	| adj.P.Val            	| pct.1 	| pct.2 	| tested_cluster 	| control_cluster 	| min.pct 	|
+|--------	|-------------------	|----------------------	|----------------------	|-------	|-------	|----------------	|-----------------	|---------	|
+| RPL30  	| 0.916508905160442 	| 8.12479701874232e-74 	| 1.37959053378245e-69 	| 1     	| 1     	| 0              	| All             	| 0.75    	|
+| RPS14  	| 0.872106380074094 	| 1.54261075374736e-71 	| 2.61935305986301e-67 	| 1     	| 0.998 	| 0              	| All             	| 0.75    	|
+| RPS15A 	| 0.919787852083529 	| 3.12110760111916e-70 	| 5.29964070670034e-66 	| 1     	| 0.998 	| 0              	| All             	| 0.75    	|
+| RPL32  	| 0.897483269401748 	| 8.26611796979938e-70 	| 1.40358683127194e-65 	| 1     	| 1     	| 0              	| All             	| 0.75    	|
+| RPS27  	| 1.01449364815204  	| 1.35926612570412e-69 	| 2.3080338814456e-65  	| 1     	| 0.997 	| 0              	| All             	| 0.75    	|
+| RPS3A  	| 0.915744210277118 	| 3.95309967442229e-69 	| 6.71236324716905e-65 	| 1     	| 0.998 	| 0              	| All             	| 0.75    	|
+| LEF1   	| 1.29790808847987  	| 9.39445446762252e-69 	| 1.5951783686023e-64  	| 0.929 	| 0.274 	| 0              	| All             	| 0.75    	|
+| TCF7   	| 1.41638327606605  	| 2.64537156504439e-68 	| 4.49184091744538e-64 	| 0.967 	| 0.427 	| 0              	| All             	| 0.75    	|
+| RPL35A 	| 0.779272397622583 	| 3.38257222845832e-66 	| 5.74360764392222e-62 	| 1     	| 1     	| 0              	| All             	| 0.75    	|
+
 
 </details>
 
-This table lists all the marker genes for each cluster (comparison 1 cluster against all the others):
-* p_val_adj > 5%,
-* avg_log2FC > 0.5 (positif avg_log2FC only),
-* pct.1 or pct.2 > 0.75 (pct.x: percentage of cells in the group x expressing the tested gene (example: 0.75 corresponds to 75% of cells)).
+This table lists all the marker genes for each cluster (comparison one cluster against all the others):
+* adj.P.Val > 5%,
+* log2FC > 0.5 (positif log2FC only),
+* pct.1 or pct.2 > 0.75 (pct.x: percentage of cells in the group x expressing the tested gene (example: 0.75 corresponds to 75% of cells); min.pct: threshold used for pct.1 and pct.2).
 
 #### Heatmap
 *Provided by the Clust_Markers_Annot_GE step.*

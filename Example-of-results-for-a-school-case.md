@@ -1250,7 +1250,7 @@ For example, cluster 6 has only 2 specific marker genes, but it shares 5 marker 
 Ten first lines of file:
 genes = fmark$gene, logFC = fmark[avg_name], p_val = fmark$p_val, adj.P.Val = fmark$p_val_adj, pct.1 = fmark$pct.1, pct.2 = fmark$pct.2, tested_cluster = fmark$cluster, control_cluster = "All", min.pct = min.pct)
 
-| genes  	| log2FC             	| p_val                	| adj.P.Val            	| pct.1 	| pct.2 	| tested_cluster 	| control_cluster 	| min.pct 	|
+| genes  	| logFC             	| p_val                	| adj.P.Val            	| pct.1 	| pct.2 	| tested_cluster 	| control_cluster 	| min.pct 	|
 |--------	|-------------------	|----------------------	|----------------------	|-------	|-------	|----------------	|-----------------	|---------	|
 | RPL30  	| 0.916508905160442 	| 8.12479701874232e-74 	| 1.37959053378245e-69 	| 1     	| 1     	| 0              	| All             	| 0.75    	|
 | RPS14  	| 0.872106380074094 	| 1.54261075374736e-71 	| 2.61935305986301e-67 	| 1     	| 0.998 	| 0              	| All             	| 0.75    	|

@@ -458,8 +458,13 @@ The other graphs in this folder (technical) are not really usefull, they corresp
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/sc5p_v2_hs_PBMC_1k_5gex_GE_stat.txt</summary>
 
-| Droplet_Quality.captured_droplet | 126489 |
+| Kallisto_Bustools_alignment.Total_reads | 79556908 |
 | :-----------: | :-----------: |
+| **Kallisto_Bustools_alignment.Pseudo_aligned_reads** | **51554724** |
+| **Kallisto_Bustools_alignment.Pseudo_aligned_reads_percent** | **64,8** |
+| **Kallisto_Bustools_alignment.Pseudo_aligned_reads_to_unique_target_sequence** | **11755362** |
+| **Kallisto_Bustools_alignment.Pseudo_aligned_reads_to_unique_target_sequence_percent** | **14,8** |
+| **Droplet_Quality.captured_droplet** | **126489** |
 | **Droplet_Quality.total_number_UMI** | **6396083** | #total number of droplet
 | **Droplet_Quality.estimated_cells** | **997** |
 | **Droplet_Quality.estimated_UMI** | **5919852** |
@@ -486,6 +491,13 @@ The other graphs in this folder (technical) are not really usefull, they corresp
 </details>
 
 This file summarizes some statistics throughout the filters performed (the filters are accumulated progressively in the table).
+| <u>Alignment</u> ||
+| ----------- | ----------- |
+| Kallisto_Bustools_alignment.Total_reads | number of total detected reads |
+| Kallisto_Bustools_alignment.Pseudo_aligned_reads | number of total pseudo-aligned reads  |
+| Kallisto_Bustools_alignment.Pseudo_aligned_reads_percent | percentage of total pseudo-aligned reads |
+| Kallisto_Bustools_alignment.Pseudo_aligned_reads_to_unique_target_sequence | number of total pseudo-aligned reads to a unique location  on the reference |
+| Kallisto_Bustools_alignment.Pseudo_aligned_reads_to_unique_target_sequence_percent | percentage of total pseudo-aligned reads to a unique location on the reference |
 
 | <u>Raw data</u> ||
 | ----------- | ----------- |

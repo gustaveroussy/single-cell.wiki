@@ -101,7 +101,7 @@
 <br>
   <b>Grouped/Integrated analysis</b>
 
-  * [The datasets]()
+  * [The datasets](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#the-datasets)
   * [Preparation of the analysis]()
     * [Make the ADT reference index]()
     * [Make the Markfile]()

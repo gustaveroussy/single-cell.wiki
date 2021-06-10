@@ -173,19 +173,19 @@ Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gusta
 ### Goal:
 Merge Gene Expression and ADT expression for integrated data.
 ### How:
-same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_adt)
+Same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_adt)
 
 ## Int_Adding_TCR
 ### Goal:
 Merge Gene Expression and TCR annotation for integrated data.
 ### How:
-same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.
+Same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.
 
 ## Int_Adding_BCR
 ### Goal:
 Merge Gene Expression and BCR (Ig) annotation for integrated data.
 ### How:
-same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.
+Same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.
 
 
 ***
@@ -219,16 +219,16 @@ Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gusta
 ### Goal:
 Merge Gene Expression and ADT expression for grouped data.
 ### How:
-same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_adt)
+Same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_adt)
 
 ## Grp_Adding_TCR
 ### Goal:
 Merge Gene Expression and TCR annotation for grouped data.
 ### How:
-same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.
+Same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.
 
 ## Grp_Adding_BCR
 ### Goal:
 Merge Gene Expression and BCR (Ig) annotation for grouped data.
 ### How:
-same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.
+Same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.

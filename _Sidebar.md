@@ -13,7 +13,8 @@
 
   * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophy#pipeline-philosophy)
   * [Names of samples](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophy#names-of-samples)
-  * [Steps](https://github.com/gustaveroussy/single-cell/wiki/Steps-details)
+  * [Steps for Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details)
+
     * [Alignment_countTable_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_counttable_ge)
     * [Droplets_QC_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#droplets_qc_ge)
     * [Filtering_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#filtering_ge)
@@ -25,6 +26,8 @@
     * [Alignment_annotations_TCR_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_annotations_tcr_bcr)
     * [Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr)
     * [Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr)
+* [Steps for Grouped/Integrated analysis]()
+
 </details>
 
 <details>

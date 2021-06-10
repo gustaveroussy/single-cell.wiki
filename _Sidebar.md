@@ -102,7 +102,7 @@
   <b>Grouped/Integrated analysis</b>
 
   * [The datasets](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#the-datasets)
-  * [Preparation of the analysis]()
+  * [Preparation of the analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#preparation-of-the-analysis)
     * [Make the ADT reference index]()
     * [Make the Markfile]()
   * [Make the analysis]()

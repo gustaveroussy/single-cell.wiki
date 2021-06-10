@@ -167,3 +167,21 @@ Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gusta
 * <u>Cell types annotation</u>
 * <u>Markers genes</u>
 * <u>Plots of genes lists provided</u>
+
+## Int_Adding_ADT
+### Goal:
+Merge Gene Expression and ADT expression for integrated data.
+### How:
+same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#adding_adt)
+
+## Int_Adding_TCR
+### Goal:
+Merge Gene Expression and TCR annotation for integrated data.
+### How:
+same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#adding_tcr) but clonotypes was standardized between datasets.
+
+## Int_Adding_BCR
+### Goal:
+Merge Gene Expression and BCR (Ig) annotation for integrated data.
+### How:
+same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#adding_bcr) but clonotypes was standardized between datasets.

@@ -85,7 +85,7 @@
 </details>
 
 <details>
-   <summary><b>Complete Example of a school case</b></summary>
+   <summary><b>Complete Examples of school cases</b></summary>
 <br>
   <b>Individual analysis</b>
 

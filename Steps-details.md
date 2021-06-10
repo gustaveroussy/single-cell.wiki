@@ -1,3 +1,4 @@
+# Individual analysis
 ## Alignment_countTable_GE
 ### Goal:
 Make quality control of reads and get the count matrix from fastq files.
@@ -125,3 +126,5 @@ The annotation is merged with corresponding cell barcode of 5’ gene expression
 Merge Gene Expression and BCR (Ig) annotation.
 ### How:
 The annotation is merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on Ig chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.
+
+***

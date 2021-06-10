@@ -147,11 +147,10 @@ The datasets need to be individually normalized by the SCTranform method and the
   * [Liger](https://github.com/welch-lab/liger):  
 The integration by Liger package relies on integrative non-negative matrix factorization to identify shared and dataset-specific factors.  
 As with Seurat, the datasets need to be normalized individually (SCTransform method recommended), then Liger replaces the dimension reduction and integrates the data.  
-
-  * [Harmony]():  
+  * [Harmony](https://github.com/immunogenomics/harmony):  
 The Harmony algorithm iteratively corrects PCA embeddings by a method similar to k-means clustering, to integrate the datasets.  
 The data is merged, normalized and reduced, then the dimension reduction is corrected by Harmony.  
-  * [scbfa]():  
+  * [scbfa](https://github.com/quon-titative-biology/scBFA):  
 scbfa is a dimension reduction method already proposed in the Clust_Markers_Annot_GE step for individual sample analysis. This method can correct the batch effect thanks to its contrast matrix (the same as for correcting bias).  
 Warning: It is a simple contast matrix, so the differences between the conditions can be corrected too. However the correction by scbfa is "smooth" and does not completely correct the effect which can be useful in some cases of confusing effect.  
 The data is merged, normalized and reduced.  

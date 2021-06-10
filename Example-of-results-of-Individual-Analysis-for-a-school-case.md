@@ -145,7 +145,7 @@ kallisto index 'ADT.fa' -i 'ADT.kidx' --kmer-size=15
 | PPBP | Platelet |
 </details>
 
-# Make the analysis
+# Make the analysis:
 
 As specified in the Pipeline phylosophy (Pipeline details section of this wiki), single-cell data analysis cannot be done through a one-shot pipeline.  
 So, the rest of the explanation will be a repetition of several phases:

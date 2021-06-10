@@ -12,6 +12,7 @@ Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGen
 <img src="https://github.com/gustaveroussy/single-cell/blob/master/images/individual_analysis_pipeline.png" width="600" title="individual_analysis_pipeline" align="right" />
 
 ### Available Steps:
+<b>Individual Analysis</b>
 * Alignment_countTable_GE,
 * Alignment_countTable_ADT,
 * Alignment_annotations_TCR_BCR,
@@ -28,6 +29,12 @@ Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGen
 <br>
 <br>
 <br>
+
+<b>Integrated Analysis</b>
+* 
+
+<b>Grouped Analysis</b>
+* 
 
 ### Future Developments:
 * Integration analysis of several samples,

@@ -130,15 +130,16 @@ The annotation is merged with corresponding cell barcode of 5’ gene expression
 
 ***
 
-# Grouped/Integrated analysis
+# Integrated analysis
+The purpose of the integration is to remove the batch effect between datasets.  
 
 ## Int_Norm_DimRed_Eval_GE
 ### Goal:
-Merges data, integrates data, normalizes data if necessary, reduces dimensions if necessary, and makes plots to help to choose the number of dimension to keep and the resolution for the [Int_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_clust_markers_annot_ge) next step.
+This step merges data, integrates data, normalizes data if necessary, reduces dimensions if necessary, and makes plots to help to choose the number of dimension to keep and the resolution for the [Int_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_clust_markers_annot_ge) next step.
 ### How:
 
 * <u>Integration:</u>  
-The purpose of the integration is to remove the batch effect.  
+The integration removes the batch effect.  
 The pipeline offers 4 integration methods (presented below).  
 These methods are not equivalent: different data merge (before normalization, between normalization and dimension reduction, or after dimension reduction), some methods can replace dimension reduction (Liger and scbfa),...  
   * [Seurat](https://satijalab.org/seurat/articles/integration_introduction.html#performing-integration-on-datasets-normalized-with-sctransform-1):  
@@ -183,5 +184,51 @@ same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/sin
 ## Int_Adding_BCR
 ### Goal:
 Merge Gene Expression and BCR (Ig) annotation for integrated data.
+### How:
+same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.
+
+
+***
+
+# Grouped analysis
+The purpose of the grouped analysis is to study several datasets together without removing the batch effect. It is useful to evaluate the integration effect on the results or if the integration failed.
+
+## Grp_Norm_DimRed_Eval_GE
+### Goal:
+This step merges data, normalizes data, reduces dimensions, and makes plots to help to choose the number of dimension to keep and the resolution for the [Grp_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_clust_markers_annot_ge) next step.
+### How:
+
+* <u>Merge:</u>  
+The purpose of the integration is to remove the batch effect between datasets.  
+ 
+* <u>Normalization:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge) (LogNormalize or SCTranform).
+* <u>Dimension Reduction:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge) (pca, scbfa, bpca, mds).
+* <u>Choose the number of dimension to keep and the resolution:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge)
+
+## Grp_Clust_Markers_Annot_GE
+### Goal:
+Make the final clustering, the cell types annotation, the identification of markers genes, and plot the genes lists provided, on grouped data.
+### How:
+Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#clust_markers_annot_ge)
+* <u>Clustering</u>
+* <u>Cell types annotation</u>
+* <u>Markers genes</u>
+* <u>Plots of genes lists provided</u>
+
+## Grp_Adding_ADT
+### Goal:
+Merge Gene Expression and ADT expression for grouped data.
+### How:
+same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_adt)
+
+## Grp_Adding_TCR
+### Goal:
+Merge Gene Expression and TCR annotation for grouped data.
+### How:
+same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.
+
+## Grp_Adding_BCR
+### Goal:
+Merge Gene Expression and BCR (Ig) annotation for grouped data.
 ### How:
 same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.

@@ -9,7 +9,6 @@
 Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGenomics technology data.
 
 ---
-<img src="https://github.com/gustaveroussy/single-cell/blob/master/images/individual_analysis_pipeline.png" width="600" title="individual_analysis_pipeline" align="right" />
 
 ### Available Steps:
 <b>Individual Analysis</b>
@@ -20,10 +19,9 @@ Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGen
 * Integration of several additional "omics" (Adding_ADT, Adding_TCR, Adding_BCR),
 * Creation of a Cerebro object to help vizualisation of results (Cerebro).
 
-<br>
-<br>
-<br>
-<br>
+<p align="center">
+<img src="https://github.com/gustaveroussy/single-cell/blob/master/images/individual_analysis_pipeline.png" width="600" title="individual_analysis_pipeline">
+</p>
 
 <b>Integrated Analysis of several samples</b>
 * Integration, Normalization and dimension Reduction (Int_Norm_DimRed_Eval_GE)

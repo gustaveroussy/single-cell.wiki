@@ -154,15 +154,15 @@ The data is merged, normalized and reduced (pca method recommended), then the di
 scbfa is a dimension reduction method already proposed in the Clust_Markers_Annot_GE step for individual sample analysis. This method can correct the batch effect thanks to its contrast matrix (the same as for correcting bias).  
 Warning: It is a simple contast matrix, so the differences between the conditions can be corrected too. However the correction by scbfa is "smooth" and does not completely correct the effect which can be useful in some cases of confusing effect.  
 The data is merged, normalized and reduced.  
-* <u>Normalization:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#norm_dimred_eval_ge) (LogNormalize or SCTranform).
-* <u>Dimension Reduction:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#norm_dimred_eval_ge) (pca, scbfa, bpca, mds).
-* <u>Choose the number of dimension to keep and the resolution:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#norm_dimred_eval_ge)
+* <u>Normalization:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/norm_dimred_eval_ge) (LogNormalize or SCTranform).
+* <u>Dimension Reduction:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/norm_dimred_eval_ge) (pca, scbfa, bpca, mds).
+* <u>Choose the number of dimension to keep and the resolution:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/norm_dimred_eval_ge)
 
 ## Int_Clust_Markers_Annot_GE
 ### Goal:
 Make the final clustering, the cell types annotation, the identification of markers genes, and plot the genes lists provided, on integrated data.
 ### How:
-Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#clust_markers_annot_ge)
+Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/clust_markers_annot_ge)
 * <u>Clustering</u>
 * <u>Cell types annotation</u>
 * <u>Markers genes</u>
@@ -172,16 +172,16 @@ Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gusta
 ### Goal:
 Merge Gene Expression and ADT expression for integrated data.
 ### How:
-same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#adding_adt)
+same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/adding_adt)
 
 ## Int_Adding_TCR
 ### Goal:
 Merge Gene Expression and TCR annotation for integrated data.
 ### How:
-same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#adding_tcr) but clonotypes was standardized between datasets.
+same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/adding_tcr) but clonotypes was standardized between datasets.
 
 ## Int_Adding_BCR
 ### Goal:
 Merge Gene Expression and BCR (Ig) annotation for integrated data.
 ### How:
-same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#adding_bcr) but clonotypes was standardized between datasets.
+same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/adding_bcr) but clonotypes was standardized between datasets.

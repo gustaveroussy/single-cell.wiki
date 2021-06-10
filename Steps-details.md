@@ -72,7 +72,7 @@ The optimal space is manually evaluated as the one combination of kept dimension
 
 ## Clust_Markers_Annot_GE
 ### Goal:
-Make the final clustering, the cell types annotation, the identification of markers genes, et plot the genes lists provided.
+Make the final clustering, the cell types annotation, the identification of markers genes, and plot the genes lists provided.
 ### How:
 * <u>Clustering:</u>  
 The clustering is performed by Louvain algorithm with `keep.dims` first dimensions and `keep.res` for the resolution.
@@ -134,11 +134,11 @@ The annotation is merged with corresponding cell barcode of 5’ gene expression
 
 # Int_Norm_DimRed_Eval_GE
 ### Goal:
-Integrates data, normalizes data if necessary, reduces dimensions if necessary, and makes plots to help to choose the number of dimension to keep and the resolution for the Int_Clust_Markers_Annot_GE next step.
+Merges data, integrates data, normalizes data if necessary, reduces dimensions if necessary, and makes plots to help to choose the number of dimension to keep and the resolution for the Int_Clust_Markers_Annot_GE next step.
 ### How:
 
 * <u>Integration:</u>  
-The purpose of the integration is to merge several datasets by removing the batch effect.  
+The purpose of the integration is to remove the batch effect.  
 The pipeline offers 4 integration methods (presented below).  
 These methods are not equivalent: different data merge (before normalization, between normalization and dimension reduction, or after dimension reduction), some methods can replace dimension reduction (Liger and scbfa),...  
   * [Seurat](https://satijalab.org/seurat/articles/integration_introduction.html#performing-integration-on-datasets-normalized-with-sctransform-1):  
@@ -149,14 +149,18 @@ The integration by Liger package relies on integrative non-negative matrix facto
 As with Seurat, the datasets need to be normalized individually (SCTransform method recommended), then Liger replaces the dimension reduction and integrates the data.  
   * [Harmony](https://github.com/immunogenomics/harmony):  
 The Harmony algorithm iteratively corrects PCA embeddings by a method similar to k-means clustering, to integrate the datasets.  
-The data is merged, normalized and reduced, then the dimension reduction is corrected by Harmony.  
+The data is merged, normalized and reduced (pca method recommended), then the dimension reduction is corrected by Harmony.  
   * [scbfa](https://github.com/quon-titative-biology/scBFA):  
 scbfa is a dimension reduction method already proposed in the Clust_Markers_Annot_GE step for individual sample analysis. This method can correct the batch effect thanks to its contrast matrix (the same as for correcting bias).  
 Warning: It is a simple contast matrix, so the differences between the conditions can be corrected too. However the correction by scbfa is "smooth" and does not completely correct the effect which can be useful in some cases of confusing effect.  
 The data is merged, normalized and reduced.  
-
 * <u>Normalization:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#norm_dimred_eval_ge) (LogNormalize or SCTranform).
-
 * <u>Dimension Reduction:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#norm_dimred_eval_ge) (pca, scbfa, bpca, mds).
-
 * <u>Choose the number of dimension to keep and the resolution:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#norm_dimred_eval_ge)
+
+## Int_Clust_Markers_Annot_GE
+### Goal:
+Make the final clustering, the cell types annotation, the identification of markers genes, and plot the genes lists provided, on integrated data.
+### How:
+Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#clust_markers_annot_ge): Clustering, Cell types annotation, Markers genes, Plots of genes lists provided.
+

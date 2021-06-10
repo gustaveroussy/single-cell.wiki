@@ -132,9 +132,9 @@ The annotation is merged with corresponding cell barcode of 5’ gene expression
 
 # Grouped/Integrated analysis
 
-# Int_Norm_DimRed_Eval_GE
+## Int_Norm_DimRed_Eval_GE
 ### Goal:
-Merges data, integrates data, normalizes data if necessary, reduces dimensions if necessary, and makes plots to help to choose the number of dimension to keep and the resolution for the Int_Clust_Markers_Annot_GE next step.
+Merges data, integrates data, normalizes data if necessary, reduces dimensions if necessary, and makes plots to help to choose the number of dimension to keep and the resolution for the [Int_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_clust_markers_annot_ge) next step.
 ### How:
 
 * <u>Integration:</u>  

@@ -162,5 +162,8 @@ The data is merged, normalized and reduced.
 ### Goal:
 Make the final clustering, the cell types annotation, the identification of markers genes, and plot the genes lists provided, on integrated data.
 ### How:
-Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#clust_markers_annot_ge): Clustering, Cell types annotation, Markers genes, Plots of genes lists provided.
-
+Same as [Clust_Markers_Annot_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#clust_markers_annot_ge)
+* <u>Clustering</u>
+* <u>Cell types annotation</u>
+* <u>Markers genes</u>
+* <u>Plots of genes lists provided</u>

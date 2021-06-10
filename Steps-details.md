@@ -138,19 +138,19 @@ Integrates data, normalizes data if necessary, reduces dimensions if necessary, 
 ### How:
 
 * <u>Integration:</u>  
-The purpose of the integration is to merge several datasets by removing the batch effect.
-The pipeline offers 4 integration methods (presented below).
-These methods are not equivalent: different data merge (before normalization, between normalization and dimension reduction, or after dimension reduction), some methods can replace dimension reduction (Liger and scbfa),...
+The purpose of the integration is to merge several datasets by removing the batch effect.  
+The pipeline offers 4 integration methods (presented below).  
+These methods are not equivalent: different data merge (before normalization, between normalization and dimension reduction, or after dimension reduction), some methods can replace dimension reduction (Liger and scbfa),...  
   * [Seurat](https://satijalab.org/seurat/articles/integration_introduction.html#performing-integration-on-datasets-normalized-with-sctransform-1):  
-The integration by Seurat package allows to match (or ‘align’) shared cell populations across datasets. This method first identify cross-dataset pairs of cells that are in a matched biological state (‘anchors’), and used it to correct technical differences between datasets (i.e. batch effect correction).
-The datasets need to be individually normalized by the SCTranform method and then integrated, so the individual normalizations (performed during the individual analysis of samples: step Norm_DimRed_Eval_GE) are kept. Then the dimension reduction is applied (pca method recommended).
+The integration by Seurat package allows to match (or ‘align’) shared cell populations across datasets. This method first identify cross-dataset pairs of cells that are in a matched biological state (‘anchors’), and used it to correct technical differences between datasets (i.e. batch effect correction).  
+The datasets need to be individually normalized by the SCTranform method and then integrated, so the individual normalizations (performed during the individual analysis of samples: step Norm_DimRed_Eval_GE) are kept. Then the dimension reduction is applied (pca method recommended).  
   * [Liger](https://github.com/welch-lab/liger):  
-The integration by Liger package relies on integrative non-negative matrix factorization to identify shared and dataset-specific factors.
-As with Seurat, the datasets need to be normalized individually (SCTransform method recommended), then Liger replaces the dimension reduction and integrates the data.
+The integration by Liger package relies on integrative non-negative matrix factorization to identify shared and dataset-specific factors.  
+As with Seurat, the datasets need to be normalized individually (SCTransform method recommended), then Liger replaces the dimension reduction and integrates the data.  
 
   * [Harmony]():  
-The Harmony algorithm iteratively corrects PCA embeddings by a method similar to k-means clustering, to integrate the datasets.
-The data is merged, normalized and reduced, then the dimension reduction is corrected by Harmony.
+The Harmony algorithm iteratively corrects PCA embeddings by a method similar to k-means clustering, to integrate the datasets.  
+The data is merged, normalized and reduced, then the dimension reduction is corrected by Harmony.  
   * [scbfa]():  
 
 * <u>Normalization:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#norm_dimred_eval_ge) (LogNormalize or SCTranform).

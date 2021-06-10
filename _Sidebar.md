@@ -89,15 +89,15 @@
 <br>
   <b>Individual analysis</b>
 
-  * [The dataset](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#the-dataset)
-  * [Preparation of the analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#preparation-of-the-analysis)
-    * [Make the ADT reference index](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#make-the-adt-reference-index)
-    * [Make the Markfile](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#make-the-markfile-additional-files)
-  * [Make the analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#make-the-analysis)
-    * [Alignments and Droplets Quality](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#1--make-the-configuration-parameter-file)
-    * [Filtering and Identification of Doublets](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#2--make-the-configuration-parameter-file)
-    * [Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#3--make-the-configuration-parameter-file)
-    * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-for-a-school-case#5--make-the-configuration-parameter-file)
+  * [The dataset](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#the-dataset)
+  * [Preparation of the analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#preparation-of-the-analysis)
+    * [Make the ADT reference index](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#make-the-adt-reference-index)
+    * [Make the Markfile](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#make-the-markfile-additional-files)
+  * [Make the analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#make-the-analysis)
+    * [Alignments and Droplets Quality](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#1--make-the-configuration-parameter-file)
+    * [Filtering and Identification of Doublets](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#2--make-the-configuration-parameter-file)
+    * [Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#3--make-the-configuration-parameter-file)
+    * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#5--make-the-configuration-parameter-file)
 <br>
   <b>Grouped/Integrated analysis</b>
 

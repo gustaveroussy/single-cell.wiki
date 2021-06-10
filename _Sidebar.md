@@ -106,7 +106,8 @@
     * [Make the ADT reference index]()
     * [Make the Markfile]()
   * [Make the analysis]()
-    * [Alignments and Droplets Quality]()
+    * [Integration, Normalization, Dimension Reduction, Biases and Clustering Evaluation]()
+    * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro]()
 
 </details>
 

@@ -152,6 +152,9 @@ As with Seurat, the datasets need to be normalized individually (SCTransform met
 The Harmony algorithm iteratively corrects PCA embeddings by a method similar to k-means clustering, to integrate the datasets.  
 The data is merged, normalized and reduced, then the dimension reduction is corrected by Harmony.  
   * [scbfa]():  
+scbfa is a dimension reduction method already proposed in the Clust_Markers_Annot_GE step for individual sample analysis. This method can correct the batch effect thanks to its contrast matrix (the same as for correcting bias).  
+Warning: It is a simple contast matrix, so the differences between the conditions can be corrected too. However the correction by scbfa is "smooth" and does not completely correct the effect which can be useful in some cases of confusing effect.  
+The data is merged, normalized and reduced.  
 
 * <u>Normalization:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details/_edit#norm_dimred_eval_ge) (LogNormalize or SCTranform).
 

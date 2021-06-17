@@ -4,7 +4,7 @@ These results were generated on the Flamingo computing cluster of GR.
 
 For this example, I need of 2 datasets (at least) of single-cell RNA-seq:
 * I reuse the sc5p_v2_hs_PBMC_1k_5 sample from 10XGenomics (found here: https://support.10xgenomics.com/single-cell-vdj/datasets/4.0.0/sc5p_v2_hs_PBMC_1k) used in the [example of individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case) of this wiki.
-* I made the individual analysis for the sc5p_v2_hs_PBMC_10k_5 sample from 10XGenomics (found here: https://support.10xgenomics.com/single-cell-vdj/datasets/5.0.0/sc5p_v2_hs_PBMC_10k).
+* I made the individual analysis for the sc5p_v2_hs_PBMC_10k_5 sample from 10XGenomics (found here: https://support.10xgenomics.com/single-cell-vdj/datasets/5.0.0/sc5p_v2_hs_PBMC_10k). See the parameters file [Params_indiv.yaml](https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Params_indiv.yaml) and the launcher file [launcher_indiv.sh](https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/launcher_indiv.sh)
 
 This 2 datasets are Human PBMC sample from Healthy Donors with:
 * Gene Expression,
@@ -35,3 +35,7 @@ So, the rest of the explanation will be a repetition of several phases:
 #### Notes:
 * See [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results) for understand the arborecence.
 * The .rda files are snapshots of data at key points in the analysis.
+* **The .rda files and gene expression matrix, are not present in the results because their sizes exceed the threshold of 100 mg of github.**
+
+# Make the integrated analysis
+

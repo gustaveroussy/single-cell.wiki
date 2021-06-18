@@ -153,7 +153,7 @@ Here, we choose an intergration by `Seurat` so the individual normalization is k
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat25_ALLres.png</summary>
 
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat25_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat25_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat27_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat25_ALLres"></p>
   </details>
 
   <details>

@@ -68,7 +68,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grou
 
 The Int_Norm_DimRed_Eval_GE step corresponds to the Norm_DimRed_Eval_GE step but with an integration step beforehand.
 The results, their interpretations, and their conclusions, are similar to those described in the Norm_DimRed_Eval_GE section of the individual sample analysis.
-Thus, I would develop the analysis succinctly. For more details, please refer to the section [Normalization, Dimension Reduction, Biases and Clustering Evaluation of Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#3--make-the-configuration-parameter-file).
+Thus, I would develop the analysis succinctly. For more details, please refer to the section [Normalization, Dimension Reduction, Biases and Clustering Evaluation of Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#normalization-dimension-reduction-and-clustering).
 
 ### Integration, Normalization and Dimension Reduction
 #### Correlation graph:

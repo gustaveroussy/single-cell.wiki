@@ -1201,3 +1201,6 @@ Cluster analysis is not very interesting because we have only one cluster of B l
 
 ```
 Cerebro file can be loaded into CerebroApp R Shiny to exploit the main results.
+
+#### Notes
+* The cerebro file is not present in the results because its size exceed the threshold of 50 mg of github.

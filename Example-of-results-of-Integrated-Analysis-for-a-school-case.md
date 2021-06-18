@@ -87,10 +87,10 @@ Here, we choose an intergration by `Seurat` so the individual normalization is k
 #### UMAPs graph:
 *Provided by the Int_Norm_DimRed_Eval_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_SCT_pca/uMAPs/</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/</summary>
 
   <details>
-    <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_SCT_pca3_ALLres.png</summary>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca3_ALLres.png</summary>
 
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_SCT_pca3_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_SCT_pca3_ALLres"></p>
   </details>

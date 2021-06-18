@@ -658,22 +658,22 @@ Here, we observe that clusters 1 and 2 are very similar, so maybe they are the s
   </details>
 
   <details>
-    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln.png</summary>
 
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln"></p>
   </details>
   <details>
-    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln.png</summary>
 
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln"></p>
   </details>
   <details>
-    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln.png</summary>
 
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln"></p>
   </details>
   <details>
-    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln.png</summary>
 
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln"></p>
   </details>

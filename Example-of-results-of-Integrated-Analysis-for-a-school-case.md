@@ -1197,7 +1197,7 @@ Cluster analysis is not very interesting because we have only one cluster of B l
 ### Cerebro
 *Provided by the Cerebro step.*
 ```
-/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_SCTransform_pca_35_1.2_ADT_TCR_BCR.crb
+/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_SCTransform_pca_26_0.6_ADT_TCR_BCR.crb
 
 ```
 Cerebro file can be loaded into CerebroApp R Shiny to exploit the main results.

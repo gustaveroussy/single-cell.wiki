@@ -6,7 +6,7 @@
 We will do the integration, normalization, dimension reduction, and evaluate the biais and the clustering. Alignment, quality control and filtering have already been done in the individual sample analyzes (see [Example of results of Individual Analysis for a school case](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#make-the-analysis) for more information).
 To simplify the explanation, we will focus on an integration by `Seurat`, but other integration methods are available.
 For `Seurat` integration, individual normalization by `SCTransform` are kept.
-I advise to put the integration method in the name you give to the integrated object (here: `name.int : ["sc5p_v2_hs_PBMC_Int_Seurat"]``).
+I advise to put the integration method in the name you give to the integrated object (here: `name.int : ["sc5p_v2_hs_PBMC_Int_Seurat"]`).
 
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Params_int.yaml</summary>

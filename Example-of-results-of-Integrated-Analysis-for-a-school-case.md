@@ -76,7 +76,7 @@ Thus, I would develop the analysis succinctly. For more details, please refer to
 <details>
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/sc5p_v2_hs_PBMC_Int_Seurat_SCT_pca_dims.bias.cor.png</summary>
 
-   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/sc5p_v2_hs_PBMC_Int_Seurat_SCT_pca_dims.bias.cor.png" title="sc5p_v2_hs_PBMC_Int_Seurat_SCT_pca_dims.bias.cor"></p>
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/sc5p_v2_hs_PBMC_Int_Seurat_SCT_pca_dims.bias.cor.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_dims.bias.cor"></p>
 </details>
 
 This graph represent the correlation between potential biases and each dimension, after nomalization and dimension reduction.

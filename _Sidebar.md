@@ -105,7 +105,7 @@
   * [Preparation of the analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#preparation-of-the-analysis)
     * [Make the ADT reference index](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#make-the-adt-reference-index)
     * [Make the Markfile](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#make-the-markfile-additional-files)
-  * [General information](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#general-information)
+  * [General information](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-or-Grouped-Analysis-for-a-school-case#general-information)
   * [Make the integrated analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#make-the-integrated-analysis)
     * [Integration, Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#1--make-the-configuration-parameter-file)
     * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#2--make-the-configuration-parameter-file)

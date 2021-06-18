@@ -106,7 +106,7 @@
     * [Make the ADT reference index](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#make-the-adt-reference-index)
     * [Make the Markfile](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#make-the-markfile-additional-files)
   * [General information](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#general-information)
-  * [Make the integrated analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#make-the-integrated-analysis)
+  * [Make the integrated analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#make-the-integrated-analysis#make-the-integrated-analysis)
     * [Integration, Normalization, Dimension Reduction, Biases and Clustering Evaluation]()
     * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro]()
   * [Make the grouped analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#make-the-grouped-analysis)

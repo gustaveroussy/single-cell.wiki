@@ -596,7 +596,7 @@ As in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki
 
 The heatmap represents the expression of the 10 best marker genes in logFC for each cluster for all cells group by cluster. The expressions were normalized between the genes in order to allow a visual comparison between these genes. See [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#heatmap) for more details.
 
-Here, we observe that clusters 1 and 2 are very similar, so maybe they are the same cell type, possibly in different activation states. The other clusters seem to be different from each other.
+Here, we observe that clusters 1 and 2 are very similar, so maybe they are the same cell type, possibly in different activation states. Same thing for clusters 0 and 3. The other clusters seem to be different from each other.
 
 #### Violinplot
 *Provided by the Int_Clust_Markers_Annot_GE step.*

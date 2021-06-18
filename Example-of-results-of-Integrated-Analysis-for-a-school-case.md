@@ -700,15 +700,15 @@ This is a representation of all genes from the Markfile. It can help to annotate
 *Provided by the Int_Clust_Markers_Annot_GE step.*
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_clust.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_clust.png" title="sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_clust"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_cells.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_cells.png" title="sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_cells"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png"></p>
 </details>
 
 The automatic annotation is done with clusterifyR and singleR as in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#annotations) step.

@@ -29,7 +29,7 @@ I reuse the ADT reference index from the individual analysis of samples.
 I reuse the Markfile from the individual analysis of samples.
 (see [Make the Markfile](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#make-the-markfile-additional-files))
 
-# Make the analysis
+# General information
 
 As the individual analysis and specified in the [Pipeline phylosophy](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophy#pipeline-philosophy), single-cell data analysis cannot be done through a one-shot pipeline.
 So, the rest of the explanation will be a repetition of several phases:

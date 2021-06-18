@@ -447,6 +447,7 @@ Therefore:
 So if we were to get the cell subtypes we would have to redo the analysis up to 100 dimensions (edit: I have tested up to 100 dimensions but the cell subtypes are still not visible, so the second guess should be correct and it will be difficult for us to get them).
 
 
+
 ## 2- Make the Configuration Parameter file:
 
 We will do the clustering, find the marker genes, make the annotation, add ADT, add TCR, add BCR and convert main results into a cerebro object.
@@ -456,7 +457,6 @@ We keep the same Configuration Parameter file, but we add Int_Clust_Markers_Anno
    <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Params.yaml</summary>
 
 ```yaml
-# Yaml file for single-cell pipeline
 Steps: ["Int_Norm_DimRed_Eval_GE","Int_Clust_Markers_Annot_GE","Int_Adding_ADT","Int_Adding_TCR","Int_Adding_BCR","Cerebro"]
 
 Int_Norm_DimRed_Eval_GE :
@@ -469,19 +469,288 @@ Int_Norm_DimRed_Eval_GE :
   integration.method : "Seurat"
 
 Int_Clust_Markers_Annot_GE:
+  markfile : "/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_individual_analysis_example_of_wiki/markfile.xlsx"
   keep.dims : 29
   keep.res : 0.6
 
-Int_Adding_ADT:
-  samples.name.adt: ["sc5p_v2_hs_PBMC_1k_5fb,sc5p_v2_hs_PBMC_10k_5fb"]
-  input.dirs.adt: ["/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5fb_ADT/KALLISTOBUS/,/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_10k_5fb_ADT/KALLISTOBUS/"]
-  gene.names: "CD3G,CD19,PTPRC,CD4,CD8A,CD14,FCGR3A,NCAM1,IL2RA,PTPRC,PDCD1,TIGIT,IGHG1,IGHG2,IGHG2,IL7R,FUT4,CCR7,HLA-DRA"
+  Int_Adding_ADT:
+    samples.name.adt: ["sc5p_v2_hs_PBMC_1k_5fb,sc5p_v2_hs_PBMC_10k_5fb"]
+    input.dirs.adt: ["/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5fb_ADT/KALLISTOBUS/,/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_10k_5fb_ADT/KALLISTOBUS/"]
+    gene.names: "CD3G,CD19,PTPRC,CD4,CD8A,CD14,FCGR3A,NCAM1,IL2RA,PTPRC,PDCD1,TIGIT,IGHG1,IGHG2,IGHG2,IL7R,FUT4,CCR7,HLA-DRA"
 
-Int_Adding_TCR:
-  vdj.input.files.tcr: ["/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_t_TCR/sc5p_v2_hs_PBMC_1k_t_TCR_CellRanger/outs/filtered_contig_annotations.csv,/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_10k_t_TCR/sc5p_v2_hs_PBMC_10k_t_TCR_CellRanger/outs/filtered_contig_annotations.csv"]
+  Int_Adding_TCR:
+    vdj.input.files.tcr: ["/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_t_TCR/sc5p_v2_hs_PBMC_1k_t_TCR_CellRanger/outs/filtered_contig_annotations.csv,/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_10k_t_TCR/sc5p_v2_hs_PBMC_10k_t_TCR_CellRanger/outs/filtered_contig_annotations.csv"]
 
-Int_Adding_BCR:
-  vdj.input.files.bcr: ["/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_b_BCR/sc5p_v2_hs_PBMC_1k_b_BCR_CellRanger/outs/filtered_contig_annotations.csv,/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_10k_b_BCR/sc5p_v2_hs_PBMC_10k_b_BCR_CellRanger/outs/filtered_contig_annotations.csv"]
-
+  Int_Adding_BCR:
+    vdj.input.files.bcr: ["/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_b_BCR/sc5p_v2_hs_PBMC_1k_b_BCR_CellRanger/outs/filtered_contig_annotations.csv,/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_10k_b_BCR/sc5p_v2_hs_PBMC_10k_b_BCR_CellRanger/outs/filtered_contig_annotations.csv"]
+    
 ```
 </details>
+
+## 2- Launch of the analysis:
+
+No change in /mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/launcher_int.sh script.
+
+```bash
+sbatch /mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/launcher_int.sh
+```
+
+## 2- Interpretation of results:
+
+### Clustering:
+#### final umap with clusters:
+*Provided by the Int_Clust_Markers_Annot_GE step.*
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png"></p>
+</details>
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png"></p>
+</details>
+
+These graphs correspond to the 2D and 3D umaps of the data with the assignment of cells to their cluster. It corresponds to the umap chosen in the previous step.
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png"></p>
+</details>
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png"></p>
+</details>
+
+These graphs correspond to the umap of the data with the assignment of cells to their sample (concatenated view, and splited view).
+
+We observe that the cells of the 2 samples are present in all the clusters.
+
+#### final umap with biases:
+*Provided by the Int_Clust_Markers_Annot_GE step.*
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/technical/sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/technical/sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs"></p>
+</details>
+
+This group of graphs corresponds to the plotting of biases on the umap. The goal of these graphs is to check the correction or not of biases. The cells should not be separated according to biases, but according to the biological processes of interest of the cells.
+
+The interpretation is similar to that of the [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#final-umap-with-biases) step.
+Here, there does not seem to be any influence of mitochondrial RNAs, nor of the cell cycle. We can observe a potential effect of the RNAs which code for ribosomal proteins, but we can't correct this effect with this integration method (remember: the correction of this bias depends on the studied biological process). Also, we can observe a cell of cluster 12 which appears to be highly stressed.
+
+### Marker genes of clusters
+#### Upsetplot
+*Provided by the Clust_Markers_Annot_GE step.*
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all"></p>
+</details>
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10"></p>
+</details>
+
+As in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#upsetplot) step, here you can see the number of marker genes specific to a cluster and the number of marker genes shared between several clusters (the first graph matches all the results and the second graphs matches the 10 marker genes with the highest logFC for each cluster).
+
+#### Table file
+*Provided by the Int_Clust_Markers_Annot_GE step.*
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_SCT_pca.29_res.0.6_findmarkers_all.txt</summary>
+
+Ten first lines of file:
+
+| genes    	| avg_log2FC        	| p_val 	| adj.P.Val 	| pct.1 	| pct.2 	| tested_cluster 	| control_cluster 	| min.pct 	|
+|----------	|-------------------	|-------	|-----------	|-------	|-------	|----------------	|-----------------	|---------	|
+| TCF7     	| 1,42188905020327  	| 0     	| 0         	| 0,927 	| 0,296 	| 0              	| All             	| 0,75    	|
+| LEF1     	| 1,34740785673772  	| 0     	| 0         	| 0,929 	| 0,284 	| 0              	| All             	| 0,75    	|
+| CCR7     	| 1,1858928614791   	| 0     	| 0         	| 0,906 	| 0,319 	| 0              	| All             	| 0,75    	|
+| CD3E     	| 1,09447592276799  	| 0     	| 0         	| 0,975 	| 0,373 	| 0              	| All             	| 0,75    	|
+| SARAF    	| 1,03829981137466  	| 0     	| 0         	| 0,942 	| 0,416 	| 0              	| All             	| 0,75    	|
+| C12orf57 	| 1,00574585223127  	| 0     	| 0         	| 0,841 	| 0,347 	| 0              	| All             	| 0,75    	|
+| NOSIP    	| 0,90714742977204  	| 0     	| 0         	| 0,757 	| 0,297 	| 0              	| All             	| 0,75    	|
+| RPS27    	| 0,895377263962504 	| 0     	| 0         	| 0,978 	| 0,485 	| 0              	| All             	| 0,75    	|
+| RPS3A    	| 0,880317796206515 	| 0     	| 0         	| 0,973 	| 0,429 	| 0              	| All             	| 0,75    	|
+
+</details>
+
+As in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#table-file) step, this table lists all the marker genes for each cluster (comparison one cluster against all the others):
+* adj.P.Val > 5%,
+* log2FC > 0.5 (positif log2FC only),
+* pct.1 or pct.2 > 0.75 (pct.x: percentage of cells in the group x expressing the tested gene (example: 0.75 corresponds to 75% of cells); min.pct: threshold used for pct.1 and pct.2).
+
+#### Heatmap
+*Provided by the Int_Clust_Markers_Annot_GE step.*
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap"></p>
+</details>
+
+The heatmap represents the expression of the 10 best marker genes in logFC for each cluster for all cells group by cluster. The expressions were normalized between the genes in order to allow a visual comparison between these genes. See [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#heatmap) for more details.
+
+Here, we observe that clusters 1 and 2 are very similar, so maybe they are the same cell type, possibly in different activation states. The other clusters seem to be different from each other.
+
+#### Violinplot
+*Provided by the Int_Clust_Markers_Annot_GE step.*
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/</summary>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster0_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster0_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster0_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster1_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster1_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster1_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster2_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster2_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster2_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster3_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster3_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster3_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster4_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster4_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster4_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster5_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster5_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster5_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster6_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster6_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster6_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster7_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster7_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster7_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln"></p>
+  </details>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln"></p>
+  </details>
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln"></p>
+  </details>
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln"></p>
+  </details>
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln"></p>
+  </details>
+
+</details>
+
+
+The violinplot represents the expression of the 10 best marker genes in logFC for each cluster by cell for all clusters. The expression of the marker gene of each cell is plotted by cluster. This allows to verify that a marker gene is quite specific for a cluster and is not shared by other clusters.
+
+For example, the TCF7 gene is a marker gene of cluster 0 but it's also highly expressed in clusters 3,4,6 and 10. So it isn't specific of this cluster. The S100AB gene(as a lot of other genes) is a marker gene of clusters 1 and 2, which confirms the similarity of these clusters. The CD8B gene is a marker gene of cluster 4 and it's lowly expressed by other clusters, so it is very specific of this cluster.
+
+
+### Markers plot from the Markfile:
+*Provided by the Int_Clust_Markers_Annot_GE step.*
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/markers/sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/markers/sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs"></p>
+</details>
+
+This is a representation of all genes from the Markfile. It can help to annotate cell types.
+
+### Annotations
+*Provided by the Int_Clust_Markers_Annot_GE step.*
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_clust.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_clust.png" title="sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_clust"></p>
+</details>
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_cells.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/clustifyr/sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_cells.png" title="sc5p_v2_hs_PBMC_Int_Seurat_SCT_uMAP_CFR_hema_microarray_matrix_cells"></p>
+</details>
+
+The automatic annotation is done with clusterifyR and singleR as in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#annotations) step.
+
+Here, I present you 2 examples (one realized on the clusters, the other realized on each cell).
+Warning: the references provided with the tools are not necessarily very relevant (from microarray or bulk RNA-seq) but they are the best available at the moment. So, the results should be interpreted with caution.
+
+<u>Note:</u>
+**It is better to group the information to annotate the cells: the automatic annotation, the marker genes and the Markfile genes.**
+
+By cross-checking the results with the Markfile we can conclude that:
+* cluster 0 corresponds to Lymphocytes T CD4+,
+* cluster 1 corresponds to Monocytes,
+* cluster 2 corresponds to Monocytes,
+* cluster 3 corresponds to Lymphocytes T CD4+,
+* cluster 4 corresponds to Lymphocytes T CD8+,
+* cluster 5 corresponds to Lymphocytes B,
+* cluster 6 corresponds to Lymphocytes T CD8+,
+* cluster 7 corresponds to NK cells,
+* cluster 8 corresponds to Dendritic cells,
+* cluster 9 corresponds to Monocytes,
+* cluster 10 corresponds to ?
+* cluster 11 corresponds to Dendritic cells,
+* cluster 12 corresponds to Erythroid cells or Platelet cells?
+
+### ADT
+#### Comparison gene expression and protein level plot
+*Provided by the Int_Adding_ADT step.*
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/ADT_results/ADT_dimplot.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/ADT_results/ADT_dimplot.png" title="ADT_dimplot"></p>
+</details>
+
+This plot shows the normalized expression of the genes (left) with the normalized expression of the corresponding proteins (right).
+Often protein expression is very strong with background noise due to non-specific hybridization of the antibodies. To solve this problem we can modify the cutoff of the legend by quantiles.
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/ADT_results/ADT_dimplot_legend_cutoff.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/ADT_results/ADT_dimplot_legend_cutoff.png" title="ADT_dimplot_legend_cutoff"></p>
+</details>
+
+This plot shows exactly the same things, but with a legend cutoff (default parameters).

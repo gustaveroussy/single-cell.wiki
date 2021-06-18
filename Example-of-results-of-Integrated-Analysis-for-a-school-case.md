@@ -726,13 +726,13 @@ By cross-checking the results with the Markfile we can conclude that:
 * cluster 3 corresponds to Lymphocytes T CD4+,
 * cluster 4 corresponds to Lymphocytes T CD8+,
 * cluster 5 corresponds to Lymphocytes B,
-* cluster 6 corresponds to Lymphocytes T CD8+,
+* cluster 6 corresponds to Lymphocytes T (CD8+?, Naïve?)
 * cluster 7 corresponds to NK cells,
 * cluster 8 corresponds to Dendritic cells,
 * cluster 9 corresponds to Monocytes,
 * cluster 10 corresponds to ?
 * cluster 11 corresponds to Dendritic cells,
-* cluster 12 corresponds to Erythroid cells or Platelet cells?
+* cluster 12 corresponds to Erythroid cells? Platelet cells?
 
 ### ADT
 #### Comparison gene expression and protein level plot

@@ -454,7 +454,7 @@ We will do the clustering, find the marker genes, make the annotation, add ADT, 
 We keep the same Configuration Parameter file, but we add Int_Clust_Markers_Annot_GE, Int_Adding_ADT, Int_Adding_TCR, Int_Adding_BCR and Cerebro steps. Some parameters (as `name.int` and `input.rda.int`) will be determined automatically thanks to the Int_Norm_DimRed_Eval_GE step.
 
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Params.yaml</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Params_int.yaml</summary>
 
 ```yaml
 Steps: ["Int_Norm_DimRed_Eval_GE","Int_Clust_Markers_Annot_GE","Int_Adding_ADT","Int_Adding_TCR","Int_Adding_BCR","Cerebro"]

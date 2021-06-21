@@ -83,3 +83,15 @@ This graph represent the correlation between potential biases and each dimension
 Here, we choose an intergration by `Seurat` so the individual normalization is kept and we can't correct biases (we will be able to estimate the impact of the biases on the final umap results).
 
 
+### Dimensions and Clustering
+#### UMAPs graph:
+*Provided by the Grp_Norm_DimRed_Eval_GE step.*
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/clustree_SCT_pca/uMAPs/</summary>
+
+  <details>
+    <summary>sc5p_v2_hs_PBMC_Grp_keep_uMAPs_SCT_pca3_ALLres.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/clustree_SCT_pca/uMAPs/sc5p_v2_hs_PBMC_Grp_keep_uMAPs_SCT_pca3_ALLres.png" title="sc5p_v2_hs_PBMC_Grp_keep_uMAPs_SCT_pca3_ALLres"></p>
+  </details>
+

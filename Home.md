@@ -37,6 +37,8 @@ Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGen
 
 ### Future Developments:
 * Improve cell annotation,
+* Update to CellRanger 6.0.0,
+* Analysis of scATAC-seq,
 * ...
 
 <br>

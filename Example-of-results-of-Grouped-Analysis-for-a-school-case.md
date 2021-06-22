@@ -711,7 +711,7 @@ The automatic annotation is done with clusterifyR and singleR as in [Clust_Marke
 Here, I present you 2 examples (one realized on the clusters, the other realized on each cell). These are the same examples as for the integrated analysis.
 Warning: the references provided with the tools are not necessarily very relevant (from microarray or bulk RNA-seq) but they are the best available at the moment. So, the results should be interpreted with caution.
 
-<u>Note:</u>
+<u>Note:</u>  
 **It is better to group the information to annotate the cells: the automatic annotation, the marker genes and the Markfile genes.**
 
 By cross-checking the results with the Markfile we can conclude that:

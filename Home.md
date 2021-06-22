@@ -30,7 +30,7 @@ Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGen
 * Creation of a Cerebro object to help vizualisation of results (Cerebro).
 
 <b>Grouped Analysis (no integration) of several samples</b>
-* Merging, Normalization and dimension Reduction (Grp_Norm_DimRed_Eval_GE)
+* Merger, Normalization and dimension Reduction (Grp_Norm_DimRed_Eval_GE)
 * Clustering, Identification of Marker Genes and Annotation of clusters (Grp_Clust_Markers_Annot_GE),
 * Integration of several additional "omics" (Grp_Adding_ADT, Grp_Adding_TCR, Grp_Adding_BCR),
 * Creation of a Cerebro object to help vizualisation of results (Cerebro). 

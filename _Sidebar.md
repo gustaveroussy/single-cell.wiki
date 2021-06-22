@@ -112,7 +112,7 @@
     * [Integration, Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#1--make-the-configuration-parameter-file)
     * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#2--make-the-configuration-parameter-file)
   * [Make the grouped analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Grouped-Analysis-for-a-school-case)
-    * [Merge, Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Grouped-Analysis-for-a-school-case#1--make-the-configuration-parameter-file)
+    * [Merger, Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Grouped-Analysis-for-a-school-case#1--make-the-configuration-parameter-file)
     * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Grouped-Analysis-for-a-school-case#2--make-the-configuration-parameter-file)
 
 

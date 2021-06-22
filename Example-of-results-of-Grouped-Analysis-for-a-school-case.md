@@ -731,21 +731,21 @@ By cross-checking the results with the Markfile we can conclude that:
 
 So, if we compare to the integrated analysis:
 
-| grouped | integrated |
-| ---------	| ---------	|
-| cluster 0 | clusters 1 and 2 |
-| cluster 1 | cluster 0 |
-| cluster 2 | cluster 3 |
-| cluster 3 | cluster 4 |
-| cluster 4 | cluster 5 |
-| cluster 5 | cluster 6 |
-| cluster 6 | cluster 7 |
-| cluster 7 | cluster 6 ? |
-| cluster 8 | cluster 9 |
-| cluster 9 | cluster 8 |
-| cluster 10 | cluster 10 |
-| cluster 11 | cluster 11 |
-| cluster 12 | cluster 12 |
+| grouped | | integrated |
+| --------- | ---------	| --------- |
+| cluster 0 | <=> | clusters 1 and 2 |
+| cluster 1 | <=> | cluster 0 |
+| cluster 2 | <=> | cluster 3 |
+| cluster 3 | <=> | cluster 4 |
+| cluster 4 | <=> | cluster 5 |
+| cluster 5 | <=> | cluster 6 |
+| cluster 6 | <=> | cluster 7 |
+| cluster 7 | <=> | cluster 6 ? |
+| cluster 8 | <=> | cluster 9 |
+| cluster 9 | <=> | cluster 8 |
+| cluster 10 | <=> | cluster 10 |
+| cluster 11 | <=> | cluster 11 |
+| cluster 12 | <=> | cluster 12 |
 
 
 ### ADT
@@ -781,8 +781,8 @@ There are several ways to define a clonotype:
 
 #### Global analysis
 
-Note:
-  * **All the TCR and BCR results, are the same between integrated and grouped analysis; only umap and the analysis by clusters are differents.**
+<u>Note:</u>  
+**All the TCR and BCR results, are the same between integrated and grouped analysis; only umap and the analysis by clusters are differents.**
   
 ##### Unique Contigs Quantification
 <details>

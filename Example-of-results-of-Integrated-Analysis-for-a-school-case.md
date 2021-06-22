@@ -730,7 +730,7 @@ By cross-checking the results with the Markfile we can conclude that:
 * cluster 7 corresponds to NK cells,
 * cluster 8 corresponds to Dendritic cells,
 * cluster 9 corresponds to Monocytes,
-* cluster 10 corresponds to ?
+* cluster 10 corresponds to Lymphocytes T CD4+?
 * cluster 11 corresponds to Dendritic cells,
 * cluster 12 corresponds to Erythroid cells? Platelet cells?
 

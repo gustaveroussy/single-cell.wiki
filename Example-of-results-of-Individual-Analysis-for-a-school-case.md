@@ -1404,7 +1404,8 @@ Warning: the references provided with the tools are not necessarily very relevan
 <u>Note:</u>  
 **It is better to group the information to annotate the cells: the automatic annotation, the marker genes and the Markfile genes.**
 
-Here, I present you 2 examples (one realized on the clusters, the other realized on each cell).
+Here, I present you 2 examples (one realized on the clusters, the other realized on each cell). 
+
 By cross-checking the results with the Markfile we can conclude that:
 * cluster 0 corresponds to CD4 T Lymphocytes (Naive?),
 * cluster 1 corresponds to Monocytes,

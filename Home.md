@@ -12,7 +12,7 @@ Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGen
 
 ### Available Steps:
 <b>Individual Analysis</b>
-* Alignment (Alignment_countTable_GE, Alignment_countTable_ADT, Alignment_annotations_TCR_BCR),
+* Alignments (Alignment_countTable_GE, Alignment_countTable_ADT, Alignment_annotations_TCR_BCR),
 * QC of Droplets and filetring (Droplets_QC_GE, Filtering_GE),
 * Normalization and dimension Reduction (Norm_DimRed_Eval_GE),
 * Clustering, Identification of Marker Genes and Annotation of clusters (Clust_Markers_Annot_GE),

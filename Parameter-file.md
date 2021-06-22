@@ -204,7 +204,6 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 ## Example of main parameters file:
 
 ```
-# Yaml file for single-cell pipeline
 steps: ["Alignment_countTable_GE"]
 
 Alignment_countTable_GE:
@@ -217,6 +216,6 @@ Alignment_countTable_GE:
   reference.txt: 'Ensembl reference transcriptome v99 corresponding to the homo sapiens GRCH38 build'
 ```
 
-* [Example of minimal parameter file](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_min.yaml)
-* [Empty maximal parameter file](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_max.yaml)
+* [Example of minimal parameter file for individual analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_min.yaml)
+* [Empty maximal parameter file for individual analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_max.yaml)
 

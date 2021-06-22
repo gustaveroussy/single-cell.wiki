@@ -87,7 +87,7 @@
 <details>
    <summary><b>Complete Examples of school cases</b></summary>
 <br>
-  <b>Individual analysis : </b>
+  <b>Individual analysis : </b><br>
   <b>1 sample (scRNA-seq + ADT + TCR + BCR)</b>
 
   * [The dataset](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#the-dataset)
@@ -100,7 +100,7 @@
     * [Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#3--make-the-configuration-parameter-file)
     * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#5--make-the-configuration-parameter-file)
 <br>
-  <b>Grouped/Integrated analysis : </b>
+  <b>Grouped/Integrated analysis : </b><br> 
   <b>2 samples (scRNA-seq + ADT + TCR + BCR)</b>
 
   * [The datasets](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Integrated-Analysis-for-a-school-case#the-datasets)

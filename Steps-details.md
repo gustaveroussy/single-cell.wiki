@@ -160,6 +160,10 @@ The data is merged, normalized and reduced.
 
 </div>
 
+<p align="center">
+<img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_integration_pipeline.png" width="1000" title="wiki_integration_pipeline" />
+</p>
+
 * <u>Normalization:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge) (LogNormalize or SCTranform).
 * <u>Dimension Reduction:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge) (pca, scbfa, bpca, mds).
 * <u>Choose the number of dimension to keep and the resolution:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge)

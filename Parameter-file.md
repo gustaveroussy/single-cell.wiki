@@ -339,13 +339,21 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 ## Notes:
 
 * If there is not default value, the parameter is obligatory.
-* sctech is a common parameter for GE and ADT
+* `sctech` is a common parameter for GE and ADT
 * `str.genes.file` parameter of `Droplets_QC_GE` step corresponds to a list of mecanic stress genes from the thesis of Léo Machado entitled « From skeletal muscle stem cells to tissue atlases: new tools to investigate and circumvent dissociation-induced stress », 2019.
+* If you use `SCTransform` and `scbfa` the `vtr` will be used in both methods (reminder: `scbfa` uses non-normalized uncorrected counts).
 * The dimension and resolution parameters depend on sample complexity and number of cells.
 * The index for adt alignment must be specific of antibodies used. It can be made thanks to kb-python tool usable by conda.
-* The list of genes name in `gene.names` parameter, of `Adding_ADT` step, must be in the same ordre than proteins name in the index, to keep the correspondance.
+* The list of genes name in `gene.names` parameter, of `Adding_ADT` step, must be in the same ordre than proteins name in the index, to keep the correspondance. Same for `Int_Adding_ADT` and `Grp_Adding_ADT` steps.
 * The `Droplets_QC_GE`, `Filtering_GE`, `Norm_DimRed_Eval_GE`, `Clust_Markers_Annot_GE`, `Adding_ADT`, `Adding_TCR`, `Adding_BCR` and `Cerebro` steps are proceded in this order. The input/output parameters are automatically detemined thanks to the step before. For exemple, if there is no `Adding_ADT` step, parameters of `Adding_TCR` step will be determined thanks to the `Clust_Markers_Annot_GE` step; if there are no `Adding_ADT`, `Adding_TCR` and `Adding_BCR` steps, parameters of `Cerebro` step will be determined thanks to the `Clust_Markers_Annot_GE` step. Same thing for `Int_Norm_DimRed_Eval_GE`, `Int_Clust_Markers_Annot_GE`, `Int_Adding_ADT`, `Int_Adding_TCR`, `Int_Adding_BCR` and `Cerebro`, and for  `Grp_Norm_DimRed_Eval_GE`, `Grp_Clust_Markers_Annot_GE`, `Grp_Adding_ADT`, `Grp_Adding_TCR`, `Grp_Adding_BCR` and `Cerebro`.
-* You can comment some parameters in your file with '#' if you want to save it but not to use it.
+* You can comment some parameters in your file with `#` if you want to save it but not to use it.
+* For integration by `Seurat` or for integration by `Liger` or for grouped analysis with `keep.norm` set to `TRUE`, `norm.method` must be set to `NULL` because in these 3 cases the individual normalizations are kept. If you set a value other than `NULL`, the script will automatically correct by `NULL`.
+* For integration by `Seurat`, `batch.vtr` must be set to `NULL` because this option allows to specify the batch effect(s) to correct for integrations by `Liger`, `scbfa` or `Harmony`. If you set a value other than `NULL`, the script will automatically correct by `NULL`.
+* For integration by `Harmony`, common normalization by `SCTransform` and dimension reduction by `pca` are advised by the authors of the method, but you can test other normalization and dimension reduction methods if you wish.
+* For integration by `Liger`, the dimension reduction parameter must be set to `Liger`, otherwise it will be automatically corrected in `Liger`. Likewise for `scbfa`.
+* The list of sample names and files in `Adding_ADT`,`Adding_TCR`,`Adding_BCR` step, must be in the same ordre than sample in GE steps, to keep the correspondance. Same for `Int_Adding_TCR`,`Int_Adding_BCR`,`Grp_Adding_TCR`,`Grp_Adding_BCR` steps, and the order of samples _GE.
+* The seurat objects used as input for interated/grouped analysis can be those generated at the end of the `Norm_DimRed_Eval_GE` step for an integration by `Seurat` or for integration by `Liger` or for grouped analysis with `keep.norm` set to `TRUE`; and even those generated at the end of the `Filtering_GE` step for other cases (not need to keep normalization).
+* It is possible to make a single parameter file which combines an integrated analysis and a grouped analysis. The `Cerebro` step will automatically identify the output seurat (.rda) objects to use for both cases.
 
 ## Example of main parameters file:
 
@@ -362,20 +370,12 @@ Alignment_countTable_GE:
   reference.txt: 'Ensembl reference transcriptome v99 corresponding to the homo sapiens GRCH38 build'
 ```
 
-* [Example of minimal parameter file for individual analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_min.yaml)
-* [Empty maximal parameter file for individual analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_max.yaml)
+* [Example of minimal parameter file for individual analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_min_individual_analysis.yaml)
+* [Example of maximal parameter file for individual analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_max_individual_analysis.yaml)
 
+* [Example of minimal parameter file for integrated analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_min_integrated_analysis.yaml)
+* [Example of maximal parameter file for integrated analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_max_integrated_analysis.yaml)
 
-#################################################################################################################
-######################################## TO DO: Example max and min for Integration analysis ####################
-#################################################################################################################
+* [Example of minimal parameter file for grouped analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_min_grouped_analysis.yaml)
+* [Example of maximal parameter file for grouped analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_max_grouped_analysis.yaml)
 
-
-#################################################################################################################
-######################################## TO DO: Example max and min for Grouped analysis ########################
-#################################################################################################################
-
-#################################################################################################################
-######################################## TO DO: Example for Grouped and Integrated analysis can be done together
-######################################## Cerebro va fonctionner pour les 2 analysis (A TESTER!!)
-#################################################################################################################

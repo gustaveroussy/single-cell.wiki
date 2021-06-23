@@ -36,7 +36,7 @@
     * [Int_Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_adt)
     * [Int_Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_tcr)
     * [Int_Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_bcr)
-  * [Steps for the Visualization of results](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#visualization)
+  * [Steps for results Visualization](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#visualization)
     * [Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#cerebro)
 </details>
 

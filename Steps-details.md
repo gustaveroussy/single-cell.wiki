@@ -188,13 +188,15 @@ Same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/sin
 ### Goal:
 Merge Gene Expression and TCR annotation for integrated data.
 ### How:
-Same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.
+Same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.  
+For example, the names of the clonotypes are in common between the samples: the clonotype1 from sample1 is the same as clonotype1 from sample2 (same name). **This is not the case between samples analyzed individually, they are not comparable.**
 
 ## Int_Adding_BCR
 ### Goal:
 Merge Gene Expression and BCR (Ig) annotation for integrated data.
 ### How:
 Same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.
+As TCR, clonotypes are comparable.
 
 
 ***
@@ -234,13 +236,15 @@ Same as [Adding_ADT in individual analysis](https://github.com/gustaveroussy/sin
 ### Goal:
 Merge Gene Expression and TCR annotation for grouped data.
 ### How:
-Same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.
+Same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr) but clonotypes was standardized between datasets.  
+As integration analysis, TCR clonotypes are comparable.
 
 ## Grp_Adding_BCR
 ### Goal:
 Merge Gene Expression and BCR (Ig) annotation for grouped data.
 ### How:
-Same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.
+Same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.  
+As integration analysis, BCR clonotypes are comparable.
 
 
 ***

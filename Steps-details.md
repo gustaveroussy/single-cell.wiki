@@ -193,7 +193,7 @@ This step merges data, normalizes data, reduces dimensions, and makes plots to h
 ### How:
 
 * <u>Merge:</u>  
-The purpose of the integration is to remove the batch effect between datasets.  
+The purpose of this step is to merge datasets (counts and metadata).  
  
 * <u>Normalization:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge) (LogNormalize or SCTranform).
 * <u>Dimension Reduction:</u> same as [Norm_DimRed_Eval_GE in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge) (pca, scbfa, bpca, mds).

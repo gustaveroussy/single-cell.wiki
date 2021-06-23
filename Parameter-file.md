@@ -189,6 +189,111 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
 | `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
 
+
+
+#################################################################################################################
+######################################## TO DO: Integration analysis#############################################
+#################################################################################################################
+### Int_Norm_DimRed_Eval_GE:
+
+| Name | Description | Example | Default value | Possible values |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| `name.int` | list of samples integration names | ["samples1_and_2_int_Seurat", "sample1_and_3_int_Seurat"] | No default value | NA |
+| `input.list.rda` | absolute path to the files.rda containing the seurat R objects | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_GE/F200_C1000_M0-0.2_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sample1_GE_SCTransform_pca_35_1.2_ADT_TCR_BCR.rda,/mnt/beegfs/userdata/m_aglave/pipeline/output/sample2_GE/F200_C1000_M0-0.2_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims33_res0.4/sample2_GE_SCTransform_pca_33_0.4_ADT_TCR_BCR.rda","/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_GE/F200_C1000_M0-0.2_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sample1_GE_SCTransform_pca_35_1.2_ADT_TCR_BCR.rda,/mnt/beegfs/userdata/m_aglave/pipeline/output/sample3_GE/F200_C1000_M0-0.2_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims33_res0.4/sample3_GE_SCTransform_pca_33_0.4_ADT_TCR_BCR.rda"] | No default value | NA |
+| `output.dir.int` | absolute path to output folder | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/","/mnt/beegfs/userdata/m_aglave/pipeline/output/"] | No default value | NA |
+| `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
+| `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
+| `eval.markers` | list of genes to evaluate normalization and dimension reduction | "GAPDH,CD4,CD8A,CD24,CTLA4" | No default value | NA |
+| `min.cells` | minimum number of cells that samples must have to be included in the analysis | 1000 | 0 | NA |
+| `integration.method` | name of integration method | "Seurat" | No default value | "Seurat","scbfa","Harmony","Liger" |
+| `batch.vtr` | list of batch biases to correct thanks to the integration | "orig.ident" | No default value | all column names in metadata; no need with `Seurat` integration |
+| `features.n` | number of High Variable Genes to consider | 3000 | 2000 | NA |
+| `norm.method` | name of normalization method | "LogNormalize" | "SCTransform" | "LogNormalize","SCTransform",NULL |
+| `dimred.method` | name of dimension reduction method | "scbfa" | "pca" | "scbfa","bpca","pca","mds" |
+| `vtr` | list of biases to regress | "nFeature_RNA,percent_mt" | No default value | percent_mt, percent_rb, nFeature_RNA, percent_st, Cyclone.Phase, and all other column names in metadata |
+| `vtr.scale` | bool to center biaises to regress (for scbfa and bpca only) | FALSE | FALSE | TRUE,FALSE |
+| `dims.max` | number max of dimensions to compute | 100 | 50 | NA |
+| `dims.min` | number min of dimensions to compute | 10 | 3 | NA |
+| `dims.steps` | steps for dimensions to compute for evaluation | 3 | 2 | NA |
+| `res.max` | number max of resolution to compute for evaluation | 3 | 1.2 | NA |
+| `res.min` | number min of resolution to compute for evaluation | 0.1 | 0.1 | NA |
+| `res.steps` | steps for resolution to compute for evaluation | 0.2 | 0.1 | NA |
+| `metadata.file` | csv file with the metadata to add in the seurat object | "/mnt/beegfs/userdata/m_aglave/pipeline/meta1.csv,/mnt/beegfs/userdata/m_aglave/pipeline/meta2.csv" | No default value | NA |
+
+### Int_Clust_Markers_Annot_GE:
+
+| Name | Description | Example | Default value | Possible values |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| `name.int` | list of samples integration names | ["samples1_and_2_int_Seurat", "sample1_and_3_int_Seurat"] | determined from `name.int` of `Int_Norm_DimRed_Eval_GE` if it exists | NA |
+| `input.rda.int` | absolute path to the integrated, normalized and reduced seurat object (in .rda format) | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_2_int_Seurat/SCTransform/pca/samples1_and_2_int_Seurat_SCTransform_pca.rda,"/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_3_int_Seurat/SCTransform/pca/samples1_and_3_int_Seurat_SCTransform_pca.rda"] | determined from seurat object output of `Int_Norm_DimRed_Eval_GE` if it exists | NA |
+| `output.dir.int` | absolute path to output folder | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_2_int_Seurat/SCTransform/pca/","/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_3_int_Seurat/SCTransform/pca/"] | determined from `output.dir.ge` of `Int_Norm_DimRed_Eval_GE` if it exists | NA |
+| `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
+| `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
+| `markfile` | genes to plot on umap | "/mnt/beegfs/userdata/m_aglave/pipeline/markers1.xslx,/mnt/beegfs/userdata/m_aglave/pipeline/markers2.xslx" | No default value | see Additional files of Configuration in this wiki |
+| `keep.dims` | number of dimension to keep for clustering (from 0 to keep.dims) | 25 | No default value | NA |
+| `keep.res` | resolution value for clustering | 0.5 | No default value | NA |
+| `cfr.minscore` | minimum correlation score for clustifyr to consider | 0.40 | 0.35 | NA |
+| `sr.minscore` | minimum correlation score for SingleR to consider | 0.20 | 0.25 | NA |
+| `metadata.file` | csv file with the metadata to add in the seurat object | "/mnt/beegfs/userdata/m_aglave/pipeline/meta1.csv,/mnt/beegfs/userdata/m_aglave/pipeline/meta2.csv" | No default value | NA |
+
+### Int_Adding_ADT:
+
+| Name | Description | Example | Default value | Possible values |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| `input.rda` | absolute path to the seurat object (in .rda format) | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_2_int_Seurat/SCTransform/pca/dims25_res0.5/samples1_and_2_int_Seurat_SCTransform_pca_25_0.5.rda","/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_2_int_Seurat/SCTransform/pca/dims25_res0.5/samples1_and_3_int_Seurat_SCTransform_pca_25_0.5.rda"] | determined from seurat object output of  `Int_Clust_Markers_Annot_GE` | NA |
+| `sample.name.adt` | list of samples names of cell surface proteins | ["sample1_ADT,sample2_ADT","sample1_ADT,sample3_ADT"] | No default value | NA |
+| `input.dir.adt` | absolute path to the aligment results folder of cell surface proteins | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_ADT/KALLISTOBUS/,/mnt/beegfs/userdata/m_aglave/pipeline/output/sample2_ADT/KALLISTOBUS/","/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_ADT/KALLISTOBUS/,/mnt/beegfs/userdata/m_aglave/pipeline/output/sample3_ADT/KALLISTOBUS/"] | determined from `output.dir.adt` of `Alignment_countTable_ADT` | NA |
+| `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
+| `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
+| `gene.names` | list of gene names wich correspond to the ADT proteins | "CD3G,CD4,CTLA4" | No default value | NA |
+| `ADT.max.cutoff` | list of quantile max to cutoff protein expression for plot | "q70,q95,q85" | "q95" * number of gene in "gene.names" parameter | NA |
+| `ADT.min.cutoff` | list of quantile min to cutoff protein expression for plot | "q30,q30,q55" | "q30" * number of gene in "gene.names" parameter | NA |
+
+### Int_Adding_TCR:
+
+| Name | Description | Example | Default value | Possible values |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| `input.rda` | absolute path to the seurat object (in .rda format) | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_2_int_Seurat/SCTransform/pca/dims25_res0.5/samples1_and_2_int_Seurat_SCTransform_pca_25_0.5_ADT.rda","/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_2_int_Seurat/SCTransform/pca/dims25_res0.5/samples1_and_3_int_Seurat_SCTransform_pca_25_0.5_ADT.rda"] | determined from seurat object output of `Int_Adding_ADT` or `Int_Clust_Markers_Annot_GE` | NA |
+| `vdj.input.files.tcr` | file filtered_contig_annotations.csv from CellRanger aligment pipeline | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_TCR/sample1_TCR_CellRanger/outs/filtered_contig_annotations.csv,/mnt/beegfs/userdata/m_aglave/pipeline/output/sample2_TCR/sample2_TCR_CellRanger/outs/filtered_contig_annotations.csv","/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_TCR/sample1_TCR_CellRanger/outs/filtered_contig_annotations.csv,/mnt/beegfs/userdata/m_aglave/pipeline/output/sample3_TCR/sample3_TCR_CellRanger/outs/filtered_contig_annotations.csv"] | No default value | NA |
+| `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
+| `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
+
+### Int_Adding_BCR:
+
+| Name | Description | Example | Default value | Possible values |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| `input.rda` | absolute path to the seurat object (in .rda format) | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_2_int_Seurat/SCTransform/pca/dims25_res0.5/samples1_and_2_int_Seurat_SCTransform_pca_25_0.5_ADT_TCR.rda","/mnt/beegfs/userdata/m_aglave/pipeline/output/GROUPED_ANALYSIS/INTEGRATED/samples1_and_2_int_Seurat/SCTransform/pca/dims25_res0.5/samples1_and_3_int_Seurat_SCTransform_pca_25_0.5_ADT_TCR.rda"] | determined from seurat object output of `Int_Adding_TCR` or `Int_Adding_ADT` or `Int_Clust_Markers_Annot_GE` | NA |
+| `vdj.input.files.bcr` | file filtered_contig_annotations.csv from CellRanger aligment pipeline | ["/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_BCR/sample1_BCR_CellRanger/outs/filtered_contig_annotations.csv,/mnt/beegfs/userdata/m_aglave/pipeline/output/sample2_BCR/sample2_BCR_CellRanger/outs/filtered_contig_annotations.csv","/mnt/beegfs/userdata/m_aglave/pipeline/output/sample1_BCR/sample1_BCR_CellRanger/outs/filtered_contig_annotations.csv,/mnt/beegfs/userdata/m_aglave/pipeline/output/sample3_BCR/sample3_BCR_CellRanger/outs/filtered_contig_annotations.csv"] | determined from `output.dir.tcr_bcr` of `Alignment_annotations_TCR_BCR` | NA |
+| `author.name` | name of the analysis author | "marine_aglave" | No default value | NA |
+| `author.mail` | mail of the analysis author | "monmail@gustaveroussy.fr" | No default value | NA |
+
+
+
+
+
+
+#################################################################################################################
+######################################## TO DO: Grouped analysis ################################################
+#################################################################################################################
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ---
 ## Notes:
 
@@ -197,8 +302,8 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 * `str.genes.file` parameter of `Droplets_QC_GE` step corresponds to a list of mecanic stress genes from the thesis of Léo Machado entitled « From skeletal muscle stem cells to tissue atlases: new tools to investigate and circumvent dissociation-induced stress », 2019.
 * The dimension and resolution parameters depend on sample complexity and number of cells.
 * The index for adt alignment must be specific of antibodies used. It can be made thanks to kb-python tool usable by conda.
-* The list of genes name in `gene.names` parameter, of Alignment_countTable_ADT step, must be in the same ordre than proteins name in the index, to keep the correspondance.
-* The `Droplets_QC_GE`, `Filtering_GE`, `Norm_DimRed_Eval_GE`, `Clust_Markers_Annot_GE`, `Adding_ADT`, `Adding_TCR`, `Adding_BCR` and `Cerebro` steps are proceded in this order. The input/output parameters are automatically detemined thanks to the step before. For exemple, if there is no `Adding_ADT` step, parameters of `Adding_TCR` step will be determined thanks to the `Clust_Markers_Annot_GE` step; if there are no `Adding_ADT`, `Adding_TCR` and `Adding_BCR` steps, parameters of `Cerebro` step will be determined thanks to the `Clust_Markers_Annot_GE` step.
+* The list of genes name in `gene.names` parameter, of `Adding_ADT` step, must be in the same ordre than proteins name in the index, to keep the correspondance.
+* The `Droplets_QC_GE`, `Filtering_GE`, `Norm_DimRed_Eval_GE`, `Clust_Markers_Annot_GE`, `Adding_ADT`, `Adding_TCR`, `Adding_BCR` and `Cerebro` steps are proceded in this order. The input/output parameters are automatically detemined thanks to the step before. For exemple, if there is no `Adding_ADT` step, parameters of `Adding_TCR` step will be determined thanks to the `Clust_Markers_Annot_GE` step; if there are no `Adding_ADT`, `Adding_TCR` and `Adding_BCR` steps, parameters of `Cerebro` step will be determined thanks to the `Clust_Markers_Annot_GE` step. Same thing for `Int_Norm_DimRed_Eval_GE`, `Int_Clust_Markers_Annot_GE`, `Int_Adding_ADT`, `Int_Adding_TCR`, `Int_Adding_BCR` and `Cerebro`, and for  `Grp_Norm_DimRed_Eval_GE`, `Grp_Clust_Markers_Annot_GE`, `Grp_Adding_ADT`, `Grp_Adding_TCR`, `Grp_Adding_BCR` and `Cerebro`.
 * You can comment some parameters in your file with '#' if you want to save it but not to use it.
 
 ## Example of main parameters file:
@@ -219,3 +324,17 @@ Alignment_countTable_GE:
 * [Example of minimal parameter file for individual analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_min.yaml)
 * [Empty maximal parameter file for individual analysis](https://github.com/gustaveroussy/single-cell/blob/master/examples/Param_max.yaml)
 
+
+#################################################################################################################
+######################################## TO DO: Example max and min for Integration analysis ####################
+#################################################################################################################
+
+
+#################################################################################################################
+######################################## TO DO: Example max and min for Grouped analysis ########################
+#################################################################################################################
+
+#################################################################################################################
+######################################## TO DO: Example for Grouped and Integrated analysis can be done together
+######################################## Cerebro va fonctionner pour les 2 analysis (A TESTER!!)
+#################################################################################################################

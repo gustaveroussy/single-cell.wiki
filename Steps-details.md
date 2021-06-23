@@ -84,12 +84,6 @@ Marker genes for Louvain clusters are identified through a « one versus all ot
 * <u>Plots of genes lists provided:</u>  
 All genes provided by files into `markfile` parameter are their expression plotted on the umap.
 
-## Cerebro
-### Goal:
-Get a cerebro file to upload in the R Shiny Cerebro app.
-### How:
-Cerebro, cell report browser, is an AppShiny which allows users to interactively visualize various parts of single cell transcriptomics analysis without requiring bioinformatics expertise. This package is also used to identify most expressed genes, and to compute pathway enrichment on marker genes (based on the Enrichr API) and Gene Set Enrichment Analysis (uses the Gene Set Variation Analysis method in combination with additional statistics as published by Diaz-Mejia et. al.(Diaz-Mejia JJ, Meng EC, Pico AR et al. Evaluation of methods to assign cell type labels to cell clusters from single-cell RNA-sequencing data [version 3; peer review: 2 approved, 1 approved with reservations]. F1000Research 2019, 8(ISCB Comm J):296 (https://doi.org/10.12688/f1000research.18490.3))) from the MSigDB (H collection : hallmark gene sets).
-
 ## Alignment_countTable_ADT
 ### Goal:
 Make quality control of reads and get the count matrix from fastq files.
@@ -232,3 +226,14 @@ Same as [Adding_TCR in individual analysis](https://github.com/gustaveroussy/sin
 Merge Gene Expression and BCR (Ig) annotation for grouped data.
 ### How:
 Same as [Adding_BCR in individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr) but clonotypes was standardized between datasets.
+
+
+***
+
+# Results Visualization
+
+## Cerebro
+### Goal:
+Get a cerebro file to upload in the R Shiny Cerebro app.
+### How:
+Cerebro, cell report browser, is an AppShiny which allows users to interactively visualize various parts of single cell transcriptomics analysis without requiring bioinformatics expertise. This package is also used to identify most expressed genes, and to compute pathway enrichment on marker genes (based on the Enrichr API) and Gene Set Enrichment Analysis (uses the Gene Set Variation Analysis method in combination with additional statistics as published by Diaz-Mejia et. al.(Diaz-Mejia JJ, Meng EC, Pico AR et al. Evaluation of methods to assign cell type labels to cell clusters from single-cell RNA-sequencing data [version 3; peer review: 2 approved, 1 approved with reservations]. F1000Research 2019, 8(ISCB Comm J):296 (https://doi.org/10.12688/f1000research.18490.3))) from the MSigDB (H collection : hallmark gene sets).

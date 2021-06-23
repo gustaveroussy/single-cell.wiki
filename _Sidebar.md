@@ -26,8 +26,18 @@
     * [Alignment_annotations_TCR_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_annotations_tcr_bcr)
     * [Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr)
     * [Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr)
-* [Steps for Grouped/Integrated analysis]()
-
+  * [Steps for Integrated analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#integrated-analysis)
+    * [Int_Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_norm_dimred_eval_ge)
+    * [Int_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_clust_markers_annot_ge)
+    * [Int_Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_adt)
+    * [Int_Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_tcr)
+    * [Int_Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_bcr)
+  * [Steps for Grouped analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grouped-analysis)
+    * [Int_Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_norm_dimred_eval_ge)
+    * [Int_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_clust_markers_annot_ge)
+    * [Int_Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_adt)
+    * [Int_Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_tcr)
+    * [Int_Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_bcr)
 </details>
 
 <details>

@@ -98,7 +98,7 @@ Barcode correction using whitelist provided by the manufacturer (10X Genomics) a
 ### Goal:
 Merge Gene Expression and ADT expression.
 ### How:
-Count matrix is loaded in R (v3.6.3) using the BUSpaRse package.
+Count matrix is loaded in R using the BUSpaRse package.
 Only cell barcodes of ADT count matrix corresponding to the cell barcodes of gene expression are kept. Counting table is log-normalize (NormalizeData() function from Seurat), and correlation beetween protein levels and gene expression levels is plotted on UMAP.
 
 ## Alignment_annotations_TCR_BCR

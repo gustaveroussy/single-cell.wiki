@@ -19,7 +19,6 @@
     * [Filtering_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#filtering_ge)
     * [Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge)
     * [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#clust_markers_annot_ge)
-    * [Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#cerebro)
     * [Alignment_countTable_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_counttable_adt)
     * [Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_adt)
     * [Alignment_annotations_TCR_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_annotations_tcr_bcr)
@@ -37,6 +36,8 @@
     * [Int_Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_adt)
     * [Int_Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_tcr)
     * [Int_Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_bcr)
+  * [Steps for the Visualization of results](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#visualization)
+    * [Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#cerebro)
 </details>
 
 <details>

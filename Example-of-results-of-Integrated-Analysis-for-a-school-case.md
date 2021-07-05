@@ -74,9 +74,9 @@ Thus, I would develop the analysis succinctly. For more details, please refer to
 #### Correlation graph:
 *Provided by the Int_Norm_DimRed_Eval_GE step.*
 <details>
-   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_dims.bias.cor.png</summary>
+   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_dims.bias.cor.png</summary>
 
-   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_dims.bias.cor.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_dims.bias.cor"></p>
+   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_dims.bias.cor.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_dims.bias.cor"></p>
 </details>
 
 This graph represent the correlation between potential biases and each dimension, after nomalization and dimension reduction.
@@ -87,145 +87,145 @@ Here, we choose an intergration by `Seurat` so the individual normalization is k
 #### UMAPs graph:
 *Provided by the Int_Norm_DimRed_Eval_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/</summary>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat3_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat3_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat3_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat3_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat3_ALLres"></p>
   </details>
 
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat7_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat7_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat7_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat7_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat7_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat9_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat9_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat9_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat9_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat9_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat11_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat11_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat11_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat11_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat11_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat13_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat13_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat13_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat13_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat13_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat15_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat15_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat15_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat15_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat15_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat17_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat17_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat17_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat17_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat17_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat19_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat19_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat19_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat19_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat19_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat21_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat21_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat21_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat21_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat21_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat23_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat23_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat23_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat23_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat23_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat25_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat27_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat25_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat27_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat25_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat27_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat27_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat27_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat27_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat27_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat29_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat29_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat29_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat29_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat29_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat31_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat31_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat31_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat31_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat31_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat33_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat33_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat33_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat33_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat33_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat35_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat35_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat35_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat35_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat35_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat37_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat37_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat37_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat37_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat37_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat39_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat39_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat39_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat39_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat39_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat41_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat41_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat41_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat41_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat41_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat43_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat43_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat43_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat43_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat43_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat45_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat45_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat45_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat45_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat45_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat47_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat47_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat47_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat47_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat47_ALLres"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat49_ALLres.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat49_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat49_ALLres"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/uMAPs/sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat49_ALLres.png" title="sc5p_v2_hs_PBMC_Int_Seurat_uMAPs_integrated_pca_Seurat49_ALLres"></p>
   </details>
 
 </details>
@@ -241,195 +241,195 @@ The clutree plot is a tree plot to observe the influence of a parameter on the r
 Here we measure the evolution of the membership of cells to a cluster:
 * the resolution is fixed and the number of dimensions to keep evolves:
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution</summary>
 
   *Provided by the Int_Norm_DimRed_Eval_GE step.*  
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.1.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.1.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.1"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.1.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.1"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.2.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.2.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.2"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.2.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.2"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.3.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.3.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.3"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.3.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.3"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.4.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.4.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.4"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.4.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.4"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.5.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.5.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.5"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.5.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.5"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.6.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.6.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.6"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.6.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.6"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.7.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.7.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.7"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.7.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.7"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.8.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.8.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.8"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.8.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.8"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.9.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.9.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.9"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.9.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res0.9"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.0.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.0.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.0"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.0.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.0"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.1.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.1.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.1"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.1.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.1"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.2.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.2.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.2"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/louvain_resolution/sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.2.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_res1.2"></p>
   </details>
 
 </details>
 
 * the number of dimensions to keep is fixed and the resolution evolves:
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/</summary>
   *Provided by the Int_Norm_DimRed_Eval_GE step.*
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat3.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat3.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat3"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat3.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat3"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat5.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat5.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat5"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat5.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat5"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat7.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat7.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat7"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat7.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat7"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat9.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat9.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat9"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat9.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat9"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat11.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat11.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat11"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat11.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat11"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat13.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat13.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat13"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat13.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat13"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat15.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat15.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat15"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat15.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat15"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat17.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat17.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat17"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat17.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat17"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat19.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat19.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat19"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat19.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat19"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat21.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat21.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat21"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat21.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat21"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat23.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat23.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat23"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat23.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat23"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat25.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat25.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat25"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat25.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat25"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat27.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat27.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat27"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat27.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat27"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat29.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat29.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat29"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat29.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat29"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat31.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat31.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat31"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat31.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat31"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat33.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat33.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat33"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat33.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat33"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat35.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat35.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat35"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat35.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat35"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat37.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat37.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat37"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat37.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat37"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat39.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat39.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat39"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat39.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat39"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat41.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat41.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat41"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat41.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat41"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat43.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat43.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat43"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat43.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat43"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat45.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat45.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat45"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat45.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat45"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat47.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat47.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat47"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat47.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat47"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat49.png</summary>
-    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat49.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat49"></p>
+    <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/clustree_integrated_pca_Seurat/dimensions/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat49.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat49"></p>
   </details>
 
 
@@ -501,29 +501,29 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grou
 #### final umap with clusters:
 *Provided by the Int_Clust_Markers_Annot_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP_dim29_res0.6.png"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP3d_dim29_res0.6.png"></p>
 </details>
 
 These graphs correspond to the 2D and 3D umaps of the data with the assignment of cells to their cluster. It corresponds to the umap chosen in the previous step.
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_uMAP.png"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_pca_Seurat_split_uMAP.png"></p>
 </details>
 
 These graphs correspond to the umap of the data with the assignment of cells to their sample (concatenated view, and splited view).
@@ -533,9 +533,9 @@ We observe that the cells of the 2 samples are present in all the clusters.
 #### final umap with biases:
 *Provided by the Int_Clust_Markers_Annot_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/technical/sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/technical/sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/technical/sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/technical/sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_Int_Seurat_technical_MULTI_ALL_uMAPs"></p>
 </details>
 
 This group of graphs corresponds to the plotting of biases on the umap. The goal of these graphs is to check the correction or not of biases. The cells should not be separated according to biases, but according to the biological processes of interest of the cells.
@@ -547,15 +547,15 @@ Here, there does not seem to be any influence of mitochondrial RNAs, nor of the 
 #### Upsetplot
 *Provided by the Clust_Markers_Annot_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_all"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_upset_top10"></p>
 </details>
 
 As in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#upsetplot) step, here you can see the number of marker genes specific to a cluster and the number of marker genes shared between several clusters (the first graph matches all the results and the second graphs matches the 10 marker genes with the highest logFC for each cluster).
@@ -563,7 +563,7 @@ As in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki
 #### Table file
 *Provided by the Int_Clust_Markers_Annot_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_SCT_pca.29_res.0.6_findmarkers_all.txt</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_SCT_pca.29_res.0.6_findmarkers_all.txt</summary>
 
 Ten first lines of file:
 
@@ -589,9 +589,9 @@ As in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki
 #### Heatmap
 *Provided by the Int_Clust_Markers_Annot_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_heatmap"></p>
 </details>
 
 The heatmap represents the expression of the 10 best marker genes in logFC for each cluster for all cells group by cluster. The expressions were normalized between the genes in order to allow a visual comparison between these genes. See [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#heatmap) for more details.
@@ -601,81 +601,81 @@ Here, we observe that clusters 1 and 2 are very similar, so maybe they are the s
 #### Violinplot
 *Provided by the Int_Clust_Markers_Annot_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/</summary>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster0_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster0_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster0_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster0_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster0_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster1_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster1_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster1_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster1_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster1_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster2_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster2_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster2_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster2_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster2_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster3_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster3_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster3_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster3_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster3_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster4_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster4_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster4_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster4_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster4_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster5_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster5_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster5_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster5_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster5_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster6_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster6_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster6_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster6_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster6_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster7_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster7_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster7_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster7_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster7_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster8_vln"></p>
   </details>
 
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster9_vln"></p>
   </details>
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster10_vln"></p>
   </details>
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster11_vln"></p>
   </details>
   <details>
     <summary>sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/found_markers/sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln.png" title="sc5p_v2_hs_PBMC_Int_Seurat_findmarkers_top10_cluster12_vln"></p>
   </details>
 
 </details>
@@ -689,9 +689,9 @@ For example, the TCF7 gene is a marker gene of cluster 0 but it's also highly ex
 ### Markers plot from the Markfile:
 *Provided by the Int_Clust_Markers_Annot_GE step.*
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/markers/sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/markers/sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/markers/sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/markers/sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs.png" title="sc5p_v2_hs_PBMC_Int_Seurat_markers_ALL_uMAPs"></p>
 </details>
 
 This is a representation of all genes from the Markfile. It can help to annotate cell types.
@@ -700,15 +700,15 @@ This is a representation of all genes from the Markfile. It can help to annotate
 *Provided by the Int_Clust_Markers_Annot_GE step.*
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_clust.png"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/cells_annotation/singler/sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png" title="sc5p_v2_hs_PBMC_Int_Seurat_integrated_uMAP_SR_NovershternHematopoieticData_cells.png"></p>
 </details>
 
 The automatic annotation is done with clusterifyR and singleR as in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#annotations) step.
@@ -739,18 +739,18 @@ By cross-checking the results with the Markfile we can conclude that:
 *Provided by the Int_Adding_ADT step.*
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/ADT_results/ADT_dimplot.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/ADT_results/ADT_dimplot.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/ADT_results/ADT_dimplot.png" title="ADT_dimplot"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/ADT_results/ADT_dimplot.png" title="ADT_dimplot"></p>
 </details>
 
 This plot shows the normalized expression of the genes (left) with the normalized expression of the corresponding proteins (right).
 Often protein expression is very strong with background noise due to non-specific hybridization of the antibodies. To solve this problem we can modify the cutoff of the legend by quantiles.
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/ADT_results/ADT_dimplot_legend_cutoff.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/ADT_results/ADT_dimplot_legend_cutoff.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/ADT_results/ADT_dimplot_legend_cutoff.png" title="ADT_dimplot_legend_cutoff"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/ADT_results/ADT_dimplot_legend_cutoff.png" title="ADT_dimplot_legend_cutoff"></p>
 </details>
 
 This plot shows exactly the same things, but with a legend cutoff (default parameters).
@@ -768,9 +768,9 @@ There are several ways to define a clonotype:
 
 ##### Unique Contigs Quantification
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/quantUniqueContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/quantUniqueContig.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/quantUniqueContig.png" title="quantUniqueContig"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/quantUniqueContig.png" title="quantUniqueContig"></p>
 </details>
 
 This group of graphs represents the number of different (unique) clonotypes in the sample.
@@ -781,9 +781,9 @@ For clonotypes defined only by their gene, we observe 444 unique contigs out of 
 ##### Clonotypes Abundance
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/abundanceContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/abundanceContig.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/abundanceContig.png" title="abundanceContig"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/abundanceContig.png" title="abundanceContig"></p>
 </details>
 
 This group of line graphs represents the number of clonotypes depending on the number of cells where the contig is present. The points of the graph are connected.
@@ -795,9 +795,9 @@ Here we have mostly single clonotypes, present in a single cell, which is repres
 
 ##### Clonal Space Homeostasis
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/clhomeo.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/clhomeo.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/clhomeo.png" title="clhomeo"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/clhomeo.png" title="clhomeo"></p>
 </details>
 
 By examining the clonal space, we are effectively looking at the relative space occupied by clones at specific proportions. Another way to think about this would be thinking of the total immune receptor sequencing run as a measuring cup. In this cup, we will fill liquids of different viscosity - or different number of clonal proportions. Clonal space homeostasis is asking what percentage of the cup is filled by clones in distinct proportions (or liquids of different viscosity, to extend the analogy).
@@ -806,9 +806,9 @@ The interpretation is the same as for the [TCR part](https://github.com/gustaver
 
 ##### Clonal Proportion
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/clprop.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/clprop.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/clprop.png" title="clprop"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/clprop.png" title="clprop"></p>
 </details>
 
 Like clonal space homeostasis above, clonal proportion acts to place clones into separate bins. The key difference is instead of looking at the relative proportion of the clone to the total, the clonalProportion() function will rank the clones by total number and place them into bins.
@@ -818,45 +818,45 @@ The interpretation is the same as for the [TCR part](https://github.com/gustaver
 
 ##### Clonotypes Frequencies
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top11to20_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top11to20_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top11to20_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top11to20_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_top11to20_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top11to20_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/Frequency_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 The frequency represents the number of cells that contain the clonotype based on its amino acid sequence. We have theses results for each sample and the integration.
@@ -866,9 +866,9 @@ The localization of clonotypes on the umap confirms the T cell annotation of the
 
 ##### CDR3 Length
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/lengthContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/lengthContig.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/lengthContig.png" title="lengthContig"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/lengthContig.png" title="lengthContig"></p>
 </details>
 
 This graph represents the length distribution of the CDR3 sequences (combined or separate chains) for each sample.
@@ -877,21 +877,21 @@ The interpretation of this type of graph depends on the biological context.
 
 ##### Clonotypes Decomposition
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_1k_5gex.png" title="cloneType_sc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_1k_5gex.png" title="cloneType_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_10k_5gex.png" title="cloneType_sc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_10k_5gex.png" title="cloneType_sc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_Int_Seurat.png" title="cloneType_sc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_Int_Seurat.png" title="cloneType_sc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 These groups of graphs represents several umap with the location of each part of the TCR and the size of the TRA and TRB, for each sample and the integration.
@@ -900,9 +900,9 @@ The interpretation of this type of graph depends on the biological context.
 
 ##### Diversity
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/cldiv.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/cldiv.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/cldiv.png" title="cldiv"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/cldiv.png" title="cldiv"></p>
 </details>
 
 This graph represents the measures the diversity of clonotypes within the sample.
@@ -912,9 +912,9 @@ The interpretation of this type of graph depends on the biological context.
 
 ##### Physicochemical Properties
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/aaProperties.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/aaProperties.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Global_analysis/aaProperties.png" title="aaProperties"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Global_analysis/aaProperties.png" title="aaProperties"></p>
 </details>
 
 This group of graphs represents a list the physicochemical properties of the amino acids that make up the receptors.
@@ -925,21 +925,21 @@ The interpretation of this type of graph depends on the biological context.
 #### Clusters analysis
 ##### Unique Contigs Quantification
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis//sc5p_v2_hs_PBMC_10k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_quantContig_sc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis//sc5p_v2_hs_PBMC_10k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_quantContig_sc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_quantContig_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_quantContig_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_quantContig_sc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_quantContig_sc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_quantContig_sc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_quantContig_sc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the integration, so the interpretation is similar too.
@@ -947,51 +947,51 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 ##### Clonotypes Abundance
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/abundanceContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/abundanceContig.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/abundanceContig.png" title="abundanceContig"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/abundanceContig.png" title="abundanceContig"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters for the integration, so the interpretation is similar too.
 
 ##### Clonal Space Homeostasis
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clhomeo_sc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clhomeo_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_clhomeo_sc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_clhomeo_sc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clhomeo_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clhomeo_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clhomeo_sc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_clhomeo_sc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clhomeo_sc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_clhomeo_sc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the integration, so the interpretation is similar too.
 
 ##### Clonal Proportion
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clpropsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clpropsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clpropsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clpropsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clpropsc5p_v2_hs_PBMC_10k_5gex.png" title="clust_clpropsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clpropsc5p_v2_hs_PBMC_10k_5gex.png" title="clust_clpropsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_clpropsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_clpropsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the integration, so the interpretation is similar too.
@@ -999,149 +999,149 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 ##### Clonotypes Frequencies
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_10k_5gex.png" title="Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust2_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust3_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust4_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
-</details>
-
-<details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
-
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust5_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust6_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust7_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
+</details>
+
+<details>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_Int_Seurat.png" title="Frequency_top_10_clust10_umapsc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the integration, so the interpretation is similar too.
 
 ##### Overlap
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_clOverlap_sc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_clOverlap_sc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clOverlap_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clOverlap_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clOverlap_sc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_clOverlap_sc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_clOverlap_sc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_clOverlap_sc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 The graph represents the percentages of common clonotypes between 2 clusters (scaled to the number of unique clonotypes in the smaller cluster).
@@ -1151,42 +1151,42 @@ The interpretation is exactly the same as [individual analysisof sample](https:/
 
 ##### Diversity
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_cldiv_sc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_cldiv_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_cldiv_sc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_cldiv_sc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_cldiv_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_cldiv_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_cldiv_sc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_cldiv_sc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_cldiv_sc5p_v2_hs_PBMC_Int_Seurat.png" title="clust_cldiv_sc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the integration, so the interpretation is similar too.
 
 ##### Physicochemical Properties
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png" title="aaProperties_sc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png" title="aaProperties_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/aaProperties_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/aaProperties_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/aaProperties_sc5p_v2_hs_PBMC_10k_5gex.png" title="aaProperties_sc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/aaProperties_sc5p_v2_hs_PBMC_10k_5gex.png" title="aaProperties_sc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/aaProperties_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/aaProperties_sc5p_v2_hs_PBMC_Int_Seurat.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/TCR_results/Clusters_analysis/aaProperties_sc5p_v2_hs_PBMC_Int_Seurat.png" title="aaProperties_sc5p_v2_hs_PBMC_Int_Seurat"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/aaProperties_sc5p_v2_hs_PBMC_Int_Seurat.png" title="aaProperties_sc5p_v2_hs_PBMC_Int_Seurat"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the integration, so the interpretation is similar too.
@@ -1196,7 +1196,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 *Provided by the Adding_BCR step.*
 
 ```
-/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/BCR_results/
+/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/BCR_results/
 ```
 The results provided for the BCRs are the same as for the TCR analysis. So I will not explain again.
 We observe that all the clonotypes are unique except 3 (1 in sc5p_v2_hs_PBMC_1k_5gex and 2 in sc5p_v2_hs_PBMC_10k_5gex, and isn't the same clonotype). In addition, the clonotypes colocalize well with the cluster of B lymphocytes identified with the annotation.
@@ -1205,7 +1205,7 @@ Cluster analysis is not very interesting because we have only one cluster of B l
 ### Cerebro
 *Provided by the Cerebro step.*
 ```
-/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/SCTransform/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_SCTransform_pca_26_0.6_ADT_TCR_BCR.crb
+/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/sc5p_v2_hs_PBMC_Int_Seurat_SCTransform_pca_26_0.6_ADT_TCR_BCR.crb
 
 ```
 Cerebro file can be loaded into CerebroApp R Shiny to exploit the main results.

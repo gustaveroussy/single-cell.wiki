@@ -965,9 +965,9 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 ##### Clonotypes Abundance
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/abundanceContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/clust_abundanceContig.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/abundanceContig.png" title="abundanceContig"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/clust_abundanceContig.png" title="clust_abundanceContig"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters for the merger, so the interpretation is similar too.
@@ -995,21 +995,21 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 ##### Clonal Proportion
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clprop_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clpropsc5p_v2_hs_PBMC_1k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clprop_sc5p_v2_hs_PBMC_1k_5gex.png" title="clust_clprop_sc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clpropsc5p_v2_hs_PBMC_10k_5gex.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clprop_sc5p_v2_hs_PBMC_10k_5gex.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clpropsc5p_v2_hs_PBMC_10k_5gex.png" title="clust_clpropsc5p_v2_hs_PBMC_10k_5gex"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_10k_5gex/clust_clprop_sc5p_v2_hs_PBMC_10k_5gex.png" title="clust_clprop_sc5p_v2_hs_PBMC_10k_5gex"></p>
 </details>
 
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_Grp_keep.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/clust_clprop_sc5p_v2_hs_PBMC_Grp_keep.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_Grp_keep.png" title="clust_clpropsc5p_v2_hs_PBMC_Grp_keep"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/clust_clprop_sc5p_v2_hs_PBMC_Grp_keep.png" title="clust_clprop_sc5p_v2_hs_PBMC_Grp_keep"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the merger, so the interpretation is similar too.

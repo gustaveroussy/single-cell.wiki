@@ -948,9 +948,9 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 ##### Clonotypes Abundance
 <details>
-  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/abundanceContig.png</summary>
+  <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_abundanceContig.png</summary>
 
-  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/abundanceContig.png" title="abundanceContig"></p>
+  <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/INTEGRATED/sc5p_v2_hs_PBMC_Int_Seurat/NORMKEPT/pca/dims29_res0.6/TCR_results/Clusters_analysis/clust_abundanceContig.png" title="clust_abundanceContig"></p>
 </details>
 
 This group of graphs are similar to that of the globale analysis, but by clusters for the integration, so the interpretation is similar too.

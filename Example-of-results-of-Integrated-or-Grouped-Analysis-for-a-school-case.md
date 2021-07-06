@@ -19,7 +19,7 @@ This sample contains average 1k and 10k cells and it was made by v2 chemistry te
 ## Make the individual analysis of the datasets:
 * I reuse the sc5p_v2_hs_PBMC_1k_5 sample used in the [example of individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case) of this wiki.
 * I made the individual analysis for the sc5p_v2_hs_PBMC_10k_5 sample. I will not detail this individual analysis but you can see the parameters file [Params_indiv.yaml](https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/Params_indiv.yaml) and the launcher file [launcher_indiv.sh](https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_grouped_integrated_analysis_example_of_wiki/launcher_indiv.sh). (Notes:
-**The .rda files and gene expression matrix, are not present in the github results because their sizes exceed the threshold of 50 mg of github.**)
+**The .rda files and gene expression matrix, are not present in the github results because their sizes exceed the threshold of 50 mb of github.**)
 
 ## Make the ADT reference index:
 I reuse the ADT reference index from the individual analysis of samples.

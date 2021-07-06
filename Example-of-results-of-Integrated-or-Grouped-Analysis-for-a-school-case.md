@@ -41,3 +41,5 @@ So, the rest of the explanation will be a repetition of several phases:
 * See [Arborescence of all results](https://github.com/gustaveroussy/single-cell/wiki/Arborescence-of-all-results) for understand the arborecence.
 * The .rda files are snapshots of data at key points in the analysis.
 * **The .rda files and gene expression matrix, are not present in the github results because their sizes exceed the threshold of 50 mb of github.**
+* Here I present the integrated analysis and the grouped analysis separately, but we could have done both types of analysis with a single configuration file.
+

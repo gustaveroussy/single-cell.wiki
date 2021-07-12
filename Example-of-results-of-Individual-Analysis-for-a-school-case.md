@@ -317,7 +317,8 @@ _provided by the Alignment_countTable_ADT step_
 
 These graphs allow to estimate the complexity of the data (more genes is detected per UMI, more complex is our data) and therefore estimate the saturation of the sequencing.  
 The first graph is a representation of the number of genes by droplet acording to the number of UMIs by droplet. The droplet with the less of genes and the less of UMI are the empty droplets (containing the ambiant RNA). The red line is the trend curve. If the curve forms a plateau at the top, then all the genes have been discovered.  
-The second graph is a representation of the density, according to the ratio between genes and umi for each droplet. Generally, we expect the novelty score to be above 0.80. The dark blue curve, representing full droplets, shows a peak in density demonstrating that there is a large set of droplets with high complexity. Low complexity droplets (<0.8) are clearly identified as empty droplets. The empty droplet peak on the right should correspond to droplets where only 1UMI (and therefore only 1 gene) has been detected, granting a ratio of 1.
+The second graph is a representation of the density, according to the ratio between genes and umi for each droplet. Generally, we expect the novelty score to be above 0.80. The dark blue curve, representing full droplets, shows a peak in density demonstrating that there is a large set of droplets with high complexity. Low complexity droplets (<0.8) are clearly identified as empty droplets. The empty droplet peak on the right should correspond to droplets where only 1UMI (and therefore only 1 gene) has been detected, granting a ratio of 1.  
+(more information about the second graph [here](https://hbctraining.github.io/scRNA-seq/lessons/04_SC_quality_control.html))
 
 #### The kneeplot:
 *Provided by the Droplets_QC_GE step.*

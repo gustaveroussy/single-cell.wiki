@@ -90,7 +90,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `features.n` | number of High Variable Genes to consider | 3000 | 2000 | NA |
 | `norm.method` | name of normalization method | "LogNormalize" | "SCTransform" | "LogNormalize","SCTransform" |
 | `dimred.method` | name of dimension reduction method | "scbfa" | "pca" | "scbfa","bpca","pca","mds" |
-| `vtr` | list of biases to regress | "nFeature_RNA,percent_mt" | No default value | percent_mt, percent_rb, nFeature_RNA, percent_st, Cyclone.Phase, and all other column name in metadata |
+| `vtr.biases` | list of biases to regress | "nFeature_RNA,percent_mt" | No default value | percent_mt, percent_rb, nFeature_RNA, percent_st, Cyclone.Phase, and all other column name in metadata |
 | `vtr.scale` | bool to center biaises to regress (for scbfa and bpca only) | FALSE | FALSE | TRUE,FALSE |
 | `dims.max` | number max of dimensions to compute | 100 | 50 | NA |
 | `dims.min` | number min of dimensions to compute | 10 | 3 | NA |
@@ -205,7 +205,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `features.n` | number of High Variable Genes to consider | 3000 | 2000 | NA |
 | `norm.method` | name of normalization method | "LogNormalize" | "SCTransform" | "LogNormalize","SCTransform" or NULL with `Seurat` integration |
 | `dimred.method` | name of dimension reduction method | "scbfa" | "pca" | "scbfa","bpca","pca","mds" |
-| `vtr` | list of biases to regress | "nFeature_RNA,percent_mt" | No default value | percent_mt, percent_rb, nFeature_RNA, percent_st, Cyclone.Phase, and all other column names in metadata |
+| `vtr.biases` | list of biases to regress | "nFeature_RNA,percent_mt" | No default value | percent_mt, percent_rb, nFeature_RNA, percent_st, Cyclone.Phase, and all other column names in metadata |
 | `vtr.scale` | bool to center biaises to regress (for scbfa and bpca only) | FALSE | FALSE | TRUE,FALSE |
 | `dims.max` | number max of dimensions to compute | 100 | 50 | NA |
 | `dims.min` | number min of dimensions to compute | 10 | 3 | NA |
@@ -277,7 +277,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `features.n` | number of High Variable Genes to consider | 3000 | 2000 | NA |
 | `norm.method` | name of normalization method | "LogNormalize" | "SCTransform" if `keep.norm` is set to FALSE else NULL | "LogNormalize","SCTransform",NULL |
 | `dimred.method` | name of dimension reduction method | "scbfa" | "pca" | "scbfa","bpca","pca","mds" |
-| `vtr` | list of biases to regress | "nFeature_RNA,percent_mt" | No default value | percent_mt, percent_rb, nFeature_RNA, percent_st, Cyclone.Phase, and all other column names in metadata |
+| `vtr.biases` | list of biases to regress | "nFeature_RNA,percent_mt" | No default value | percent_mt, percent_rb, nFeature_RNA, percent_st, Cyclone.Phase, and all other column names in metadata |
 | `vtr.scale` | bool to center biaises to regress (for scbfa and bpca only) | FALSE | FALSE | TRUE,FALSE |
 | `dims.max` | number max of dimensions to compute | 100 | 50 | NA |
 | `dims.min` | number min of dimensions to compute | 10 | 3 | NA |
@@ -341,7 +341,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 * If there is not default value, the parameter is obligatory.
 * `sctech` is a common parameter for GE and ADT
 * `str.genes.file` parameter of `Droplets_QC_GE` step corresponds to a list of mecanic stress genes from the thesis of Léo Machado entitled « From skeletal muscle stem cells to tissue atlases: new tools to investigate and circumvent dissociation-induced stress », 2019.
-* If you use `SCTransform` and `scbfa` the `vtr` will be used in both methods (reminder: `scbfa` uses non-normalized uncorrected counts).
+* If you use `SCTransform` and `scbfa` the `vtr.biases` will be used in both methods (reminder: `scbfa` uses non-normalized uncorrected counts).
 * The dimension and resolution parameters depend on sample complexity and number of cells.
 * The index for adt alignment must be specific of antibodies used. It can be made thanks to kb-python tool usable by conda.
 * The list of genes name in `gene.names` parameter, of `Adding_ADT` step, must be in the same ordre than proteins name in the index, to keep the correspondance. Same for `Int_Adding_ADT` and `Grp_Adding_ADT` steps.

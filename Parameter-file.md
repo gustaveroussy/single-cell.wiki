@@ -339,7 +339,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 ## Notes:
 
 * If there is not default value, the parameter is obligatory.
-* `sctech` is a common parameter for GE and ADT
+* `sctech` is a common parameter for GE and ADT: 10xv2 if you have TCR or BCR files too, else 10xv3.
 * `str.genes.file` parameter of `Droplets_QC_GE` step corresponds to a list of mecanic stress genes from the thesis of Léo Machado entitled « From skeletal muscle stem cells to tissue atlases: new tools to investigate and circumvent dissociation-induced stress », 2019.
 * If you use `SCTransform` and `scbfa` the `vtr.biases` will be used in both methods (reminder: `scbfa` uses non-normalized uncorrected counts).
 * The dimension and resolution parameters depend on sample complexity and number of cells.

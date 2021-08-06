@@ -671,7 +671,7 @@ We keep the same Configuration Parameter file, but we add the correction of the 
 
 Norm_DimRed_Eval_GE:
   eval.markers : "GAPDH"
-  vtr : "nCount_RNA"
+  vtr.biases : "nCount_RNA"
 
  ############################################ ADT ############################################
 

@@ -5,19 +5,19 @@
 Make quality control of reads and get the count matrix from fastq files.
 ### How:
 * <u>Reads quality control:</u>  
-Reads quality control is performed using fastqc and assignment to the expected genome species evaluated with fastq-screen. The results are grouped by multiqc.  
+Reads quality control is performed using [fastqc](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) and assignment to the expected genome species evaluated with [fastq-screen](https://www.bioinformatics.babraham.ac.uk/projects/fastq_screen/). The results are grouped by [multiqc](https://multiqc.info/).  
 * <u>Pseudo-mapping and quantification:</u>  
-Reads are pseudo-mapped to the reference setting (`kindex.ge` and `tr2g.file.ge` paramters) with kallisto using its «bus» subcommand and parameters corresponding to the 10X Chromium scRNA-Seq chemistry set (`sctech` parameter).  
-Barcode correction using whitelist provided by the manufacturer (10X Genomics) and gene-based reads quantification are performed with BUStools.
+Reads are pseudo-mapped to the reference setting (`kindex.ge` and `tr2g.file.ge` paramters) with [kallisto](https://www.kallistobus.tools/) using its «bus» subcommand and parameters corresponding to the 10X Chromium scRNA-Seq chemistry set (`sctech` parameter).  
+Barcode correction using whitelist provided by the manufacturer ([10X Genomics](https://www.10xgenomics.com)) and gene-based reads quantification are performed with [BUStools](https://github.com/BUStools/bustools).
 
 ## Droplets_QC_GE
 ### Goal:
 Remove empty droplets and get some statistics on quality droplets.
 ### How:
 * <u>Count matrix loading:</u>  
-Cell barcodes by genes count table is loaded in R using the BUSpaRse package.  
+Cell barcodes by genes count table is loaded in R using the [BUSpaRse](https://github.com/BUStools/BUSpaRse) package.  
 * <u>Remove empty droplets:</u>  
-To call real cells from empty droplets, we use the emptyDrops() function from the dropletUtils package, which assesses whether the RNA content associated with a cell barcode is significantly distinct from the ambient background RNA present within each sample. Barcodes with p-value < `emptydrops.fdr` parameter (Benjamini–Hochberg-corrected) are considered as legitimate cells for further analysis.  
+To call real cells from empty droplets, we use the emptyDrops() function from the [dropletUtils](https://bioconductor.org/packages/release/bioc/html/DropletUtils.html) package, which assesses whether the RNA content associated with a cell barcode is significantly distinct from the ambient background RNA present within each sample. Barcodes with p-value < `emptydrops.fdr` parameter (Benjamini–Hochberg-corrected) are considered as legitimate cells for further analysis.  
 Kneeplot and saturation plot are generated during this step.  
 emptyDrops() is applied if the number of droplets is > `droplets.limit` parameter.  
 `emptydrops.retain` parameter is used if emptyDrops() fails, to consider all droplets with a number of UMI above this value as a cell.
@@ -37,9 +37,9 @@ Remove bad quality cells (thanks to the Droplets_QC_GE previous step), compute c
 * <u>Filtering:</u>  
 The filtering is carried out thanks to the new setting thresholds.
 * <u>Cell Cycle:</u>  
-Cell cycle scoring of each cell is performed using two methods : the CellcycleScoring() function from the Seurat package, and the cyclone() function from Scran.
+Cell cycle scoring of each cell is performed using two methods : the CellcycleScoring() function from the [Seurat](https://satijalab.org/seurat/) package, and the cyclone() function from [Scran](https://bioconductor.org/packages/release/bioc/html/scran.html).
 * <u>Doublets:</u>   
-Barcodes corresponding to doublet cells are identified using two methods: scDblFinder using default parameters, and scds with its hybrid method using default parameters.  
+Barcodes corresponding to doublet cells are identified using two methods: [scDblFinder](https://bioconductor.org/packages/release/bioc/html/scDblFinder.html) using default parameters, and [scds](https://www.bioconductor.org/packages/release/bioc/html/scds.html) with its hybrid method using default parameters.  
 Doublets are removed by one method, by the unions of the 2 methods, or not removed according, to the `doublets.filter.method` parameter.  
 A quick end of analysis is perform until technical biases graph to manually verified that the cells identified as doublets did not systematically correspond to cells in G2M phase ('LogNormalize', 'pca', '15' dimensions and '0.8' for the resolution).
 
@@ -50,25 +50,25 @@ Normalize data, reduce dimensions, and make plots to help to choose the number o
 
 * <u>Normalization:</u>  
   * LogNormalize:  
-The LogNormalize method is used to normalize, scale data and select `features.n` Highly Variable Genes. Bias factors are not regressed with this method. If person residuals are required for dimension reduction method, there are calculated during the dimension reduction step thanks to scale.data() function of Seurat.
+The LogNormalize method is used to normalize, scale data and select `features.n` Highly Variable Genes. Bias factors are not regressed with this method. If person residuals are required for dimension reduction method, there are calculated during the dimension reduction step thanks to scale.data() function of [Seurat](https://satijalab.org/seurat/).
   * SCTranform:  
-The SCTransform normalization method is used to normalize, scale, select `features.n` Highly Variable Genes and regress out bias factors (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter). Person residuals from this regression is used for dimension reduction by 'pca'.
+The [SCTransform](https://satijalab.org/seurat/articles/sctransform_vignette.html) normalization method is used to normalize, scale, select `features.n` Highly Variable Genes and regress out bias factors (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter). Person residuals from this regression is used for dimension reduction by 'pca'.
 
 * <u>Dimension Reduction:</u>  
   * pca:  
 pca (Principal component analysis) is a common method to reduce the dimensions of data. Here it is applied on person residuals computed of the `features.n` Highly Variable Genes.
   * scbfa:  
-scBFA is a Binary Factor Analysis model based on feature detection patterns alone (and ignoring feature quantification measurements). This model allows user to pass into a cell level covariate matrix to regress biases (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter). `vtr.scale` parameter allows to center numerical biaises to regress.
+[scBFA](https://www.bioconductor.org/packages/release/bioc/html/scBFA.html) is a Binary Factor Analysis model based on feature detection patterns alone (and ignoring feature quantification measurements). This model allows user to pass into a cell level covariate matrix to regress biases (number of detected genes, proportion of mitochondrial transcripts, proportion of ribosomal transcripts and/or proportion of mechanical stress response transcripts set in `vtr` parameter). `vtr.scale` parameter allows to center numerical biaises to regress.
 Here scbfa is applied on raw expression (non-normalized) of the `features.n` Highly Variable Genes.
   * bpca:  
-bpca (Binary PCA) is a PCA based on feature detection patterns alone. As scbfa, user can pass biases into a cell level covariate matrix to regress them (set in `vtr` parameter). `vtr.scale` parameter allows to center numerical biaises to regress.
+[bpca](https://www.bioconductor.org/packages/release/bioc/html/scBFA.html) (Binary PCA) is a PCA based on feature detection patterns alone. As scbfa, user can pass biases into a cell level covariate matrix to regress them (set in `vtr` parameter). `vtr.scale` parameter allows to center numerical biaises to regress.
 bpca is applied on raw expression (non-normalized) of the `features.n` Highly Variable Genes.
   * mds:  
 mds (Multidimensional scaling)
 
 * <u>Choose the number of dimension to keep and the resolution:</u>  
 The number of dimensions to keep for further analysis is evaluated by assessing a range of reduced spaces (`dims.min`, `dims.max` and `dims.steps`). For each generated space, Louvain clustering of cells is performed using a range of values for the resolution parameter (`res.min`,`res.max` and `res.steps`).  
-The optimal space is manually evaluated as the one combination of kept dimensions and clustering resolution resolving the best structure (clusters homogeneity and compacity) in a Uniform Manifold Approximation and Projection space (UMAP). Additionaly, we can use the clustree method to assess if the selected optimal space corresponds to a relatively stable position in the clustering results tested for these dimensions/resolution combinations.
+The optimal space is manually evaluated as the one combination of kept dimensions and clustering resolution resolving the best structure (clusters homogeneity and compacity) in a Uniform Manifold Approximation and Projection space (UMAP). Additionaly, we can use the [clustree](https://cran.r-project.org/web/packages/clustree/index.html) method to assess if the selected optimal space corresponds to a relatively stable position in the clustering results tested for these dimensions/resolution combinations.
 
 ## Clust_Markers_Annot_GE
 ### Goal:
@@ -77,10 +77,12 @@ Make the final clustering, the cell types annotation, the identification of mark
 * <u>Clustering:</u>  
 The clustering is performed by Louvain algorithm with `keep.dims` first dimensions and `keep.res` for the resolution.
 * <u>Cell types annotation:</u>  
-An automatic annotation of cell types is perfom by SingleR (with fine-tuning step) and ClustifyR, using packages built-in references. It labels clusters (or cells) from a dataset based on similarity (Spearman correlation score) to a reference dataset with known labels.  
-The labels with a correlation score greater than `sr.minscore` for SingleR or greater than `cfr.minscore` for ClustifyR are kept.
+An automatic annotation of cell types is perfom by [SingleR](https://bioconductor.org/packages/release/bioc/html/SingleR.html) (with fine-tuning step) and [ClustifyR](https://github.com/rnabioco/clustifyr) based on genes expression, using packages built-in references. It labels clusters (or cells) from a dataset based on similarity (Spearman correlation score) to a reference dataset with known labels.  
+The labels with a correlation score greater than `sr.minscore` for SingleR or greater than `cfr.minscore` for ClustifyR are kept.  
+The automatic annotation is also performed by [Cell-ID](https://github.com/RausellLab/CelliD), based on marker genes, using [panglao](https://panglaodb.se/) database.
+You can add your references thanks to `custom.sce.ref` (for expression references) and `custom.markers.ref` (for marker genes references) parameters.
 * <u>Markers genes:</u>  
-Marker genes for Louvain clusters are identified through a « one versus all others » differential analysis using the Wilcoxon test through the FindAllMarkers() function from Seurat, considering only genes with a minimum log fold-change of 0.5 in at least 75 % of cells from one of the groups compared, and FDR-adjusted p-values <0.05 (Benjaminin-Hochberg method).
+Marker genes for Louvain clusters are identified through a « one versus all others » differential analysis using the Wilcoxon test through the FindAllMarkers() function from [Seurat](https://satijalab.org/seurat/), considering only genes with a minimum log fold-change of 0.5 in at least 75 % of cells from one of the groups compared, and FDR-adjusted p-values <0.05 (Benjaminin-Hochberg method).
 * <u>Plots of genes lists provided:</u>  
 All genes provided by files into `markfile` parameter are their expression plotted on the umap.
 
@@ -89,38 +91,38 @@ All genes provided by files into `markfile` parameter are their expression plott
 Make quality control of reads and get the count matrix from fastq files.
 ### How:
 * <u>Reads quality control:</u>  
-Reads quality control is performed using fastqc. The results are grouped by multiqc.  
+Reads quality control is performed using [fastqc](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/). The results are grouped by [multiqc](https://multiqc.info/).  
 * <u>Pseudo-mapping and quantification:</u>  
-Reads are pseudo-mapped to the reference setting (`kindex.adt` and `tr2g.file.adt` paramters) with kallisto using its «bus» subcommand and parameters corresponding to the 10X Chromium scRNA-Seq chemistry set (`sctech` parameter).  
-Barcode correction using whitelist provided by the manufacturer (10X Genomics) and gene-based reads quantification are performed with BUStools.
+Reads are pseudo-mapped to the reference setting (`kindex.adt` and `tr2g.file.adt` paramters) with [kallisto](https://www.kallistobus.tools/) using its «bus» subcommand and parameters corresponding to the 10X Chromium scRNA-Seq chemistry set (`sctech` parameter).  
+Barcode correction using whitelist provided by the manufacturer ([10X Genomics](https://www.10xgenomics.com)) and gene-based reads quantification are performed with [BUStools](https://github.com/BUStools/bustools).
 
 ## Adding_ADT
 ### Goal:
 Merge Gene Expression and ADT expression.
 ### How:
 Count matrix is loaded in R using the BUSpaRse package.
-Only cell barcodes of ADT count matrix corresponding to the cell barcodes of gene expression are kept. Counting table is log-normalize (NormalizeData() function from Seurat), and correlation beetween protein levels and gene expression levels is plotted on UMAP.
+Only cell barcodes of ADT count matrix corresponding to the cell barcodes of gene expression are kept. Counting table is log-normalize (NormalizeData() function from [Seurat](https://satijalab.org/seurat/)), and correlation between protein levels and gene expression levels is plotted on UMAP.
 
 ## Alignment_annotations_TCR_BCR
 ### Goal:
 Make quality control of reads and get the list of clonotypes from fastq files.
 ### How:
 * <u>Reads quality control:</u>  
-Reads quality control is performed using fastqc and assignment to the expected genome species evaluated with fastq-screen. The results are grouped by multiqc.  
+Reads quality control is performed using [fastqc](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) and assignment to the expected genome species evaluated with [fastq-screen](https://www.bioinformatics.babraham.ac.uk/projects/fastq_screen/). The results are grouped by [multiqc](https://multiqc.info/).  
 * <u>Clonotypes Annotation</u>  
-Cell Ranger (10X Genomics) is used to generate single-cell V(D)J sequences and annotations. 
+Cell Ranger ([10X Genomics](https://www.10xgenomics.com)) is used to generate single-cell V(D)J sequences and annotations. 
 
 ## Adding_TCR
 ### Goal:
 Merge Gene Expression and TCR annotation.
 ### How:
-The annotation is merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on TCR chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.
+The annotation is merged with corresponding cell barcode of 5’ gene expression. The [scRepertoire](https://bioconductor.org/packages/release/bioc/html/scRepertoire.html) package is used to process annotation to assign clonotype based on TCR chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the [alakazam](https://alakazam.readthedocs.io/en/stable/) R package.
 
 ## Adding_BCR
 ### Goal:
 Merge Gene Expression and BCR (Ig) annotation.
 ### How:
-The annotation is merged with corresponding cell barcode of 5’ gene expression. The scRepertoire package is used to process annotation to assign clonotype based on Ig chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the alakazam R package.
+The annotation is merged with corresponding cell barcode of 5’ gene expression. The [scRepertoire](https://bioconductor.org/packages/release/bioc/html/scRepertoire.html) package is used to process annotation to assign clonotype based on Ig chains. scRepertoire allows to study contig quantification, contig abundance, contig length, clonal space homeostasis, clonal proportion, clonal overlap beetween clusters and diversity. Physicochemical properties of the CDR3, based on amino-acid sequences, is determined by the [alakazam](https://alakazam.readthedocs.io/en/stable/) R package.
 
 ***
 
@@ -256,4 +258,4 @@ As integration analysis, BCR clonotypes are comparable.
 ### Goal:
 Get a cerebro file to upload in the R Shiny Cerebro app.
 ### How:
-Cerebro, cell report browser, is an AppShiny which allows users to interactively visualize various parts of single cell transcriptomics analysis without requiring bioinformatics expertise. This package is also used to identify most expressed genes, and to compute pathway enrichment on marker genes (based on the Enrichr API) and Gene Set Enrichment Analysis (uses the Gene Set Variation Analysis method in combination with additional statistics as published by Diaz-Mejia et. al.(Diaz-Mejia JJ, Meng EC, Pico AR et al. Evaluation of methods to assign cell type labels to cell clusters from single-cell RNA-sequencing data [version 3; peer review: 2 approved, 1 approved with reservations]. F1000Research 2019, 8(ISCB Comm J):296 (https://doi.org/10.12688/f1000research.18490.3))) from the MSigDB (H collection : hallmark gene sets).
+[Cerebro](https://romanhaa.github.io/cerebroApp/), cell report browser, is an AppShiny which allows users to interactively visualize various parts of single cell transcriptomics analysis without requiring bioinformatics expertise. This package is also used to identify most expressed genes, and to compute pathway enrichment on marker genes (based on the Enrichr API) and Gene Set Enrichment Analysis (uses the Gene Set Variation Analysis method in combination with additional statistics as published by Diaz-Mejia et. al.(Diaz-Mejia JJ, Meng EC, Pico AR et al. Evaluation of methods to assign cell type labels to cell clusters from single-cell RNA-sequencing data [version 3; peer review: 2 approved, 1 approved with reservations]. F1000Research 2019, 8(ISCB Comm J):296 (https://doi.org/10.12688/f1000research.18490.3))) from the MSigDB (H collection : hallmark gene sets).

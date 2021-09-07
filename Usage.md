@@ -30,3 +30,15 @@ snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Sn
 NB: The first utilisation can take some time because of the installation of conda sub-environment (automatic).
 
 # See results on cerebro Application
+
+[Cerebro](https://romanhaa.github.io/cerebroApp/), cell report browser, is an AppShiny which allows users to interactively visualize various parts of single cell transcriptomics analysis without requiring bioinformatics expertise.  
+At the end of your analysis, you can generate a cerebro object to load it into cerebroApp.  
+
+You can use cerebro under R:
+```
+#to install cerebro:
+if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
+BiocManager::install("romanhaa/cerebroApp")
+#to launch cerebro:
+cerebroApp::launchCerebro()
+```

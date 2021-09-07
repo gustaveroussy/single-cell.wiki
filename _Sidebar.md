@@ -46,7 +46,7 @@
   * [Flamingo](https://github.com/gustaveroussy/single-cell/wiki/Installation#installation-on-flamingo-the-grs-computing-cluster)  
   * [Local](https://github.com/gustaveroussy/single-cell/wiki/Installation#manual-installation-on-your-local-machine)
   * [Cerebro Visualization](https://github.com/gustaveroussy/single-cell/wiki/Usage#see-results-on-cerebro-application)
-</details>)
+</details>
 
 
 <details>

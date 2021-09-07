@@ -1,6 +1,6 @@
 # Usage on Flamingo, the GR's computing cluster
 
-1. make the parameters file according to your needs (configfile: see Parameters files section)
+1. make the parameters file according to your needs (configfile: see [Configuration](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file) section)
 2. indicate the path to this file in the path_to_configfile variable
 3. run the snakemake command
 ```
@@ -15,7 +15,7 @@ NB: The first utilisation can take some time because of the installation of cond
 
 # Usage on your local machine
 
-1. make the parameters file according to your needs (configfile: see Parameters files section)
+1. make the parameters file according to your needs (configfile: see [Configuration](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file) section)
 2. indicate the path to this file in the path_to_configfile variable
 3. indicate the path to this pipeline in the path_to_pipeline variable
 4. run the snakemake command
@@ -28,3 +28,5 @@ path_to_pipeline="<path/to/single-cell>"
 snakemake --profile ${path_to_pipeline}/profiles/local -s ${path_to_pipeline}/Snakefile --configfile ${path_to_configfile}
 ```
 NB: The first utilisation can take some time because of the installation of conda sub-environment (automatic).
+
+# See results on cerebro Application

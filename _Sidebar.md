@@ -74,6 +74,7 @@
     * [Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Parameter-file#adding_bcr)
   * [Additional files](https://github.com/gustaveroussy/single-cell/wiki/Additional-files)
     * [Markfile](https://github.com/gustaveroussy/single-cell/wiki/Additional-files#1-the-markfile-for-clust_markers_annot_ge-step)
+    * [Custom references](https://github.com/gustaveroussy/single-cell/wiki/Additional-files#1-the-markfile-for-clust_markers_annot_ge-step)
     * [Metadata file](https://github.com/gustaveroussy/single-cell/wiki/Additional-files#2-the-metadata-for-all-gene-expression-_ge-steps)
 </details>
 

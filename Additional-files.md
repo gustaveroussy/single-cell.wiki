@@ -25,7 +25,7 @@ It is a excel file (.xslx), composed of 2 columns: the first contains the names 
 
 You can put as many genes and have as many files as you want.
 
-## 2. The custom references a" for Clust_Markers_Annot_GE, Int_Clust_Markers_Annot_GE and Grp_Clust_Markers_Annot_GE steps
+## 2. The custom references for Clust_Markers_Annot_GE, Int_Clust_Markers_Annot_GE and Grp_Clust_Markers_Annot_GE steps
 You can make your own references to annotate cells and clusters.
 
 Two kinds of references are accepted:

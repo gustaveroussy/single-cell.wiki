@@ -123,3 +123,40 @@ sample2_GE;10X;COND
 You can put as many files as you want. They will be processed in the order listed.  
 Warning: if a column is present in several files, it will be overwritten.  
 Warning: the metadata file must contain all the cellular barcodes (or orig.ident), present in the analyzed samples, but the metadata file can contain information on the non-analyzed samples.  
+
+
+
+## 4. Make the ADT reference index
+
+You need the list of protein names and sequence of the ADT tag (example with 3 proteins).
+
+#### 1. Make the fasta file
+<details>
+   <summary>INDEX_ADT/ADT.fa</summary>
+
+```
+>CD3
+CTCATTGTAACTCCT
+>CD19
+CTGGGCAATTACTCG
+>CD45RA
+TCAATCCTTCCGCTT
+```
+</details>
+
+#### 2. Make the tr2gs file
+<details>
+   <summary>/INDEX_ADT/ADT_tr2gs.txt</summary>
+
+```
+transcript gene gene_name
+CD3 CD3 CD3
+CD19 CD19 CD19
+CD45RA CD45RA CD45RA
+```
+</details>
+
+#### 3. Make the index
+```
+kallisto index 'ADT.fa' -i 'ADT.kidx' --kmer-size=15
+```

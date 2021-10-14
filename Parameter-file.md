@@ -10,7 +10,8 @@ This file is organized in 2 parts:
 
 | Name | Description | Example | Default value | Possible values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| `steps` | steps to run | ["Alignment_countTable_GE","Droplets_QC_GE","Filtering_GE"] | No default value | "Alignment_countTable_GE", "Alignment_countTable_ADT", "Alignment_annotations_TCR_BCR", "Droplets_QC_GE", "Filtering_GE", "Norm_DimRed_Eval_GE", "Clust_Markers_Annot_GE", "Adding_ADT", "Adding_TCR", "Adding_BCR", "Cerebro" |
+| `Steps` | steps to run | ["Alignment_countTable_GE","Droplets_QC_GE","Filtering_GE"] | No default value | "Alignment_countTable_GE", "Alignment_countTable_ADT", "Alignment_annotations_TCR_BCR", "Droplets_QC_GE", "Filtering_GE", "Norm_DimRed_Eval_GE", "Clust_Markers_Annot_GE", "Adding_ADT", "Adding_TCR", "Adding_BCR", "Cerebro" |
+| `Tmp` | temporary directory | "/mnt/beegfs/scratch/m_aglave/tmp/" | /tmp | NA |
 
 Note: to have more details on steps, see Pipeline details page of the wiki.
 

@@ -202,7 +202,7 @@ Note: to have more details on steps, see Pipeline details page of the wiki.
 | `eval.markers` | list of genes to evaluate normalization and dimension reduction | "GAPDH,CD4,CD8A,CD24,CTLA4" | No default value | NA |
 | `min.cells` | minimum number of cells that samples must have to be included in the analysis | 1000 | 0 | NA |
 | `integration.method` | name of integration method | "Seurat" | No default value | "Seurat","scbfa","Harmony","Liger" |
-| `batch.vtr` | list of batch biases to correct thanks to the integration | "orig.ident" | No default value | all column names in metadata; no need with `Seurat` integration |
+| `vtr.batch` | list of batch biases to correct thanks to the integration | "orig.ident" | No default value | all column names in metadata; no need with `Seurat` integration |
 | `features.n` | number of High Variable Genes to consider | 3000 | 2000 | NA |
 | `norm.method` | name of normalization method | "LogNormalize" | "SCTransform" | "LogNormalize","SCTransform" or NULL with `Seurat` integration |
 | `dimred.method` | name of dimension reduction method | "scbfa" | "pca" | "scbfa","bpca","pca","mds" |

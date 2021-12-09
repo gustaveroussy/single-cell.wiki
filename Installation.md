@@ -56,6 +56,7 @@ Or:
         singularity build single_cell_TCR_BCR.simg single_cell_TCR_BCR.def
         singularity build single_cell_oldcerebro.simg single_cell_oldcerebro.def
 ```
+Note: il you can't build singularity images, you can download ot here: https://zenodo.org/record/5769147#.YbHd5YOYXCI and put them in /single-cell/envs/singularity/ folder.
 
 ## Installation of the working environment
 You need a working environment with:

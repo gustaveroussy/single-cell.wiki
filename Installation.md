@@ -60,7 +60,7 @@ Or:
         wget "https://zenodo.org/record/5769147/files/single_cell_oldcerebro.simg?download=1"
         wget "https://zenodo.org/record/5769147/files/single_cell_TCR_BCR.simg?download=1"
 ```
-Note: you can also recompile singularity image with singularity tool:
+Note: you can also recompile singularity image with singularity tool (singularity can be installed thanks to the "Installation of working environment" next section):
 ```
         cd  ../../envs/singularity/ #from WHITELISTS folder
         singularity build single_cell.simg single_cell.def
@@ -68,8 +68,6 @@ Note: you can also recompile singularity image with singularity tool:
         singularity build single_cell_oldcerebro.simg single_cell_oldcerebro.def
 
 ```
-Note: singularity can be installed thanks to the "Installation of working environment" next section)
-
 ## Installation of the working environment
 You need a working environment with:
 - python (version 3.8.5)

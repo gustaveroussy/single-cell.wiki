@@ -32,12 +32,14 @@ To download this workflow you can use 2 methods:
         cd single-cell/resources/WHITELISTS/
         gunzip 3M-february-2018.txt.gz
 ```
-4. build singularity environment (singularity can be installed thanks to the "Installation of working environment" next section):
+4. donwload singularity environments:
 ```
         cd  ../../envs/singularity/ #from WHITELISTS folder
-        singularity build single_cell.simg single_cell.def
-        singularity build single_cell_TCR_BCR.simg single_cell_TCR_BCR.def
-        singularity build single_cell_oldcerebro.simg single_cell_oldcerebro.def
+        wget "https://zenodo.org/record/5769147/files/single_cell.simg?download=1"
+        wget "https://zenodo.org/record/5769147/files/single_cell_DE.simg?download=1"
+        wget "https://zenodo.org/record/5769147/files/single_cell_integration.simg?download=1"
+        wget "https://zenodo.org/record/5769147/files/single_cell_oldcerebro.simg?download=1"
+        wget "https://zenodo.org/record/5769147/files/single_cell_TCR_BCR.simg?download=1"
 ```
 
 Or:
@@ -49,14 +51,24 @@ Or:
         cd single-cell/resources/WHITELISTS/
         gunzip 3M-february-2018.txt.gz
 ```
-4. build singularity environment (singularity can be installed thanks to the "Installation of working environment" next section):
+4. donwload singularity environments:
+```
+        cd  ../../envs/singularity/ #from WHITELISTS folder
+        wget "https://zenodo.org/record/5769147/files/single_cell.simg?download=1"
+        wget "https://zenodo.org/record/5769147/files/single_cell_DE.simg?download=1"
+        wget "https://zenodo.org/record/5769147/files/single_cell_integration.simg?download=1"
+        wget "https://zenodo.org/record/5769147/files/single_cell_oldcerebro.simg?download=1"
+        wget "https://zenodo.org/record/5769147/files/single_cell_TCR_BCR.simg?download=1"
+```
+Note: you can also recompile singularity image with singularity tool:
 ```
         cd  ../../envs/singularity/ #from WHITELISTS folder
         singularity build single_cell.simg single_cell.def
         singularity build single_cell_TCR_BCR.simg single_cell_TCR_BCR.def
         singularity build single_cell_oldcerebro.simg single_cell_oldcerebro.def
+
 ```
-Note: il you can't build singularity images, you can download ot here: https://zenodo.org/record/5769147#.YbHd5YOYXCI and put them in /single-cell/envs/singularity/ folder.
+Note: singularity can be installed thanks to the "Installation of working environment" next section)
 
 ## Installation of the working environment
 You need a working environment with:

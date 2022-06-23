@@ -407,7 +407,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analy
 
 ## 2- Interpretation of results:
 
-### Filtering
+### Filtering:
 #### Histograms:
 *Provided by the Filtering_GE step.*
 <details>
@@ -614,7 +614,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analy
 
 ## 3- Interpretation of results:
 
-### Normalization, Dimension Reduction and Clustering
+### Normalization, Dimension Reduction and Clustering:
 #### Correlation graph:
 *Provided by the Norm_DimRed_Eval_GE step.*
 <details>
@@ -703,7 +703,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analy
 
 ## 4- Interpretation of results:
 
-### Normalization, Dimension Reduction and Biases
+### Normalization, Dimension Reduction and Biases:
 #### Correlation graph:
 *Provided by the Norm_DimRed_Eval_GE step.*
 <details>
@@ -716,7 +716,7 @@ Here the correction is not very convincing, the regressed bias seems to be even 
 Only the correlation with ribosomal RNA shows a decrease at dimension 5, but remains stable for the other dimensions.  
 In the end, this regression doesn't bring any improvement, so it is better to continue with the uncorrected version (**If you have any doubt about the correction, it is better not to correct.**).
 
-### Dimensions and Clustering
+### Dimensions and Clustering:
 #### UMAPs graph:
 *Provided by the Norm_DimRed_Eval_GE step.*
 <details>
@@ -872,7 +872,7 @@ It is important to know that choosing a low number of dimensions will not captur
 To choose the right number of dimensions, I look at the umap with a resolution of 1.2 (high resolution), then I choose 2 or 3 numbers of dimensions to keep (depending on the degradation of the umap), then I look at their lower resolution. The evolution of the number of clusters must increase (with the increase of the resolution) and remain coherent for the same number of dimensions (no cells which constantly change cluster, or clusters which appear then disappear). This verification can also be done by the clustree plot.
 
 
-#### clustree plots
+#### Clustree plots:
 The clutree plot is a tree plot to observe the influence of a parameter on the results.  
 Here we measure the evolution of the membership of cells to a cluster:  
 * the resolution is fixed and the number of dimensions to keep evolves:
@@ -1201,7 +1201,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analy
 ## 5- Interpretation of results:
 
 ### Clustering:
-#### final umap with clusters:
+#### Final umap with clusters:
 *Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca_uMAP_dim35_res1.2.png</summary>
@@ -1217,7 +1217,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analy
 
 These graphs correspond to the 2D and 3D umaps of the data with the assignment of cells to their cluster. It corresponds to the umap chosen in the previous step.  
 
-#### final umap with biases:
+#### Final umap with biases:
 *Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/technical/sc5p_v2_hs_PBMC_1k_5gex_GE_technical_MULTI_ALL_uMAPs.png</summary>
@@ -1237,8 +1237,8 @@ We can see no doublets and the attribution of the cell cycle is not specific to 
 * If there was a correlation between the clusters and a bias, we should go back to the normalization and dimension reduction step to correct the bias (unless the correction worsens the phenomenon, in which case there is no solution, the results must be interpreted with full knowledge of the facts).  
 * The other graphs in this folder (technical) are not really usefull, they correspond to the grouped graphs.  
 
-### Marker genes of clusters
-#### Upsetplot
+### Marker genes of clusters:
+#### Upsetplot:
 *Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_upset_all.png</summary>
@@ -1257,7 +1257,7 @@ Here you can see the number of marker genes specific to a cluster and the number
 So if 2 clusters share all their marker genes, it is a single cell type so the resolution chosen for clutering was too high.
 For example, cluster 6 has only 2 specific marker genes, but it shares 5 marker genes with cluster 7 and cluster 8, it shares 4 with 8 only and 1 with 7 only. Of the 21 marker genes identified for cluster 6, only 2 are specific for cluster 6.
 
-#### Table file
+#### Table file:
 *Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_SCT_pca.35_res.1.2_findmarkers_all.txt</summary>
@@ -1285,7 +1285,7 @@ This table lists all the marker genes for each cluster (comparison one cluster a
 * log2FC > 0.5 (positif log2FC only),
 * pct.1 or pct.2 > 0.75 (pct.x: percentage of cells in the group x expressing the tested gene (example: 0.75 corresponds to 75% of cells); min.pct: threshold used for pct.1 and pct.2).
 
-#### Heatmap
+#### Heatmap:
 *Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/sc5p_v2_hs_PBMC_1k_5gex_GE_findmarkers_top10_heatmap.png</summary>
@@ -1298,7 +1298,7 @@ This allows to verify that a marker gene is quite specific for a cluster and is 
 Here we can confirm that clusters 6 and 7 are very close at the expression level, as are clusters 2 and 3.
 For example, close clusters can be the same cell type in 2 different activity states.
 
-#### Violinplot
+#### Violinplot:
 *Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/found_markers/</summary>
@@ -1383,7 +1383,7 @@ The very small group with 2-3 cells at the bottom of the graph seems to express 
 * The other graphs in this folder (markers) correspond to the grouped graphs by signature or not grouped graphs. 
 * The tracing of gene expression can also be done via the cerebro application.  
 
-### Annotations
+### Annotations:
 *Provided by the Clust_Markers_Annot_GE step.*
 
 <details>
@@ -1423,8 +1423,8 @@ By cross-checking the results with the Markfile we can conclude that:
 * the small group with 10 cells at the top of the cluster 4 may be Dendritic Cells.
 
 
-### ADT
-#### Comparison gene expression and protein level plot
+### ADT:
+#### Comparison gene expression and protein level plot:
 *Provided by the Adding_ADT step.*
 
 <details>
@@ -1446,7 +1446,7 @@ This plot shows exactly the same things, but with a legend cutoff (default param
 
 For example we can see an improvement of the graph for the CD19 protein which shows less non-specific expression with the legend cutoff, although the default parameter is not sufficient to remove all the background noise. It should probably be increased the `ADT.min.cutoff` parameter.  
 
-### TCR
+### TCR:
 *Provided by the Adding_TCR step.*
 
 There are several ways to define a clonotype:
@@ -1455,8 +1455,8 @@ There are several ways to define a clonotype:
 * aa: use the amino acid sequence of the CDR3 region.
 * gene+nt: use the genes comprising the TCR + the nucleotide sequence of the CDR3 region for T cells. This is the proper definition of clonotype.
 
-#### Global analysis
-##### Productivity of receptors
+#### Global analysis:
+##### Productivity of receptors:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/QC_quantif.png</summary>
 
@@ -1467,7 +1467,7 @@ This group of graphs represents the number of productive receptors (functional r
 
 Here there are more productive than non-productive receptors and most cells have only one receptor. This result is consistent with the usual results.
 
-##### Unique Contigs Quantification
+##### Unique Contigs Quantification:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/quantUniqueContig.png</summary>
 
@@ -1479,7 +1479,7 @@ This group of graphs represents the number of different (unique) clonotypes in t
 Here, we can observe that almost all contigs are present in a single copy (they are unique), regardless of the definition of clonotypes chosen. This is a special case, because often there are not only unique clonotypes at the level of the TCRs, even if they are mostly unique.  
 For clonotypes defined only by their gene, we observe 444 unique contigs out of a total of 451 contigs.  
 
-##### Clonotypes Abundance
+##### Clonotypes Abundance:
 
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/abundanceContig.png</summary>
@@ -1494,7 +1494,7 @@ In a classical case, these graphs present rather a decreasing exponential, becau
 
 For the clonotypes defined only by their gene, if we group these results with those of the quantification of the unique contigs, there are 7 contigs (451-44) present in 2 cells (2 cells maximum according to the abundance).  
 
-##### Clonal Space Homeostasis
+##### Clonal Space Homeostasis:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clhomeo.png</summary>
 
@@ -1508,7 +1508,7 @@ Here all clonotypes are present in a single copy (unique) so they are present in
 2 copy / 450 total clonotypes = 0.0044 so Medium.  
 There are no clonotypes more represented (Hyperexpanded) and others under-represented (Rare).  
 
-##### Clonal Proportion
+##### Clonal Proportion:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clprop.png</summary>
 
@@ -1522,7 +1522,7 @@ Here we find that the [1:10] (10 most represented clonotype) contains 11 cells: 
 For the clonotypes defined only by their gene, we observe that the [1:10] (10 most represented clonotype) contains 17 cells: 3 with a unique clonotype and 7 pairs of cells with the same clonotype.  
 The decomposition into 9+1x2, and 3+7x2 is deduced thanks to the abundance graphs.  
 
-##### Clonotypes Frequencies
+##### Clonotypes Frequencies:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1546,7 +1546,7 @@ The frequency represents the number of cells that contain the clonotype based on
 Here, we can confirm that there is one clonotype present in 2 cells and that the other clonotypes are present in only one cell.  
 The localization of clonotypes on the umap confirms the T cell annotation of the clusters. We also observe that not all T cells have an identified TCR.
 
-##### CDR3 Length        
+##### CDR3 Length:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/lengthContig.png</summary>
 
@@ -1557,7 +1557,7 @@ This graph represents the length distribution of the CDR3 sequences (combined or
 
 The interpretation of this type of graph depends on the biological context.
 
-##### Clonotypes Decomposition
+##### Clonotypes Decomposition:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/cloneType.png</summary>
 
@@ -1568,7 +1568,7 @@ This group of graphs represents several umap with the location of each part of t
 
 The interpretation of this type of graph depends on the biological context.
 
-##### Diversity
+##### Diversity:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/cldiv.png</summary>
 
@@ -1580,7 +1580,7 @@ It is provided by 4 metrics:  Shannon, inverse Simpson,  Chao1, and Abundance-ba
 
 The interpretation of this type of graph depends on the biological context.
 
-##### Physicochemical Properties
+##### Physicochemical Properties:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/aaProperties.png</summary>
 
@@ -1592,8 +1592,8 @@ This group of graphs represents a list the physicochemical properties of the ami
 The interpretation of this type of graph depends on the biological context.
 
 
-#### Clusters analysis
-##### Unique Contigs Quantification
+#### Clusters analysis:
+##### Unique Contigs Quantification:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1603,7 +1603,7 @@ The interpretation of this type of graph depends on the biological context.
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
 
-##### Clonotypes Abundance
+##### Clonotypes Abundance:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/abundanceContig.png</summary>
 
@@ -1612,7 +1612,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
-##### Clonal Space Homeostasis
+##### Clonal Space Homeostasis:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clhomeosc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1621,7 +1621,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
-##### Clonal Proportion
+##### Clonal Proportion:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clpropsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1630,7 +1630,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
-##### Clonotypes Frequencies
+##### Clonotypes Frequencies:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/Frequency_top_10_clust0_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1663,7 +1663,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
-##### Overlap
+##### Overlap:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1711,7 +1711,7 @@ The tables present the number and the sequence of common clonotypes between the 
 According to the graph, for the clonotypes defined only by their gene, 7.7% of clonotypes from cluster 7 are shared by the clusters 0; and there is no shared clonotypes between the clusters 0 and 6.  
 According to the text file with the clonotypes defined only by their gene, 2 clonotypes are shared by the clusters 0 and 7; and there is no shared clonotypes between the clusters 0 and 6.  
 
-##### Diversity
+##### Diversity:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/clust_cldivsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1720,7 +1720,7 @@ According to the text file with the clonotypes defined only by their gene, 2 clo
 
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
-##### Physicochemical Properties
+##### Physicochemical Properties:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Clusters_analysis/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1730,7 +1730,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 This group of graphs are similar to that of the globale analysis, but by clusters, so the interpretation is similar too.
 
 
-### BCR
+### BCR:
 *Provided by the Adding_BCR step.*
 
 ```
@@ -1740,7 +1740,7 @@ The results provided for the BCRs are the same as for the TCR analysis. So I wil
 We observe that all the clonotypes are unique except one. In addition, the clonotypes colocalize well with the cluster of B lymphocytes identified with the annotation.  
 Cluster analysis is not very interesting because we have only one cluster of B lymphocytes in this sample.  
 
-### Cerebro
+### Cerebro:
 *Provided by the Cerebro step.*
 ```
 /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/sc5p_v2_hs_PBMC_1k_5gex_GE_SCTransform_pca_35_1.2_ADT_TCR_BCR.crb

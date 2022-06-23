@@ -70,7 +70,7 @@ The Grp_Norm_DimRed_Eval_GE step corresponds to the Norm_DimRed_Eval_GE step but
 The results, their interpretations, and their conclusions, are similar to those described in the Norm_DimRed_Eval_GE section of the individual sample analysis.
 Thus, I would develop the analysis succinctly. For more details, please refer to the section [Normalization, Dimension Reduction, Biases and Clustering Evaluation of Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#normalization-dimension-reduction-and-clustering).
 
-### Integration, Normalization and Dimension Reduction
+### Merge, Normalization and Dimension Reduction
 #### Correlation graph:
 *Provided by the Grp_Norm_DimRed_Eval_GE step.*
 <details>

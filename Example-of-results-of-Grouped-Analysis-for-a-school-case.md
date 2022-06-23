@@ -1,4 +1,4 @@
-# Make the grouped analysis
+# Make the grouped analysis:
 
 
 ## 1- Make the Configuration Parameter file:
@@ -70,7 +70,7 @@ The Grp_Norm_DimRed_Eval_GE step corresponds to the Norm_DimRed_Eval_GE step but
 The results, their interpretations, and their conclusions, are similar to those described in the Norm_DimRed_Eval_GE section of the individual sample analysis.
 Thus, I would develop the analysis succinctly. For more details, please refer to the section [Normalization, Dimension Reduction, Biases and Clustering Evaluation of Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#normalization-dimension-reduction-and-clustering).
 
-### Merge, Normalization and Dimension Reduction
+### Merge, Normalization and Dimension Reduction:
 #### Correlation graph:
 *Provided by the Grp_Norm_DimRed_Eval_GE step.*
 <details>
@@ -83,7 +83,7 @@ This graph represent the correlation between potential biases and each dimension
 Here, we choose to keep the individual normalizations (to compare this results with the results of the integration) so we can't correct biases (we will be able to estimate the impact of the biases on the final umap results).
 There appears to be a correlation between the levels of RNA encoding ribosomal proteins, the levels of stress RNA and the number of transcripts, with the dimensions.
 
-### Dimensions and Clustering
+### Dimensions and Clustering:
 #### UMAPs graph:
 *Provided by the Grp_Norm_DimRed_Eval_GE step.*
 <details>
@@ -234,7 +234,7 @@ As usual, to identify the number of dimensions to keep for clustering as well as
 We have to look at all the umaps and choose the one that seems to be the most "beautiful": cluster well isolated from each other, cells well grouped within its cluster.
 As in the integrated analysis, we know ​​the expected number of clusters because we performed the individual analysis of each sample, so we know the cell types (or cell subtypes) present.
 
-#### clustree plots
+#### Clustree plots:
 The clutree plot is a tree plot to observe the influence of a parameter on the results.
 Here we measure the evolution of the membership of cells to a cluster:
 * the resolution is fixed and the number of dimensions to keep evolves:
@@ -492,7 +492,7 @@ sbatch /mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grou
 ## 2- Interpretation of results:
 
 ### Clustering:
-#### final umap with clusters:
+#### Final umap with clusters:
 *Provided by the Grp_Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/sc5p_v2_hs_PBMC_Grp_keep_SCT_pca_uMAP_dim25_res0.4.png</summary>
@@ -524,7 +524,7 @@ These graphs correspond to the umap of the data with the assignment of cells to 
 
 We observe that the cells of the 2 samples are NOT present in all the clusters. There is a batch effect! The cluster 7 only belongs to sample sc5p_v2_hs_PBMC_1k_5gex_GE, and the clusters 1 and 3 only belong to sample sc5p_v2_hs_PBMC_10k_5gex_GE.
 
-#### final umap with biases:
+#### Final umap with biases:
 *Provided by the Grp_Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/technical/sc5p_v2_hs_PBMC_Grp_keep_technical_MULTI_ALL_uMAPs.png</summary>
@@ -537,8 +537,8 @@ This group of graphs corresponds to the plotting of biases on the umap. The goal
 The interpretation is similar to that of the [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#final-umap-with-biases) step.
 Here, there does not seem to be any influence of mitochondrial RNAs, nor of the cell cycle. We can observe a potential effect of the RNAs which code for ribosomal proteins, but we can't correct this effect because we kept the individual normalizations (and remember: the correction of this bias depends on the studied biological process). Also, we can observe a cell of cluster 12 which appears to be highly stressed (like in integrated results).
 
-### Marker genes of clusters
-#### Upsetplot
+### Marker genes of clusters:
+#### Upsetplot:
 *Provided by the Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/found_markers/sc5p_v2_hs_PBMC_Grp_keep_findmarkers_upset_all.png</summary>
@@ -554,7 +554,7 @@ Here, there does not seem to be any influence of mitochondrial RNAs, nor of the 
 
 As in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#upsetplot) step, here you can see the number of marker genes specific to a cluster and the number of marker genes shared between several clusters (the first graph matches all the results and the second graphs matches the 10 marker genes with the highest logFC for each cluster).
 
-#### Table file
+#### Table file:
 *Provided by the Grp_Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/found_markers/sc5p_v2_hs_PBMC_Grp_keep_SCT_pca.29_res.0.6_findmarkers_all.txt</summary>
@@ -580,7 +580,7 @@ As in [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki
 * avg_log2FC > 0,5 (positif log2FC only),
 * pct.1 or pct.2 > 0,75 (pct.x: percentage of cells in the group x expressing the tested gene (example: 0,75 corresponds to 75% of cells); min.pct: threshold used for pct.1 and pct.2).
 
-#### Heatmap
+#### Heatmap:
 *Provided by the Grp_Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/found_markers/sc5p_v2_hs_PBMC_Grp_keep_findmarkers_top10_heatmap.png</summary>
@@ -593,7 +593,7 @@ The heatmap represents the expression of the 10 best marker genes in logFC for e
 Here, we observe that clusters 1, 2,3 and 7 are similar, even if they have a few genes with different expression,so maybe they are the same cell type (thanks to the integration analysis, we know that these cells are T Lymphocytes).
 
 
-#### Violinplot
+#### Violinplot:
 *Provided by the Grp_Clust_Markers_Annot_GE step.*
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/found_markers/</summary>
@@ -691,7 +691,7 @@ For example, the LYZ gene is a marker gene of cluster 0 but it's also highly exp
 
 This is a representation of all genes from the Markfile. It can help to annotate cell types.
 
-### Annotations
+### Annotations:
 *Provided by the Grp_Clust_Markers_Annot_GE step.*
 
 <details>
@@ -748,8 +748,8 @@ So, if we compare to the integrated analysis:
 | cluster 12 | <=> | cluster 12 |
 
 
-### ADT
-#### Comparison gene expression and protein level plot
+### ADT:
+#### Comparison gene expression and protein level plot:
 *Provided by the Grp_Adding_ADT step.*
 
 <details>
@@ -770,7 +770,7 @@ Often protein expression is very strong with background noise due to non-specifi
 This plot shows exactly the same things, but with a legend cutoff (default parameters).
 
 
-### TCR
+### TCR:
 *Provided by the Adding_TCR step.*
 
 There are several ways to define a clonotype:
@@ -779,12 +779,12 @@ There are several ways to define a clonotype:
 * aa: use the amino acid sequence of the CDR3 region.
 * gene+nt: use the genes comprising the TCR + the nucleotide sequence of the CDR3 region for T cells. This is the proper definition of clonotype.
 
-#### Global analysis
+#### Global analysis:
 
 <u>Note:</u>  
 **All the TCR and BCR results, are the same between integrated and grouped analysis; only umap and the analysis by clusters are differents.**
   
-##### Unique Contigs Quantification
+##### Unique Contigs Quantification:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/quantUniqueContig.png</summary>
 
@@ -796,7 +796,7 @@ This group of graphs represents the number of different (unique) clonotypes in t
 Here, we can observe that almost all contigs are present in a single copy (they are unique), regardless of the definition of clonotypes chosen.
 For clonotypes defined only by their gene, we observe 444 unique contigs out of a total of 451 contigs for sc5p_v2_hs_PBMC_1k_5gex_GE and 4112 unique contigs out of a total of 4443 contigs for sc5p_v2_hs_PBMC_10k_5gex_GE.
 
-##### Clonotypes Abundance
+##### Clonotypes Abundance:
 
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/abundanceContig.png</summary>
@@ -811,7 +811,7 @@ The interpretation is the same as for the [TCR part](https://github.com/gustaver
 Here we have mostly single clonotypes, present in a single cell, which is represented by a dot at over 400 clonotypes with an abundance of 1 for sc5p_v2_hs_PBMC_1k_5gex_GE sample and at over 4000 clonotypes with an abundance of 1 for sc5p_v2_hs_PBMC_10k_5gex_GE sample. It is in agreement with the previous graph of unique contigs.
 
 
-##### Clonal Space Homeostasis
+##### Clonal Space Homeostasis:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/clhomeo.png</summary>
 
@@ -822,7 +822,7 @@ By examining the clonal space, we are effectively looking at the relative space 
 
 The interpretation is the same as for the [TCR part](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#tcr) of the individual analysis of samples, but we have the 2 samples present on the graphs.
 
-##### Clonal Proportion
+##### Clonal Proportion:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/clprop.png</summary>
 
@@ -834,7 +834,7 @@ Example: [1:10] are the top 10 clonotypes in each sample.
 
 The interpretation is the same as for the [TCR part](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#tcr) of the individual analysis of samples, but we have the 2 samples present on the graphs.
 
-##### Clonotypes Frequencies
+##### Clonotypes Frequencies:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/Frequency_top_10_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -882,7 +882,7 @@ The frequency represents the number of cells that contain the clonotype based on
 Here, we can confirm the observations of the individual analysis of each sample.
 The localization of clonotypes on the umap confirms the T cell annotation of the clusters. We also observe that not all T cells have an identified TCR.
 
-##### CDR3 Length
+##### CDR3 Length:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/lengthContig.png</summary>
 
@@ -893,7 +893,7 @@ This graph represents the length distribution of the CDR3 sequences (combined or
 
 The interpretation of this type of graph depends on the biological context.
 
-##### Clonotypes Decomposition
+##### Clonotypes Decomposition:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/cloneType_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -916,7 +916,7 @@ These groups of graphs represents several umap with the location of each part of
 
 The interpretation of this type of graph depends on the biological context.
 
-##### Diversity
+##### Diversity:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/cldiv.png</summary>
 
@@ -928,7 +928,7 @@ It is provided by 4 metrics (Shannon, inverse Simpson,  Chao1, and Abundance-bas
 
 The interpretation of this type of graph depends on the biological context.
 
-##### Physicochemical Properties
+##### Physicochemical Properties:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Global_analysis/aaProperties.png</summary>
 
@@ -940,8 +940,8 @@ This group of graphs represents a list the physicochemical properties of the ami
 The interpretation of this type of graph depends on the biological context.
 
 
-#### Clusters analysis
-##### Unique Contigs Quantification
+#### Clusters analysis:
+##### Unique Contigs Quantification:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_quantContig_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -963,7 +963,7 @@ The interpretation of this type of graph depends on the biological context.
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the merger, so the interpretation is similar too.
 
 
-##### Clonotypes Abundance
+##### Clonotypes Abundance:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/clust_abundanceContig.png</summary>
 
@@ -972,7 +972,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 This group of graphs are similar to that of the globale analysis, but by clusters for the merger, so the interpretation is similar too.
 
-##### Clonal Space Homeostasis
+##### Clonal Space Homeostasis:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clhomeo_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -993,7 +993,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the merger, so the interpretation is similar too.
 
-##### Clonal Proportion
+##### Clonal Proportion:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clprop_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1014,7 +1014,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the merger, so the interpretation is similar too.
 
-##### Clonotypes Frequencies
+##### Clonotypes Frequencies:
 
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/Frequency_top_10_clust1_umapsc5p_v2_hs_PBMC_1k_5gex.png</summary>
@@ -1155,7 +1155,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the merger, so the interpretation is similar too.
 
-##### Overlap
+##### Overlap:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_clOverlap_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1179,7 +1179,7 @@ The tables which present the number and the sequence of common clonotypes betwee
 
 The interpretation is exactly the same as [individual analysisof sample](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Individual-Analysis-for-a-school-case#overlap).
 
-##### Diversity
+##### Diversity:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/clust_cldiv_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1200,7 +1200,7 @@ The interpretation is exactly the same as [individual analysisof sample](https:/
 
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the merger, so the interpretation is similar too.
 
-##### Physicochemical Properties
+##### Physicochemical Properties:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/TCR_results/Clusters_analysis/sc5p_v2_hs_PBMC_1k_5gex/aaProperties_sc5p_v2_hs_PBMC_1k_5gex.png</summary>
 
@@ -1222,7 +1222,7 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 This group of graphs are similar to that of the globale analysis, but by clusters, and for each sample and the merger, so the interpretation is similar too.
 
 
-### BCR
+### BCR:
 *Provided by the Adding_BCR step.*
 
 ```
@@ -1232,7 +1232,7 @@ The results provided for the BCRs are the same as for the TCR analysis. So I wil
 We observe that all the clonotypes are unique except 3 (1 in sc5p_v2_hs_PBMC_1k_5gex and 2 in sc5p_v2_hs_PBMC_10k_5gex, and isn't the same clonotype). In addition, the clonotypes colocalize well with the cluster of B lymphocytes identified with the annotation.
 Cluster analysis is not very interesting because we have only one cluster of B lymphocytes in this example. There are one clonotype in cluster 0, but it is probably an artefact.
 
-### Cerebro
+### Cerebro:
 *Provided by the Cerebro step.*
 ```
 /mnt/beegfs/userdata/m_aglave/pipeline/single-cell/examples/complete_grouped_integrated_analysis_example_of_wiki/Results/GROUPED_ANALYSIS/NO_INTEGRATED/sc5p_v2_hs_PBMC_Grp_keep/NORMKEPT/pca/dims25_res0.4/sc5p_v2_hs_PBMC_Grp_keep_SCTransform_pca_26_0.6_ADT_TCR_BCR.crb
@@ -1240,5 +1240,5 @@ Cluster analysis is not very interesting because we have only one cluster of B l
 ```
 Cerebro file can be loaded into CerebroApp R Shiny to exploit the main results.
 
-#### Notes
+#### Notes:
 * The cerebro file is not present in the results because its size exceed the threshold of 50 mb of github to store it.

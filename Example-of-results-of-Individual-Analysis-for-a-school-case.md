@@ -1449,6 +1449,10 @@ For example we can see an improvement of the graph for the CD19 protein which sh
 ### TCR:
 *Provided by the Adding_TCR step.*
 
+Sometimes there are more than on TCR by cell: https://www.jimmunol.org/content/202/3/637
+
+More information about the annotation of contigs by CellRanger: https://support.10xgenomics.com/single-cell-vdj/software/pipelines/3.1/algorithms/annotation
+
 There are several ways to define a clonotype:
 * gene: use the genes comprising the TCR.
 * nt: use the nucleotide sequence of the CDR3 region.
@@ -1465,7 +1469,9 @@ There are several ways to define a clonotype:
 
 This group of graphs represents the number of productive receptors (functional receptors) for the sample.
 
-Here there are more productive than non-productive receptors and most cells have only one receptor. This result is consistent with the usual results.
+Here there are more productive than non-productive receptors (both graphs) and most cells have only one receptor (right graph).
+
+This result is consistent with the usual results.
 
 ##### Unique Contigs Quantification:
 <details>
@@ -1475,6 +1481,7 @@ Here there are more productive than non-productive receptors and most cells have
 </details>
 
 This group of graphs represents the number of different (unique) clonotypes in the sample.  
+<p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_unique_clonotype.png" title="wiki_unique_clonotype"></p>
 
 Here, we can observe that almost all contigs are present in a single copy (they are unique), regardless of the definition of clonotypes chosen. This is a special case, because often there are not only unique clonotypes at the level of the TCRs, even if they are mostly unique.  
 For clonotypes defined only by their gene, we observe 444 unique contigs out of a total of 451 contigs.  
@@ -1485,7 +1492,7 @@ For clonotypes defined only by their gene, we observe 444 unique contigs out of 
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/abundanceContig.png</summary>
 
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/abundanceContig.png" title="abundanceContig"></p>
-</details>       
+</details>
 
 This group of line graphs represents the number of clonotypes depending on the number of cells where the contig is present. The points of the graph are connected.  
 
@@ -1494,6 +1501,11 @@ In a classical case, these graphs present rather a decreasing exponential, becau
 
 For the clonotypes defined only by their gene, if we group these results with those of the quantification of the unique contigs, there are 7 contigs (451-44) present in 2 cells (2 cells maximum according to the abundance).  
 
+Another simple example:
+
+<p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_abundance.png" title="wiki_abundance"></p>
+
+
 ##### Clonal Space Homeostasis:
 <details>
   <summary>/mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clhomeo.png</summary>
@@ -1501,12 +1513,18 @@ For the clonotypes defined only by their gene, if we group these results with th
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/clhomeo.png" title="clhomeo"></p>
 </details>
 
-By examining the clonal space, we are effectively looking at the relative space occupied by clones at specific proportions. Another way to think about this would be thinking of the total immune receptor sequencing run as a measuring cup. In this cup, we will fill liquids of different viscosity - or different number of clonal proportions. Clonal space homeostasis is asking what percentage of the cup is filled by clones in distinct proportions (or liquids of different viscosity, to extend the analogy).
+By examining the clonal space, we are effectively looking at the relative space occupied by clones at specific proportions. It's like proportions of proportions.
 
 Here all clonotypes are present in a single copy (unique) so they are present in the same proportion compared to the repertoire.  
 1 copy / 450 total clonotypes = 0.0022 so Medium.  
 2 copy / 450 total clonotypes = 0.0044 so Medium.  
 There are no clonotypes more represented (Hyperexpanded) and others under-represented (Rare).  
+
+Another simple example:
+<p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_clonal_space_homeostasis.png" title="wiki_clonal_space_homeostasis"></p>
+
+From the clonal population, we can count the abundance (the number of cell with this clonotype), compute the proportion of each clonotype and assign them to a category of clonotype (called Clonotype Group) as "Rare", "Small", "Medium", "Large" and "Hyperexpanded".  
+Then, we count the number of each category and compute their proportions. This categories' proportions are drawn on the graph.  
 
 ##### Clonal Proportion:
 <details>
@@ -1516,11 +1534,17 @@ There are no clonotypes more represented (Hyperexpanded) and others under-repres
 </details>
 
 Like clonal space homeostasis above, clonal proportion acts to place clones into separate bins. The key difference is instead of looking at the relative proportion of the clone to the total, the clonalProportion() function will rank the clones by total number and place them into bins.
-Example: [1:10] are the top 10 clonotypes in each sample.  
+Example: [1:10] are the top 10 clonotypes in each sample.
 
-Here we find that the [1:10] (10 most represented clonotype) contains 11 cells: 9 with a single clonotype and 1 pair of cells with the same clonotype.  
-For the clonotypes defined only by their gene, we observe that the [1:10] (10 most represented clonotype) contains 17 cells: 3 with a unique clonotype and 7 pairs of cells with the same clonotype.  
-The decomposition into 9+1x2, and 3+7x2 is deduced thanks to the abundance graphs.  
+Here we find that the [1:10] (10 most represented clonotype) contains 11 cells: 9 with a single clonotype and 1 pair of cells with the same clonotype.
+For the clonotypes defined only by their gene, we observe that the [1:10] (10 most represented clonotype) contains 17 cells: 3 with a unique clonotype and 7 pairs of cells with the same clonotype.
+The decomposition into 9+1x2, and 3+7x2 is deduced thanks to the abundance graphs.
+
+Another simple example:
+<p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/images/wiki_clonal_proportion.png" title="wiki_clonal_proportion"></p>
+
+From the clonal population, we can count the abundance (the number of cell with this clonotype), rank clonotype by abundance and group clonotypes by bins of rank (called Clonal Indices).  
+Then, we sum the abundance of all clonotypes by bin and compute their proportions. This bins' proportions are drawn on the graph.  
 
 ##### Clonotypes Frequencies:
 <details>
@@ -1541,9 +1565,10 @@ The decomposition into 9+1x2, and 3+7x2 is deduced thanks to the abundance graph
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/Frequency_umapsc5p_v2_hs_PBMC_1k_5gex.png" title="Frequency_umapsc5p_v2_hs_PBMC_1k_5gex"></p>
 </details>
 
-The frequency represents the number of cells that contain the clonotype based on its amino acid sequence.  
+The frequency represents the number of cells that contain the clonotype based on its amino acid sequence.
+The up graph represent the absolute frequency, and the bottom graph represente the frequency by bin (Single: clonotypes present in one cell; Small: clonotypes present from 2 to 5 cells; etc.)
 
-Here, we can confirm that there is one clonotype present in 2 cells and that the other clonotypes are present in only one cell.  
+Here, we can confirm that there is one clonotype present in 2 cells and that the other clonotypes are present in only one cell.
 The localization of clonotypes on the umap confirms the T cell annotation of the clusters. We also observe that not all T cells have an identified TCR.
 
 ##### CDR3 Length:
@@ -1553,7 +1578,7 @@ The localization of clonotypes on the umap confirms the T cell annotation of the
   <p align="center"><img src="https://github.com/gustaveroussy/single-cell/blob/master/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/TCR_results/Global_analysis/lengthContig.png" title="lengthContig"></p>
 </details>
 
-This graph represents the length distribution of the CDR3 sequences (combined or separate chains).
+This graph represents the length distribution of the CDR3 sequences (nt or aa) with combined or separate chains.
 
 The interpretation of this type of graph depends on the biological context.
 
@@ -1588,9 +1613,18 @@ The interpretation of this type of graph depends on the biological context.
 </details>
 
 This group of graphs represents a list the physicochemical properties of the amino acids that make up the receptors.
+- Length: total amino acid count.
+- Hydrophobicity: grand average of hydrophobicity.
+- Bulk: average bulkiness.
+- Aliphatic: normalized aliphatic index.
+- Polarity: average polarity.
+- Charge: normalized net charge.
+- Basic: basic side chain residue content.
+- Acidic: acidic side chain residue content.
+- Aromatic: aromatic side chain content.
+More information [here](https://alakazam.readthedocs.io/en/stable/vignettes/AminoAcids-Vignette/)
 
 The interpretation of this type of graph depends on the biological context.
-
 
 #### Clusters analysis:
 ##### Unique Contigs Quantification:
@@ -1705,11 +1739,11 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 
 </details>
 
-The graph represents the percentages of common clonotypes between 2 clusters (scaled to the number of unique clonotypes in the smaller cluster).  
-The tables present the number and the sequence of common clonotypes between the clusters.  
+The graph represents the coefficient of common clonotypes between 2 clusters (number of common clonotypes scaled to the number of unique clonotypes in the smaller cluster).
+The tables present the number and the sequence of common clonotypes between the clusters.
 
-According to the graph, for the clonotypes defined only by their gene, 7.7% of clonotypes from cluster 7 are shared by the clusters 0; and there is no shared clonotypes between the clusters 0 and 6.  
-According to the text file with the clonotypes defined only by their gene, 2 clonotypes are shared by the clusters 0 and 7; and there is no shared clonotypes between the clusters 0 and 6.  
+According to the graph, for the clonotypes defined only by their gene, 7.7% of clonotypes from cluster 7 are shared by the clusters 0; and there is no shared clonotypes between the clusters 0 and 6.
+According to the text file with the clonotypes defined only by their gene, 2 clonotypes are shared by the clusters 0 and 7; and there is no shared clonotypes between the clusters 0 and 6.
 
 ##### Diversity:
 <details>
@@ -1736,9 +1770,9 @@ This group of graphs are similar to that of the globale analysis, but by cluster
 ```
 /mnt/beegfs/userdata/m_aglave/pipeline/examples/complete_individual_analysis_example_of_wiki/Results/sc5p_v2_hs_PBMC_1k_5gex_GE/F200_C1000_M0-0.15_R0-1_G5/DOUBLETSFILTER_all/SCTransform/pca/dims35_res1.2/BCR_results/
 ```
-The results provided for the BCRs are the same as for the TCR analysis. So I will not explain again.  
-We observe that all the clonotypes are unique except one. In addition, the clonotypes colocalize well with the cluster of B lymphocytes identified with the annotation.  
-Cluster analysis is not very interesting because we have only one cluster of B lymphocytes in this sample.  
+The results provided for the BCRs are the same as for the TCR analysis. So I will not explain again.
+We observe that all the clonotypes are unique except one. In addition, the clonotypes colocalize well with the cluster of B lymphocytes identified with the annotation.
+Cluster analysis is not very interesting because we have only one cluster of B lymphocytes in this sample.
 
 ### Cerebro:
 *Provided by the Cerebro step.*

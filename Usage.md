@@ -6,7 +6,7 @@
 ```
 #parameters
 path_to_configfile="<path/to/your_configfile.yaml>"
-path_to_pipeline="/mnt/beegfs/pipelines/single-cell"
+path_to_pipeline="/mnt/beegfs/pipelines/single-cell/"<version>
 
 #launch
 snakemake --profile ${path_to_pipeline}/profiles/slurm -s ${path_to_pipeline}/Snakefile --configfile ${path_to_configfile}

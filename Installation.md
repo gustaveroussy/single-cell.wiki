@@ -11,6 +11,7 @@ You need a working environment with:
 
 It is possible to create this environment with conda by:
 ```
+source /mnt/beegfs/software/conda/etc/profile.d/conda.sh
 conda env create -f /mnt/beegfs/pipelines/single-cell/<version>/envs/conda/single-cell_user.yaml --prefix="<path/MyNameEnvir>"
 ```
 NB: singularity is not in this conda environment because of a namespace issue for slurm, but singularity is available by `module load`.

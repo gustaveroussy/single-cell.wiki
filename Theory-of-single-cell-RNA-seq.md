@@ -6,4 +6,4 @@ Here are sources to understand the different steps and the biases of single-cell
 
 * [Presentation of single-cell for biologists to initialize a project at Gustave Roussy](https://github.com/gustaveroussy/single-cell/blob/master/images/Presentation_sc.pdf) (Github has trouble displaying the pdf correctly but you can download it, by clicking on the "Download" button)
 
-* [Presentation of single-cell to present differences between LogNormalization and SCTransform](https://github.com/gustaveroussy/single-cell/blob/master/images/LogNormalization_vs_SCTransform.pdf) (Github has trouble displaying the pdf correctly but you can download it, by clicking on the "Download" button) (in French)
+* [Presentation of single-cell to present differences between LogNormalization and SCTransform](https://github.com/gustaveroussy/single-cell/blob/master/images/LogNormalization_vs_SCTransform.pdf) (in French) (Github has trouble displaying the pdf correctly but you can download it, by clicking on the "Download" button)

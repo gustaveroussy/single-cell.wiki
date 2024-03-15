@@ -11,37 +11,37 @@
 <details>
 <summary><b>v1.3</b></summary>
 
-<details>
-   <summary><b>Pipeline details</b></summary>
+   <details>
+      <summary><b>Pipeline details</b></summary>
 
-  * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophy#pipeline-philosophy)
-  * [Names of samples](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophy#names-of-samples)
-  * [Steps for Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details)
-    * [Alignment_countTable_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_counttable_ge)
-    * [Droplets_QC_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#droplets_qc_ge)
-    * [Filtering_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#filtering_ge)
-    * [Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge)
-    * [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#clust_markers_annot_ge)
-    * [Alignment_countTable_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_counttable_adt)
-    * [Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_adt)
-    * [Alignment_annotations_TCR_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_annotations_tcr_bcr)
-    * [Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr)
-    * [Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr)
-  * [Steps for Integrated analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#integrated-analysis)
-    * [Int_Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_norm_dimred_eval_ge)
-    * [Int_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_clust_markers_annot_ge)
-    * [Int_Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_adt)
-    * [Int_Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_tcr)
-    * [Int_Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_bcr)
-  * [Steps for Grouped analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grouped-analysis)
-    * [Grp_Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_norm_dimred_eval_ge)
-    * [Grp_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_clust_markers_annot_ge)
-    * [Grp_Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_adt)
-    * [Grp_Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_tcr)
-    * [Grp_Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_bcr)
-  * [Steps for results Visualization](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#visualization)
-    * [Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#cerebro)
-</details>
+     * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophy#pipeline-philosophy)
+     * [Names of samples](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophy#names-of-samples)
+     * [Steps for Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details)
+       * [Alignment_countTable_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_counttable_ge)
+       * [Droplets_QC_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#droplets_qc_ge)
+       * [Filtering_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#filtering_ge)
+       * [Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#norm_dimred_eval_ge)
+       * [Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#clust_markers_annot_ge)
+       * [Alignment_countTable_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_counttable_adt)
+       * [Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_adt)
+       * [Alignment_annotations_TCR_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#alignment_annotations_tcr_bcr)
+       * [Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_tcr)
+       * [Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#adding_bcr)
+     * [Steps for Integrated analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#integrated-analysis)
+       * [Int_Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_norm_dimred_eval_ge)
+       * [Int_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_clust_markers_annot_ge)
+       * [Int_Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_adt)
+       * [Int_Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_tcr)
+       * [Int_Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#int_adding_bcr)
+     * [Steps for Grouped analysis](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grouped-analysis)
+       * [Grp_Norm_DimRed_Eval_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_norm_dimred_eval_ge)
+       * [Grp_Clust_Markers_Annot_GE](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_clust_markers_annot_ge)
+       * [Grp_Adding_ADT](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_adt)
+       * [Grp_Adding_TCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_tcr)
+       * [Grp_Adding_BCR](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#grp_adding_bcr)
+     * [Steps for results Visualization](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#visualization)
+       * [Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Steps-details#cerebro)
+   </details>
 
 <details>
    <summary><b>Installation</b></summary>

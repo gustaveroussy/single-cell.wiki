@@ -9,6 +9,9 @@
 [**Resources of the Theory of single cell RNA-seq**](https://github.com/gustaveroussy/single-cell/wiki/Theory-of-single-cell-RNA-seq)
 
 <details>
+<summary><b>v1.3</b></summary>
+
+<details>
    <summary><b>Pipeline details</b></summary>
 
   * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/Pipeline-philosophy#pipeline-philosophy)
@@ -138,6 +141,7 @@
     * [Merge, Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Grouped-Analysis-for-a-school-case#1--make-the-configuration-parameter-file)
     * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/Example-of-results-of-Grouped-Analysis-for-a-school-case#2--make-the-configuration-parameter-file)
 
+</details>
 
 </details>
 

@@ -14,7 +14,7 @@
 <details>
       <summary><b>Pipeline details</b></summary>
 
-  * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/v1.3/Pipeline-philosophy#pipeline-philosophy)
+  * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/v1.3_Pipeline-philosophy#pipeline-philosophy)
     * [Names of samples](https://github.com/gustaveroussy/single-cell/wiki/v1.3/Pipeline-philosophy#names-of-samples)
   * [Steps for Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/v1.3/Steps-details)
     * [Alignment_countTable_GE](https://github.com/gustaveroussy/single-cell/wiki/v1.3/Steps-details#alignment_counttable_ge)
@@ -154,7 +154,7 @@
 <details>
       <summary><b>Pipeline details</b></summary>
 
-  * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/v1.3.1/Pipeline-philosophy#pipeline-philosophy)
+  * [Pipeline Phylosophy](https://github.com/gustaveroussy/single-cell/wiki/v1.3.1_Pipeline-philosophy#pipeline-philosophy)
     * [Names of samples](https://github.com/gustaveroussy/single-cell/wiki/v1.3.1/Pipeline-philosophy#names-of-samples)
   * [Steps for Individual analysis](https://github.com/gustaveroussy/single-cell/wiki/v1.3.1/Steps-details)
     * [Alignment_countTable_GE](https://github.com/gustaveroussy/single-cell/wiki/v1.3.1/Steps-details#alignment_counttable_ge)

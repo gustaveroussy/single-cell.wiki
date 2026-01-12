@@ -33,11 +33,10 @@ Perform single-cell RNA-seq analysis from FastQ files to cerebro file for 10XGen
 * Merger, Normalization and dimension Reduction (Grp_Norm_DimRed_Eval_GE)
 * Clustering, Identification of Marker Genes and Annotation of clusters (Grp_Clust_Markers_Annot_GE),
 * Integration of several additional "omics" (Grp_Adding_ADT, Grp_Adding_TCR, Grp_Adding_BCR),
-* Creation of a Cerebro object to help vizualisation of results (Cerebro). 
+* Creation of a Cerebro object to help vizualisation of results (Cerebro).
 
 ### Future Developments:
 * Improve cell annotation,
-* Update to CellRanger 6.0.0,
 * Analysis of scATAC-seq,
 * ...
 

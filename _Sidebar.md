@@ -47,6 +47,7 @@
    <summary><b>Installation</b></summary>
 
   * [Flamingo](https://github.com/gustaveroussy/single-cell/wiki/v1.3_Installation#installation-on-flamingo-the-grs-computing-cluster)  
+  * [Local](https://github.com/gustaveroussy/single-cell/wiki/v1.3_Installation#manual-installation-on-your-local-machine)
 </details>
 
 
@@ -325,7 +326,7 @@
    <summary><b>Installation</b></summary>
 
   * [Flamingo](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Installation#installation-on-flamingo-the-grs-computing-cluster)  
-  * [Local](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Installation#manual-installation-on-your-local-machine)
+
 </details>
 
 

@@ -403,7 +403,7 @@
     * [Alignments and Droplets Quality](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Example-of-results-of-Individual-Analysis-for-a-school-case#1--make-the-configuration-parameter-file)
     * [Filtering and Identification of Doublets](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Example-of-results-of-Individual-Analysis-for-a-school-case#2--make-the-configuration-parameter-file)
     * [Normalization, Dimension Reduction, Biases and Clustering Evaluation](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Example-of-results-of-Individual-Analysis-for-a-school-case#3--make-the-configuration-parameter-file)
-    * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Example-of-results-of-Individual-Analysis-for-a-school-case#5--make-the-configuration-parameter-file)
+    * [Clustering, Marker Genes, Annotation, ADT, TCR, BCR and Cerebro](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Example-of-results-of-Individual-Analysis-for-a-school-case#6--make-the-configuration-parameter-file)
 <br>
   <b>Grouped/Integrated analysis : </b><br>
   <b>2 samples (scRNA-seq + ADT + TCR + BCR)</b>

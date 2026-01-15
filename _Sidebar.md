@@ -366,7 +366,8 @@
   * [Additional files](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Additional-files)
     * [Markfile](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Additional-files#1-the-markfile-for-clust_markers_annot_ge-step)
     * [Custom references](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Additional-files#2-the-custom-references-for-clust_markers_annot_ge-int_clust_markers_annot_ge-and-grp_clust_markers_annot_ge-steps)
-    * [Metadata file](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Additional-files#2-the-metadata-for-all-gene-expression-_ge-steps)
+    * [Metadata file](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Additional-files#3-the-metadata-for-all-gene-expression-_ge-steps)
+    * [ADT reference index](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Additional-files#4-make--the-fasta-file-for-the-adt-reference-index)
 </details>
 
 

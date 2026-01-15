@@ -334,7 +334,6 @@
    <summary><b>Usage</b></summary>
 
   * [Flamingo](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Usage#usage-on-flamingo-the-grs-computing-cluster)
-  * [Local](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Usage#usage-on-your-local-machine)
   * [Cerebro Visualization](https://github.com/gustaveroussy/single-cell/wiki/v2.0.0_Usage#see-results-on-cerebro-application)
 </details>
 
